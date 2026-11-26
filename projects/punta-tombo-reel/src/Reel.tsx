@@ -238,6 +238,7 @@ export const Reel: React.FC = () => {
     { el: <Outro />, d: OUTRO },
   ];
   return (
+    <AbsoluteFill>
     <TransitionSeries>
       {parts.flatMap((p, i) => {
         const items = [
@@ -253,5 +254,27 @@ export const Reel: React.FC = () => {
         return items;
       })}
     </TransitionSeries>
+    <Watermark />
+    </AbsoluteFill>
   );
 };
+
+/** Persistent "@sebranda" watermark, bottom-right corner. */
+const Watermark: React.FC = () => (
+  <div
+    style={{
+      position: "absolute",
+      right: 48,
+      bottom: 60,
+      fontFamily: FONT,
+      fontWeight: 600,
+      fontSize: 40,
+      color: "rgba(255,255,255,0.7)",
+      textShadow: "0 2px 6px rgba(0,0,0,0.6)",
+      letterSpacing: 1,
+      zIndex: 100,
+    }}
+  >
+    @sebranda
+  </div>
+);
