@@ -998,3 +998,11 @@ Reel `MitosArtrosis` (`src/artrosis/MitosArtrosis.tsx`), con el naranja 🔧 de 
 ```bash
 npm run mitos-artrosis   # → out/mitos-artrosis.mp4
 ```
+
+## Golpe de calor (90 s, Remotion, estilo neón)
+
+Reel `GolpeCalor` (`src/calor/GolpeCalor.tsx`): el "aire acondicionado" del cuerpo (termómetro que sube a 41°), el termostato del hipotálamo y sus dos herramientas (sudor que se evapora y sangre a la piel como radiador, sobre una silueta animada), por qué deja de enfriarse (humedad, deshidratación, esfuerzo al sol), primeras señales de agotamiento por calor, el golpe de calor como emergencia (107 / 911), quiénes tienen más riesgo (y el auto cerrado), qué hacer mientras llega la ayuda y cierre con consejos para el verano. Música original enérgica.
+
+```bash
+npm run calor   # → out/golpe-de-calor.mp4
+```
