@@ -1006,3 +1006,11 @@ Reel `GolpeCalor` (`src/calor/GolpeCalor.tsx`): el "aire acondicionado" del cuer
 ```bash
 npm run calor   # → out/golpe-de-calor.mp4
 ```
+
+## Dengue (3 min, Remotion, estilo cuaderno)
+
+Reel `Dengue` (`src/dengue/Dengue.tsx`): "¿será una gripe fuerte? ¡No!", qué es, el mosquito Aedes aegypti dibujado (rayas blancas, pica de día, solo la hembra), el ciclo de contagio (mosquito que va de una persona enferma a una sana), criaderos y huevos que aguantan secos casi un año, síntomas (sin mocos ni tos), la "trampa" de los días 3 a 7 en la curva de fiebre, señales de alarma, por qué el segundo dengue puede ser más grave (4 serotipos y anticuerpos que funcionan como caballo de Troya), qué hacer con fiebre (sin aspirina ni ibuprofeno), prevención (descacharrado, repelente, vacuna) y cierre. Música original suave.
+
+```bash
+npm run dengue   # → out/dengue.mp4
+```

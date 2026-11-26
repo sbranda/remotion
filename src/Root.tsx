@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_DENGUE, Dengue } from "./dengue/Dengue";
 import { DURACION_CALOR, GolpeCalor } from "./calor/GolpeCalor";
 import { DURACION_MITOS_ARTROSIS, MitosArtrosis } from "./artrosis/MitosArtrosis";
 import { ArtrosisArtritis, ArtrosisArtritis90, DURACION_ARTROSIS, DURACION_ARTROSIS_90 } from "./artrosis/ArtrosisArtritis";
@@ -212,5 +213,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MitosArtrosis" component={MitosArtrosis} durationInFrames={DURACION_MITOS_ARTROSIS} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: golpe de calor, estilo neón */}
     <Composition id="GolpeCalor" component={GolpeCalor} durationInFrames={DURACION_CALOR} fps={30} width={1080} height={1920} />
+    {/* Reel de 3 minutos: dengue, estilo cuaderno */}
+    <Composition id="Dengue" component={Dengue} durationInFrames={DURACION_DENGUE} fps={30} width={1080} height={1920} />
   </>
 );
