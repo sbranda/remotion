@@ -1014,3 +1014,11 @@ Reel `Dengue` (`src/dengue/Dengue.tsx`): "¿será una gripe fuerte? ¡No!", qué
 ```bash
 npm run dengue   # → out/dengue.mp4
 ```
+
+## Lunares y melanoma: la regla ABCDE (3 min, Remotion, estilo neón)
+
+Reel `Lunares` (`src/lunares/Lunares.tsx`): gancho "Mirá tu espalda hoy." con una espalda llena de lunares, lunar vs. melanoma, factores de riesgo, la regla ABCDE (cada letra con un lunar "tranquilo" y uno "para revisar" dibujados: asimetría con línea de doblez, bordes, color, diámetro de 6 mm y evolución animada mes a mes), el signo del patito feo, cómo revisarse, cuidado del sol y cierre. Música original enérgica.
+
+```bash
+npm run lunares   # → out/lunares-abcde.mp4
+```
