@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_HERNIA, HerniaDisco } from "./hernia/HerniaDisco";
 import { DURACION_OSTEOPOROSIS, Osteoporosis } from "./osteoporosis/Osteoporosis";
 import { DURACION_LUNARES, Lunares } from "./lunares/Lunares";
 import { DURACION_DENGUE, Dengue } from "./dengue/Dengue";
@@ -221,5 +222,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Lunares" component={Lunares} durationInFrames={DURACION_LUNARES} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: osteoporosis, estilo cómic */}
     <Composition id="Osteoporosis" component={Osteoporosis} durationInFrames={DURACION_OSTEOPOROSIS} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: hernia de disco y el mito del reposo, estilo cómic */}
+    <Composition id="HerniaDisco" component={HerniaDisco} durationInFrames={DURACION_HERNIA} fps={30} width={1080} height={1920} />
   </>
 );

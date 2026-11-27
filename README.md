@@ -1030,3 +1030,11 @@ Reel `Osteoporosis` (`src/osteoporosis/Osteoporosis.tsx`): un ladrón 🦹 que r
 ```bash
 npm run osteoporosis   # → out/osteoporosis.mp4
 ```
+
+## Hernia de disco y dolor lumbar: el mito del reposo (90 s, Remotion, estilo cómic)
+
+Reel `HerniaDisco` (`src/hernia/HerniaDisco.tsx`): "¡reposo en cama!" con sello de MITO, la columna de costado con el disco como un "alfajor" (relleno como dulce de leche), la hernia que se sale y aprieta el nervio (¡AY!, ciática), las buenas noticias (8 de cada 10 tendrán dolor lumbar y la mayoría mejora; muchas hernias se achican solas, animado semana a semana), cama vs. movimiento con barras de recuperación día a día, qué ayuda, señales de alarma para ir a la guardia y cierre. Música original enérgica.
+
+```bash
+npm run hernia   # → out/hernia-de-disco.mp4
+```
