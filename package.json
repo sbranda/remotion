@@ -72,7 +72,8 @@
     "mitos-artrosis": "remotion render MitosArtrosis out/mitos-artrosis.mp4 --crf=24",
     "calor": "remotion render GolpeCalor out/golpe-de-calor.mp4 --crf=24",
     "dengue": "remotion render Dengue out/dengue.mp4 --crf=24",
-    "lunares": "remotion render Lunares out/lunares-abcde.mp4 --crf=24"
+    "lunares": "remotion render Lunares out/lunares-abcde.mp4 --crf=24",
+    "osteoporosis": "remotion render Osteoporosis out/osteoporosis.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

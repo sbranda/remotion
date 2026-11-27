@@ -1022,3 +1022,11 @@ Reel `Lunares` (`src/lunares/Lunares.tsx`): gancho "Mirá tu espalda hoy." con u
 ```bash
 npm run lunares   # → out/lunares-abcde.mp4
 ```
+
+## Osteoporosis: el ladrón silencioso (90 s, Remotion, estilo cómic)
+
+Reel `Osteoporosis` (`src/osteoporosis/Osteoporosis.tsx`): un ladrón 🦹 que roba hueso sin hacer ruido; el hueso por dentro como panal que se agujerea; por qué es silenciosa (el primer aviso suele ser una fractura de cadera, muñeca o columna); la obra en construcción (balanza de constructores y demoledores a los 15, 35 y 60 años); el "banco de hueso" (curvas de vida: hasta los 30 se ahorra, y con menos ahorro se entra antes a la zona de fracturas); factores de riesgo; qué hacer y cierre "el hueso de tu vejez se construye hoy". Música original enérgica en tono menor.
+
+```bash
+npm run osteoporosis   # → out/osteoporosis.mp4
+```

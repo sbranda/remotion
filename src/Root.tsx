@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_OSTEOPOROSIS, Osteoporosis } from "./osteoporosis/Osteoporosis";
 import { DURACION_LUNARES, Lunares } from "./lunares/Lunares";
 import { DURACION_DENGUE, Dengue } from "./dengue/Dengue";
 import { DURACION_CALOR, GolpeCalor } from "./calor/GolpeCalor";
@@ -218,5 +219,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Dengue" component={Dengue} durationInFrames={DURACION_DENGUE} fps={30} width={1080} height={1920} />
     {/* Reel de 3 minutos: lunares y melanoma (regla ABCDE), estilo neón */}
     <Composition id="Lunares" component={Lunares} durationInFrames={DURACION_LUNARES} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: osteoporosis, estilo cómic */}
+    <Composition id="Osteoporosis" component={Osteoporosis} durationInFrames={DURACION_OSTEOPOROSIS} fps={30} width={1080} height={1920} />
   </>
 );
