@@ -1038,3 +1038,11 @@ Reel `HerniaDisco` (`src/hernia/HerniaDisco.tsx`): "¡reposo en cama!" con sello
 ```bash
 npm run hernia   # → out/hernia-de-disco.mp4
 ```
+
+## Túnel carpiano y "dedo del celular" (3 min, Remotion, estilo neón)
+
+Reel `TunelCarpiano` (`src/tunel/TunelCarpiano.tsx`): gancho con un celular que scrollea, el contador de 2.600 toques por día, los dos problemas, el corte de la muñeca (huesos, ligamento, 9 tendones y nervio mediano) y cómo se aprieta, el mapa de los dedos que se duermen, el "dedo del celular" (De Quervain y dedo en gatillo), muñeca neutra vs. doblada, pausas activas, qué hacer, mitos (incluido que la evidencia de que la computadora lo cause es débil), cuándo consultar y cierre. Música original enérgica.
+
+```bash
+npm run tunel   # → out/tunel-carpiano.mp4
+```
