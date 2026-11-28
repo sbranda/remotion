@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_REFLUJO, ReflujoGastritis } from "./reflujo/ReflujoGastritis";
 import { ColonIrritable, DURACION_COLON } from "./colon/ColonIrritable";
 import { DURACION_FASCITIS, FascitisPlantar } from "./fascitis/FascitisPlantar";
 import { DURACION_TUNEL, TunelCarpiano } from "./tunel/TunelCarpiano";
@@ -233,5 +234,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FascitisPlantar" component={FascitisPlantar} durationInFrames={DURACION_FASCITIS} fps={30} width={1080} height={1920} />
     {/* Reel de 3 minutos: colon irritable y eje intestino–cerebro, estilo pizarrón */}
     <Composition id="ColonIrritable" component={ColonIrritable} durationInFrames={DURACION_COLON} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: reflujo, gastritis y H. pylori, estilo pixel art retro */}
+    <Composition id="ReflujoGastritis" component={ReflujoGastritis} durationInFrames={DURACION_REFLUJO} fps={30} width={1080} height={1920} />
   </>
 );

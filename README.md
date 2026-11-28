@@ -1066,3 +1066,16 @@ Reel `ColonIrritable` (`src/colon/ColonIrritable.tsx`): gancho "¿un examen y sa
 ```bash
 npm run colon   # → out/colon-irritable.mp4
 ```
+
+## Estilo nuevo: pixel art retro (`src/salud/pixel.tsx`)
+
+Videojuego de 8 bits: fuente pixelada propia de 5×7 (con acentos, Ñ y @) dibujada con rectángulos SVG, paleta retro de 16 colores, estrellas que titilan, líneas de TV, HUD con nivel, vidas y progreso en bloques, y transición que disuelve la pantalla en cuadraditos. Exporta `ReelPixel`, `PixelTexto`, `Tipea`, `Texto`, `Caja`, `Sprite`, `Rejilla`, `BarraVida`, `Aparece`, `Parpadea`, `Pagina` y la paleta `X`. Música chiptune original con `scripts/chiptune.py` (onda cuadrada, triangular y ruido).
+
+## Reflujo, gastritis y Helicobacter pylori (90 s, Remotion, estilo pixel)
+
+Reel `ReflujoGastritis` (`src/reflujo/ReflujoGastritis.tsx`): "NIVEL 1: TU ESTÓMAGO / PRESS START", el estómago en píxeles con ácido y capa de moco, reflujo (la puerta se abre y el ácido sube por el esófago), gastritis (pared inflamada), el jefe final Helicobacter pylori con barra de vida y sus "estadísticas", cómo se vence (detección, combo de antibióticos y K.O.), power-ups contra el reflujo, alerta y "¿CONTINUE?". Música chiptune original.
+
+```bash
+python3 scripts/chiptune.py --paginas 5,10,13,11,15,10,12,8,6 --bpm 132 --tono 2 --salida public/audio/reflujo-chiptune.wav
+npm run reflujo   # → out/reflujo-gastritis.mp4
+```
