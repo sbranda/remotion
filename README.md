@@ -1054,3 +1054,15 @@ Reel `FascitisPlantar` (`src/fascitis/FascitisPlantar.tsx`): "¿el primer paso e
 ```bash
 npm run fascitis   # → out/fascitis-plantar.mp4
 ```
+
+## Estilo nuevo: pizarrón (`src/salud/pizarron.tsx`)
+
+Pizarra verde con marco de madera y bandeja de tizas, letra de tiza (Caveat) que se escribe sola, subrayados y dibujos que se trazan con textura de tiza (filtro SVG `FiltroTiza` + `Trazo`), recuadros de tiza y un borrador que pasa entre página y página. Exporta `ReelPizarron`, `Escribe`, `Texto`, `Subraya`, `Recuadro`, `Trazo`, `Lista`, `Aparece`, `Pagina` y la paleta `T`.
+
+## Colon irritable y el eje intestino–cerebro (3 min, Remotion, estilo pizarrón)
+
+Reel `ColonIrritable` (`src/colon/ColonIrritable.tsx`): gancho "¿un examen y salís corriendo al baño?", qué es, síntomas, el eje intestino–cerebro dibujado en tiza (cerebro, intestino y nervio vago con mensajes que viajan en los dos sentidos), la doble mano, el intestino hipersensible (medidores), la microbiota, el círculo del estrés, diagnóstico y señales de alarma, qué ayuda (incluye dieta baja en FODMAP y fibra soluble), mitos y cierre. Música original suave.
+
+```bash
+npm run colon   # → out/colon-irritable.mp4
+```

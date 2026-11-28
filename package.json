@@ -76,7 +76,8 @@
     "osteoporosis": "remotion render Osteoporosis out/osteoporosis.mp4 --crf=24",
     "hernia": "remotion render HerniaDisco out/hernia-de-disco.mp4 --crf=24",
     "tunel": "remotion render TunelCarpiano out/tunel-carpiano.mp4 --crf=24",
-    "fascitis": "remotion render FascitisPlantar out/fascitis-plantar.mp4 --crf=24"
+    "fascitis": "remotion render FascitisPlantar out/fascitis-plantar.mp4 --crf=24",
+    "colon": "remotion render ColonIrritable out/colon-irritable.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

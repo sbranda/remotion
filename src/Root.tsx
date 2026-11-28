@@ -1,4 +1,5 @@
 import React from "react";
+import { ColonIrritable, DURACION_COLON } from "./colon/ColonIrritable";
 import { DURACION_FASCITIS, FascitisPlantar } from "./fascitis/FascitisPlantar";
 import { DURACION_TUNEL, TunelCarpiano } from "./tunel/TunelCarpiano";
 import { DURACION_HERNIA, HerniaDisco } from "./hernia/HerniaDisco";
@@ -230,5 +231,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TunelCarpiano" component={TunelCarpiano} durationInFrames={DURACION_TUNEL} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: fascitis plantar, estilo cómic */}
     <Composition id="FascitisPlantar" component={FascitisPlantar} durationInFrames={DURACION_FASCITIS} fps={30} width={1080} height={1920} />
+    {/* Reel de 3 minutos: colon irritable y eje intestino–cerebro, estilo pizarrón */}
+    <Composition id="ColonIrritable" component={ColonIrritable} durationInFrames={DURACION_COLON} fps={30} width={1080} height={1920} />
   </>
 );
