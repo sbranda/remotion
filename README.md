@@ -1046,3 +1046,11 @@ Reel `TunelCarpiano` (`src/tunel/TunelCarpiano.tsx`): gancho con un celular que 
 ```bash
 npm run tunel   # → out/tunel-carpiano.mp4
 ```
+
+## Fascitis plantar: el dolor de talón al levantarte (90 s, Remotion, estilo cómic)
+
+Reel `FascitisPlantar` (`src/fascitis/FascitisPlantar.tsx`): "¿el primer paso es como pisar un vidrio?", el pie de costado con la fascia como la cuerda de un arco y el punto de dolor en el talón, por qué duele a la mañana (de noche el pie en punta acorta la fascia; el primer paso la estira de golpe, con medidor de dolor que baja paso a paso), causas, el mito del espolón, 3 ejercicios animados (botella fría, gemelos, toalla), qué más ayuda y cierre. Música original enérgica.
+
+```bash
+npm run fascitis   # → out/fascitis-plantar.mp4
+```
