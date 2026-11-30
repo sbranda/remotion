@@ -1,6 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { C, F } from "./estilo";
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { FONT } from "./estilo";
 
 type Ease = (t: number) => number;
 
@@ -59,27 +59,10 @@ export const Foto: React.FC<{
   );
 };
 
-export const Velos: React.FC<{ soloVineta?: boolean }> = ({ soloVineta }) => (
+export const Velos: React.FC = () => (
   <>
-    {!soloVineta && (
-      <>
-        <div
-          style={{
-            position: "absolute", left: 0, top: 0, width: 1080, height: 760,
-            background: "linear-gradient(180deg, rgba(5,6,7,.78) 0%, rgba(5,6,7,.35) 55%, rgba(5,6,7,0) 100%)",
-          }}
-        />
-        <div
-          style={{
-            position: "absolute", left: 0, bottom: 0, width: 1080, height: 1100,
-            background: "linear-gradient(0deg, rgba(5,6,7,.92) 0%, rgba(5,6,7,.6) 45%, rgba(5,6,7,0) 100%)",
-          }}
-        />
-      </>
-    )}
-    <AbsoluteFill
-      style={{ background: "radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%)" }}
-    />
+    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 864, background: "linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%)" }} />
+    <div style={{ position: "absolute", left: 0, bottom: 0, width: 1080, height: 1000, background: "linear-gradient(0deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.45) 50%, rgba(0,0,0,0) 100%)" }} />
   </>
 );
 
@@ -125,24 +108,31 @@ export const Entra: React.FC<{
   );
 };
 
-export const estilos = {
-  kicker: {
-    font: `500 30px/1.2 ${F.titular}`,
-    letterSpacing: ".18em",
-    textTransform: "uppercase",
-    color: "rgba(244,239,230,.85)",
-  } as React.CSSProperties,
-  etiqueta: {
-    font: `500 28px/1 ${F.titular}`,
-    letterSpacing: ".2em",
-    textTransform: "uppercase",
-    color: "rgba(244,239,230,.7)",
-  } as React.CSSProperties,
-  cifra: {
-    font: `700 150px/1 ${F.titular}`,
-    letterSpacing: "-.01em",
-    color: C.tinta,
-    fontVariantNumeric: "tabular-nums",
-    textShadow: "0 6px 30px rgba(0,0,0,.6)",
-  } as React.CSSProperties,
+/** Tarjeta informativa con borde de color, igual que las del reel de Punta Tombo. */
+export const Tarjeta: React.FC<{
+  color: string;
+  tag: React.ReactNode;
+  titulo: React.ReactNode;
+  cuerpo?: React.ReactNode;
+  desde: number;
+  hasta?: number;
+}> = ({ color, tag, titulo, cuerpo, desde, hasta }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < desde) return null;
+  const p = spring({ frame: f - desde, fps, config: { damping: 15 } });
+  const fuera = hasta === undefined ? 1 : tramo(f, hasta, hasta + 12, 1, 0);
+  return (
+    <div
+      style={{
+        position: "absolute", left: 60, top: 230, width: 960, opacity: Math.min(1, p) * fuera,
+        transform: `translateY(${(1 - p) * -40}px)`, background: "rgba(14,20,30,.72)", borderRadius: 30,
+        borderLeft: `12px solid ${color}`, padding: "30px 38px", fontFamily: FONT, color: "white", boxShadow: "0 16px 40px rgba(0,0,0,.35)",
+      }}
+    >
+      <span style={{ display: "inline-block", background: color, fontSize: 28, fontWeight: 700, letterSpacing: 2, padding: "6px 16px", borderRadius: 10, lineHeight: 1.2 }}>{tag}</span>
+      <div style={{ fontSize: 54, fontWeight: 700, margin: "16px 0 8px", lineHeight: 1.1 }}>{titulo}</div>
+      {cuerpo && <div style={{ fontSize: 40, fontWeight: 500, lineHeight: 1.3, opacity: 0.95 }}>{cuerpo}</div>}
+    </div>
+  );
 };

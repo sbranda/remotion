@@ -7,4 +7,5 @@ for (const sub of ["imagenes", "voz", "audio", "fuentes"]) {
   cpSync(new URL(sub, shared), destino, { recursive: true });
 }
 cpSync(new URL("linea-de-tiempo.json", shared), new URL("../src/linea-de-tiempo.json", import.meta.url));
+cpSync(new URL("formato.json", shared), new URL("../src/formato.json", import.meta.url));
 console.log("Recursos copiados a public/ y src/linea-de-tiempo.json");

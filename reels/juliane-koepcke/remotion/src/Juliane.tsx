@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { Arroyo, Asientos, Caida, Cierre, Madereros, Rayo } from "./escenas";
-import { C, F, FPS, LT, fuentesCss, s } from "./estilo";
+import { ACENTO, FMT, FONT, FPS, LT, fuentesCss, s } from "./estilo";
 import { tramo } from "./piezas";
 
 const ESCENAS: Record<string, React.FC> = {
@@ -19,7 +19,7 @@ const useFuentes = () => {
   React.useEffect(() => {
     document.fonts.ready.then(() =>
       Promise.all(
-        ["500 10px 'Reel Titular'", "700 10px 'Reel Titular'", "500 10px 'Reel Texto'", "800 10px 'Reel Texto'", "italic 400 10px 'Reel Cita'", "italic 500 10px 'Reel Cita'"].map((f) => document.fonts.load(f)),
+        ["500 10px 'Reel Fredoka'", "600 10px 'Reel Fredoka'", "700 10px 'Reel Fredoka'"].map((f) => document.fonts.load(f)),
       ).then(() => continueRender(handle)),
     );
   }, [handle]);
@@ -37,12 +37,12 @@ const Subtitulos: React.FC = () => {
       <div style={{ maxWidth: 768, opacity: entra, transform: `translateY(${14 * (1 - entra)}px)` }}>
         <span
           style={{
-            font: `800 54px/1.24 ${F.texto}`, letterSpacing: "-0.01em", background: "rgba(5,6,7,.55)", padding: "6px 20px 10px",
-            borderRadius: 16, WebkitBoxDecorationBreak: "clone", boxDecorationBreak: "clone", textShadow: "0 2px 10px rgba(0,0,0,.6)",
+            font: `600 56px/1.25 ${FONT}`, color: "white", background: "rgba(14,20,30,.6)", padding: "6px 22px 10px",
+            borderRadius: 18, WebkitBoxDecorationBreak: "clone", boxDecorationBreak: "clone", textShadow: "0 2px 8px rgba(0,0,0,.5)",
           }}
         >
           {grupo.palabras.map((p, i) => {
-            const color = t < p.inicio ? C.tintaSuave : t < p.fin ? C.ambar : C.tinta;
+            const color = t < p.inicio ? "rgba(255,255,255,0.6)" : t < p.fin ? ACENTO : "white";
             return (
               <React.Fragment key={i}>
                 <span style={{ color }}>{p.texto}</span>
@@ -67,8 +67,8 @@ const Ambiente: React.FC = () => {
         if (f < ini || f >= fin) return null;
         const o = Math.min(tramo(f, ini, ini + s(0.3), 0, 1), tramo(f, fin - s(0.32), fin - s(0.02), 1, 0));
         return (
-          <div key={i} style={{ position: "absolute", left: 120, top: 1000, width: 768, textAlign: "center", opacity: o, transform: `translateY(${8 * (1 - Math.min(1, o * 2))}px)` }}>
-            <span style={{ font: `400 italic 42px/1 ${F.cita}`, letterSpacing: ".02em", color: "rgba(244,239,230,.82)", textShadow: "0 2px 12px rgba(0,0,0,.85)" }}>
+          <div key={i} style={{ position: "absolute", left: 120, top: 1004, width: 768, textAlign: "center", opacity: o, transform: `translateY(${8 * (1 - Math.min(1, o * 2))}px)` }}>
+            <span style={{ font: `500 36px/1 ${FONT}`, letterSpacing: 1, color: "rgba(255,255,255,.85)", textShadow: "0 2px 10px rgba(0,0,0,.9)" }}>
               [ {a.texto} ]
             </span>
           </div>
@@ -78,22 +78,40 @@ const Ambiente: React.FC = () => {
   );
 };
 
-const Progreso: React.FC = () => {
+/** Cabecera "HISTORIA ÚNICA" con barra de capítulos, y la firma abajo a la derecha (formato Punta Tombo). */
+const Marco: React.FC = () => {
   const f = useCurrentFrame();
+  const t = f / FPS;
+  const actual = LT.escenas.findIndex((e) => t >= e.inicio && t < e.inicio + e.duracion);
+  const esc = LT.escenas[Math.max(0, actual)];
+  const capOp = tramo(f, s(esc.inicio + 0.15), s(esc.inicio + 0.65), 0, 1);
+  const sombra = "0 2px 8px rgba(0,0,0,.6)";
   return (
-    <div
-      style={{
-        position: "absolute", left: 0, top: 0, width: 1080, height: 6, background: C.ambar, transformOrigin: "0 50%",
-        transform: `scaleX(${f / (LT.duracion * FPS)})`,
-      }}
-    />
+    <div style={{ fontFamily: FONT }}>
+      <div style={{ position: "absolute", left: 60, top: 52, width: 960, fontSize: 34, fontWeight: 700, letterSpacing: 6, color: ACENTO, textShadow: sombra }}>
+        {FMT.cabecera}
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 112, width: 960, display: "flex", gap: 10 }}>
+        {LT.escenas.map((e, i) => (
+          <div key={e.id} style={{ flex: 1, height: 8, borderRadius: 4, background: "rgba(255,255,255,.35)", overflow: "hidden" }}>
+            <div style={{ width: "100%", height: 8, background: ACENTO, transformOrigin: "0 50%", transform: `scaleX(${tramo(f, s(e.inicio), s(e.inicio + e.duracion), 0, 1)})` }} />
+          </div>
+        ))}
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 150, width: 960, color: "white", fontSize: 32, fontWeight: 600, textShadow: sombra, opacity: capOp }}>
+        {(FMT.capitulos as Record<string, string>)[esc.id]}
+      </div>
+      <div style={{ position: "absolute", right: 48, bottom: 60, fontSize: 40, fontWeight: 600, color: "rgba(255,255,255,0.7)", textShadow: "0 2px 6px rgba(0,0,0,0.6)", letterSpacing: 1 }}>
+        {FMT.firma}
+      </div>
+    </div>
   );
 };
 
 export const Juliane: React.FC = () => {
   useFuentes();
   return (
-    <AbsoluteFill style={{ background: C.fondo, color: C.tinta, fontFamily: F.texto }}>
+    <AbsoluteFill style={{ background: "#000", color: "white", fontFamily: FONT }}>
       <style>{fuentesCss}</style>
       {LT.escenas.map((e) => {
         const Escena = ESCENAS[e.id];
@@ -107,7 +125,7 @@ export const Juliane: React.FC = () => {
       })}
       <Ambiente />
       <Subtitulos />
-      <Progreso />
+      <Marco />
       <Audio src={staticFile("audio/ambiente.wav")} />
       {LT.voces.map((v) => (
         <Sequence key={v.id} name={`voz ${v.id}`} from={s(v.inicio)} durationInFrames={Math.ceil(v.duracion * FPS)} layout="none">

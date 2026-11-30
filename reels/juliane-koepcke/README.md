@@ -5,6 +5,7 @@ Guion, historia y descripción para Instagram: [historia-y-descripcion.md](histo
 
 ## Estructura
 
+- Formato "Historia única" (igual al reel de Punta Tombo): letra Fredoka, "HISTORIA ÚNICA" y barra de capítulos arriba, tarjetas con borde de color y "@sebranda" abajo a la derecha. Textos, colores y firma en `shared/formato.json`.
 - `shared/`: todo lo que comparten las dos versiones.
   - `imagenes/`: las 5 imágenes generadas con IA.
   - `voz/`: la narración, una frase por archivo (Kokoro, voz `ef_dora`, generada con `npx hyperframes tts`).
