@@ -1,0 +1,1230 @@
+{
+  "fps": 30,
+  "ancho": 1080,
+  "alto": 1920,
+  "duracion": 57.699,
+  "escenas": [
+    {
+      "id": "caida",
+      "imagen": "imagenes/01-caida.jpg",
+      "inicio": 0.0,
+      "duracion": 8.489
+    },
+    {
+      "id": "rayo",
+      "imagen": "imagenes/02-rayo.jpg",
+      "inicio": 8.489,
+      "duracion": 10.517
+    },
+    {
+      "id": "asientos",
+      "imagen": "imagenes/03-asientos.jpg",
+      "inicio": 19.007,
+      "duracion": 9.564
+    },
+    {
+      "id": "arroyo",
+      "imagen": "imagenes/04-arroyo.jpg",
+      "inicio": 28.571,
+      "duracion": 10.631
+    },
+    {
+      "id": "madereros",
+      "imagen": "imagenes/05-madereros.jpg",
+      "inicio": 39.201,
+      "duracion": 6.867
+    },
+    {
+      "id": "cierre",
+      "imagen": "imagenes/04-arroyo.jpg",
+      "inicio": 46.068,
+      "duracion": 11.631
+    }
+  ],
+  "voces": [
+    {
+      "id": "l1",
+      "src": "voz/l1.wav",
+      "inicio": 0.8,
+      "duracion": 7.189
+    },
+    {
+      "id": "l2",
+      "src": "voz/l2.wav",
+      "inicio": 9.089,
+      "duracion": 4.907
+    },
+    {
+      "id": "l3",
+      "src": "voz/l3.wav",
+      "inicio": 14.496,
+      "duracion": 4.011
+    },
+    {
+      "id": "l4",
+      "src": "voz/l4.wav",
+      "inicio": 20.007,
+      "duracion": 8.064
+    },
+    {
+      "id": "l5",
+      "src": "voz/l5.wav",
+      "inicio": 29.071,
+      "duracion": 5.291
+    },
+    {
+      "id": "l6",
+      "src": "voz/l6.wav",
+      "inicio": 34.861,
+      "duracion": 3.84
+    },
+    {
+      "id": "l7",
+      "src": "voz/l7.wav",
+      "inicio": 39.701,
+      "duracion": 5.867
+    },
+    {
+      "id": "l8",
+      "src": "voz/l8.wav",
+      "inicio": 46.868,
+      "duracion": 3.435
+    },
+    {
+      "id": "l9",
+      "src": "voz/l9.wav",
+      "inicio": 50.803,
+      "duracion": 4.096
+    }
+  ],
+  "subtitulos": [
+    {
+      "id": "s01",
+      "locucion": "l1",
+      "texto": "En Nochebuena de 1971,",
+      "inicio": 0.8,
+      "fin": 3.373,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 0.8,
+          "fin": 1.131
+        },
+        {
+          "texto": "Nochebuena",
+          "inicio": 1.131,
+          "fin": 2.221
+        },
+        {
+          "texto": "de",
+          "inicio": 2.221,
+          "fin": 2.552
+        },
+        {
+          "texto": "1971,",
+          "inicio": 2.552,
+          "fin": 3.073
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "locucion": "l1",
+      "texto": "una chica de 17 años cayó",
+      "inicio": 3.373,
+      "fin": 5.082,
+      "palabras": [
+        {
+          "texto": "una",
+          "inicio": 3.373,
+          "fin": 3.638
+        },
+        {
+          "texto": "chica",
+          "inicio": 3.638,
+          "fin": 4.021
+        },
+        {
+          "texto": "de",
+          "inicio": 4.021,
+          "fin": 4.227
+        },
+        {
+          "texto": "17",
+          "inicio": 4.227,
+          "fin": 4.434
+        },
+        {
+          "texto": "años",
+          "inicio": 4.434,
+          "fin": 4.758
+        },
+        {
+          "texto": "cayó",
+          "inicio": 4.758,
+          "fin": 5.082
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "locucion": "l1",
+      "texto": "3 kilómetros desde un avión…",
+      "inicio": 5.082,
+      "fin": 7.261,
+      "palabras": [
+        {
+          "texto": "3",
+          "inicio": 5.082,
+          "fin": 5.229
+        },
+        {
+          "texto": "kilómetros",
+          "inicio": 5.229,
+          "fin": 5.907
+        },
+        {
+          "texto": "desde",
+          "inicio": 5.907,
+          "fin": 6.29
+        },
+        {
+          "texto": "un",
+          "inicio": 6.29,
+          "fin": 6.496
+        },
+        {
+          "texto": "avión…",
+          "inicio": 6.496,
+          "fin": 6.879
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "locucion": "l1",
+      "texto": "y sobrevivió.",
+      "inicio": 7.261,
+      "fin": 8.589,
+      "palabras": [
+        {
+          "texto": "y",
+          "inicio": 7.261,
+          "fin": 7.391
+        },
+        {
+          "texto": "sobrevivió.",
+          "inicio": 7.391,
+          "fin": 7.989
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "locucion": "l2",
+      "texto": "Juliane Koepcke volaba",
+      "inicio": 9.089,
+      "fin": 10.237,
+      "palabras": [
+        {
+          "texto": "Juliane",
+          "inicio": 9.089,
+          "fin": 9.488
+        },
+        {
+          "texto": "Koepcke",
+          "inicio": 9.488,
+          "fin": 9.886
+        },
+        {
+          "texto": "volaba",
+          "inicio": 9.886,
+          "fin": 10.237
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "locucion": "l2",
+      "texto": "con su madre de Lima a Pucallpa,",
+      "inicio": 10.237,
+      "fin": 12.211,
+      "palabras": [
+        {
+          "texto": "con",
+          "inicio": 10.237,
+          "fin": 10.448
+        },
+        {
+          "texto": "su",
+          "inicio": 10.448,
+          "fin": 10.612
+        },
+        {
+          "texto": "madre",
+          "inicio": 10.612,
+          "fin": 10.917
+        },
+        {
+          "texto": "de",
+          "inicio": 10.917,
+          "fin": 11.081
+        },
+        {
+          "texto": "Lima",
+          "inicio": 11.081,
+          "fin": 11.339
+        },
+        {
+          "texto": "a",
+          "inicio": 11.339,
+          "fin": 11.456
+        },
+        {
+          "texto": "Pucallpa,",
+          "inicio": 11.456,
+          "fin": 11.901
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "locucion": "l2",
+      "texto": "para pasar la Navidad",
+      "inicio": 12.211,
+      "fin": 13.324,
+      "palabras": [
+        {
+          "texto": "para",
+          "inicio": 12.211,
+          "fin": 12.466
+        },
+        {
+          "texto": "pasar",
+          "inicio": 12.466,
+          "fin": 12.768
+        },
+        {
+          "texto": "la",
+          "inicio": 12.768,
+          "fin": 12.93
+        },
+        {
+          "texto": "Navidad",
+          "inicio": 12.93,
+          "fin": 13.324
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "locucion": "l2",
+      "texto": "con su padre.",
+      "inicio": 13.324,
+      "fin": 14.496,
+      "palabras": [
+        {
+          "texto": "con",
+          "inicio": 13.324,
+          "fin": 13.532
+        },
+        {
+          "texto": "su",
+          "inicio": 13.532,
+          "fin": 13.695
+        },
+        {
+          "texto": "padre.",
+          "inicio": 13.695,
+          "fin": 13.996
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "locucion": "l3",
+      "texto": "En plena tormenta,",
+      "inicio": 14.496,
+      "fin": 15.537,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 14.496,
+          "fin": 14.683
+        },
+        {
+          "texto": "plena",
+          "inicio": 14.683,
+          "fin": 15.03
+        },
+        {
+          "texto": "tormenta,",
+          "inicio": 15.03,
+          "fin": 15.537
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "locucion": "l3",
+      "texto": "un rayo alcanzó el avión.",
+      "inicio": 15.537,
+      "fin": 17.368,
+      "palabras": [
+        {
+          "texto": "un",
+          "inicio": 15.537,
+          "fin": 15.724
+        },
+        {
+          "texto": "rayo",
+          "inicio": 15.724,
+          "fin": 16.017
+        },
+        {
+          "texto": "alcanzó",
+          "inicio": 16.017,
+          "fin": 16.471
+        },
+        {
+          "texto": "el",
+          "inicio": 16.471,
+          "fin": 16.658
+        },
+        {
+          "texto": "avión.",
+          "inicio": 16.658,
+          "fin": 17.004
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "locucion": "l3",
+      "texto": "Y se partió en el aire.",
+      "inicio": 17.368,
+      "fin": 19.107,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 17.368,
+          "fin": 17.477
+        },
+        {
+          "texto": "se",
+          "inicio": 17.477,
+          "fin": 17.631
+        },
+        {
+          "texto": "partió",
+          "inicio": 17.631,
+          "fin": 17.959
+        },
+        {
+          "texto": "en",
+          "inicio": 17.959,
+          "fin": 18.112
+        },
+        {
+          "texto": "el",
+          "inicio": 18.112,
+          "fin": 18.266
+        },
+        {
+          "texto": "aire.",
+          "inicio": 18.266,
+          "fin": 18.507
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "locucion": "l4",
+      "texto": "Despertó en el suelo",
+      "inicio": 20.007,
+      "fin": 21.115,
+      "palabras": [
+        {
+          "texto": "Despertó",
+          "inicio": 20.007,
+          "fin": 20.464
+        },
+        {
+          "texto": "en",
+          "inicio": 20.464,
+          "fin": 20.633
+        },
+        {
+          "texto": "el",
+          "inicio": 20.633,
+          "fin": 20.802
+        },
+        {
+          "texto": "suelo",
+          "inicio": 20.802,
+          "fin": 21.115
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "locucion": "l4",
+      "texto": "de la selva, todavía atada",
+      "inicio": 21.115,
+      "fin": 22.488,
+      "palabras": [
+        {
+          "texto": "de",
+          "inicio": 21.115,
+          "fin": 21.283
+        },
+        {
+          "texto": "la",
+          "inicio": 21.283,
+          "fin": 21.452
+        },
+        {
+          "texto": "selva,",
+          "inicio": 21.452,
+          "fin": 21.765
+        },
+        {
+          "texto": "todavía",
+          "inicio": 21.765,
+          "fin": 22.175
+        },
+        {
+          "texto": "atada",
+          "inicio": 22.175,
+          "fin": 22.488
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "locucion": "l4",
+      "texto": "a su fila de asientos.",
+      "inicio": 22.488,
+      "fin": 24.067,
+      "palabras": [
+        {
+          "texto": "a",
+          "inicio": 22.488,
+          "fin": 22.608
+        },
+        {
+          "texto": "su",
+          "inicio": 22.608,
+          "fin": 22.777
+        },
+        {
+          "texto": "fila",
+          "inicio": 22.777,
+          "fin": 23.042
+        },
+        {
+          "texto": "de",
+          "inicio": 23.042,
+          "fin": 23.211
+        },
+        {
+          "texto": "asientos.",
+          "inicio": 23.211,
+          "fin": 23.668
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "locucion": "l4",
+      "texto": "Tenía la clavícula rota,",
+      "inicio": 24.067,
+      "fin": 25.349,
+      "palabras": [
+        {
+          "texto": "Tenía",
+          "inicio": 24.067,
+          "fin": 24.388
+        },
+        {
+          "texto": "la",
+          "inicio": 24.388,
+          "fin": 24.56
+        },
+        {
+          "texto": "clavícula",
+          "inicio": 24.56,
+          "fin": 25.078
+        },
+        {
+          "texto": "rota,",
+          "inicio": 25.078,
+          "fin": 25.349
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "locucion": "l4",
+      "texto": "un corte profundo en el brazo…",
+      "inicio": 25.349,
+      "fin": 27.253,
+      "palabras": [
+        {
+          "texto": "un",
+          "inicio": 25.349,
+          "fin": 25.521
+        },
+        {
+          "texto": "corte",
+          "inicio": 25.521,
+          "fin": 25.842
+        },
+        {
+          "texto": "profundo",
+          "inicio": 25.842,
+          "fin": 26.31
+        },
+        {
+          "texto": "en",
+          "inicio": 26.31,
+          "fin": 26.482
+        },
+        {
+          "texto": "el",
+          "inicio": 26.482,
+          "fin": 26.655
+        },
+        {
+          "texto": "brazo…",
+          "inicio": 26.655,
+          "fin": 26.975
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "locucion": "l4",
+      "texto": "y estaba sola.",
+      "inicio": 27.253,
+      "fin": 28.671,
+      "palabras": [
+        {
+          "texto": "y",
+          "inicio": 27.253,
+          "fin": 27.385
+        },
+        {
+          "texto": "estaba",
+          "inicio": 27.385,
+          "fin": 27.781
+        },
+        {
+          "texto": "sola.",
+          "inicio": 27.781,
+          "fin": 28.071
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "locucion": "l5",
+      "texto": "Sus padres, biólogos,",
+      "inicio": 29.071,
+      "fin": 30.236,
+      "palabras": [
+        {
+          "texto": "Sus",
+          "inicio": 29.071,
+          "fin": 29.315
+        },
+        {
+          "texto": "padres,",
+          "inicio": 29.315,
+          "fin": 29.721
+        },
+        {
+          "texto": "biólogos,",
+          "inicio": 29.721,
+          "fin": 30.236
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "locucion": "l5",
+      "texto": "le habían enseñado una regla:",
+      "inicio": 30.236,
+      "fin": 32.33,
+      "palabras": [
+        {
+          "texto": "le",
+          "inicio": 30.236,
+          "fin": 30.426
+        },
+        {
+          "texto": "habían",
+          "inicio": 30.426,
+          "fin": 30.833
+        },
+        {
+          "texto": "enseñado",
+          "inicio": 30.833,
+          "fin": 31.348
+        },
+        {
+          "texto": "una",
+          "inicio": 31.348,
+          "fin": 31.592
+        },
+        {
+          "texto": "regla:",
+          "inicio": 31.592,
+          "fin": 31.944
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "locucion": "l5",
+      "texto": "si te perdés en la selva,",
+      "inicio": 32.33,
+      "fin": 33.637,
+      "palabras": [
+        {
+          "texto": "si",
+          "inicio": 32.33,
+          "fin": 32.493
+        },
+        {
+          "texto": "te",
+          "inicio": 32.493,
+          "fin": 32.657
+        },
+        {
+          "texto": "perdés",
+          "inicio": 32.657,
+          "fin": 33.007
+        },
+        {
+          "texto": "en",
+          "inicio": 33.007,
+          "fin": 33.17
+        },
+        {
+          "texto": "la",
+          "inicio": 33.17,
+          "fin": 33.334
+        },
+        {
+          "texto": "selva,",
+          "inicio": 33.334,
+          "fin": 33.637
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "locucion": "l5",
+      "texto": "seguí el agua.",
+      "inicio": 33.637,
+      "fin": 34.861,
+      "palabras": [
+        {
+          "texto": "seguí",
+          "inicio": 33.637,
+          "fin": 33.941
+        },
+        {
+          "texto": "el",
+          "inicio": 33.941,
+          "fin": 34.104
+        },
+        {
+          "texto": "agua.",
+          "inicio": 34.104,
+          "fin": 34.361
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "locucion": "l6",
+      "texto": "Y eso hizo.",
+      "inicio": 34.861,
+      "fin": 35.689,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 34.861,
+          "fin": 34.987
+        },
+        {
+          "texto": "eso",
+          "inicio": 34.987,
+          "fin": 35.212
+        },
+        {
+          "texto": "hizo.",
+          "inicio": 35.212,
+          "fin": 35.488
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "locucion": "l6",
+      "texto": "Caminó por el arroyo,",
+      "inicio": 35.689,
+      "fin": 36.853,
+      "palabras": [
+        {
+          "texto": "Caminó",
+          "inicio": 35.689,
+          "fin": 36.069
+        },
+        {
+          "texto": "por",
+          "inicio": 36.069,
+          "fin": 36.297
+        },
+        {
+          "texto": "el",
+          "inicio": 36.297,
+          "fin": 36.474
+        },
+        {
+          "texto": "arroyo,",
+          "inicio": 36.474,
+          "fin": 36.853
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "locucion": "l6",
+      "texto": "día tras día, herida y sin comida.",
+      "inicio": 36.853,
+      "fin": 39.301,
+      "palabras": [
+        {
+          "texto": "día",
+          "inicio": 36.853,
+          "fin": 37.081
+        },
+        {
+          "texto": "tras",
+          "inicio": 37.081,
+          "fin": 37.36
+        },
+        {
+          "texto": "día,",
+          "inicio": 37.36,
+          "fin": 37.588
+        },
+        {
+          "texto": "herida",
+          "inicio": 37.588,
+          "fin": 37.967
+        },
+        {
+          "texto": "y",
+          "inicio": 37.967,
+          "fin": 38.094
+        },
+        {
+          "texto": "sin",
+          "inicio": 38.094,
+          "fin": 38.322
+        },
+        {
+          "texto": "comida.",
+          "inicio": 38.322,
+          "fin": 38.701
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "locucion": "l7",
+      "texto": "Al noveno día llegó",
+      "inicio": 39.701,
+      "fin": 40.741,
+      "palabras": [
+        {
+          "texto": "Al",
+          "inicio": 39.701,
+          "fin": 39.867
+        },
+        {
+          "texto": "noveno",
+          "inicio": 39.867,
+          "fin": 40.221
+        },
+        {
+          "texto": "día",
+          "inicio": 40.221,
+          "fin": 40.434
+        },
+        {
+          "texto": "llegó",
+          "inicio": 40.434,
+          "fin": 40.741
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "locucion": "l7",
+      "texto": "a un refugio de madereros.",
+      "inicio": 40.741,
+      "fin": 42.472,
+      "palabras": [
+        {
+          "texto": "a",
+          "inicio": 40.741,
+          "fin": 40.859
+        },
+        {
+          "texto": "un",
+          "inicio": 40.859,
+          "fin": 41.025
+        },
+        {
+          "texto": "refugio",
+          "inicio": 41.025,
+          "fin": 41.426
+        },
+        {
+          "texto": "de",
+          "inicio": 41.426,
+          "fin": 41.592
+        },
+        {
+          "texto": "madereros.",
+          "inicio": 41.592,
+          "fin": 42.088
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "locucion": "l7",
+      "texto": "Allí la encontraron,",
+      "inicio": 42.472,
+      "fin": 43.674,
+      "palabras": [
+        {
+          "texto": "Allí",
+          "inicio": 42.472,
+          "fin": 42.738
+        },
+        {
+          "texto": "la",
+          "inicio": 42.738,
+          "fin": 42.906
+        },
+        {
+          "texto": "encontraron,",
+          "inicio": 42.906,
+          "fin": 43.509
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "locucion": "l7",
+      "texto": "y la llevaron en canoa",
+      "inicio": 43.674,
+      "fin": 44.797,
+      "palabras": [
+        {
+          "texto": "y",
+          "inicio": 43.674,
+          "fin": 43.784
+        },
+        {
+          "texto": "la",
+          "inicio": 43.784,
+          "fin": 43.938
+        },
+        {
+          "texto": "llevaron",
+          "inicio": 43.938,
+          "fin": 44.357
+        },
+        {
+          "texto": "en",
+          "inicio": 44.357,
+          "fin": 44.511
+        },
+        {
+          "texto": "canoa",
+          "inicio": 44.511,
+          "fin": 44.797
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "locucion": "l7",
+      "texto": "hasta un pueblo.",
+      "inicio": 44.797,
+      "fin": 46.168,
+      "palabras": [
+        {
+          "texto": "hasta",
+          "inicio": 44.797,
+          "fin": 45.083
+        },
+        {
+          "texto": "un",
+          "inicio": 45.083,
+          "fin": 45.238
+        },
+        {
+          "texto": "pueblo.",
+          "inicio": 45.238,
+          "fin": 45.568
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "locucion": "l8",
+      "texto": "De las 92 personas a bordo,",
+      "inicio": 46.868,
+      "fin": 49.113,
+      "palabras": [
+        {
+          "texto": "De",
+          "inicio": 46.868,
+          "fin": 47.115
+        },
+        {
+          "texto": "las",
+          "inicio": 47.115,
+          "fin": 47.433
+        },
+        {
+          "texto": "92",
+          "inicio": 47.433,
+          "fin": 47.68
+        },
+        {
+          "texto": "personas",
+          "inicio": 47.68,
+          "fin": 48.351
+        },
+        {
+          "texto": "a",
+          "inicio": 48.351,
+          "fin": 48.527
+        },
+        {
+          "texto": "bordo,",
+          "inicio": 48.527,
+          "fin": 48.986
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "locucion": "l8",
+      "texto": "sobrevivió solo una.",
+      "inicio": 49.113,
+      "fin": 50.803,
+      "palabras": [
+        {
+          "texto": "sobrevivió",
+          "inicio": 49.113,
+          "fin": 49.749
+        },
+        {
+          "texto": "solo",
+          "inicio": 49.749,
+          "fin": 50.054
+        },
+        {
+          "texto": "una.",
+          "inicio": 50.054,
+          "fin": 50.303
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "locucion": "l9",
+      "texto": "Hoy Juliane es bióloga…",
+      "inicio": 50.803,
+      "fin": 52.373,
+      "palabras": [
+        {
+          "texto": "Hoy",
+          "inicio": 50.803,
+          "fin": 51.033
+        },
+        {
+          "texto": "Juliane",
+          "inicio": 51.033,
+          "fin": 51.469
+        },
+        {
+          "texto": "es",
+          "inicio": 51.469,
+          "fin": 51.649
+        },
+        {
+          "texto": "bióloga…",
+          "inicio": 51.649,
+          "fin": 52.085
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "locucion": "l9",
+      "texto": "y protege la misma selva",
+      "inicio": 52.373,
+      "fin": 53.602,
+      "palabras": [
+        {
+          "texto": "y",
+          "inicio": 52.373,
+          "fin": 52.485
+        },
+        {
+          "texto": "protege",
+          "inicio": 52.485,
+          "fin": 52.865
+        },
+        {
+          "texto": "la",
+          "inicio": 52.865,
+          "fin": 53.021
+        },
+        {
+          "texto": "misma",
+          "inicio": 53.021,
+          "fin": 53.312
+        },
+        {
+          "texto": "selva",
+          "inicio": 53.312,
+          "fin": 53.602
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "locucion": "l9",
+      "texto": "que casi le quita la vida.",
+      "inicio": 53.602,
+      "fin": 55.699,
+      "palabras": [
+        {
+          "texto": "que",
+          "inicio": 53.602,
+          "fin": 53.804
+        },
+        {
+          "texto": "casi",
+          "inicio": 53.804,
+          "fin": 54.049
+        },
+        {
+          "texto": "le",
+          "inicio": 54.049,
+          "fin": 54.206
+        },
+        {
+          "texto": "quita",
+          "inicio": 54.206,
+          "fin": 54.496
+        },
+        {
+          "texto": "la",
+          "inicio": 54.496,
+          "fin": 54.653
+        },
+        {
+          "texto": "vida.",
+          "inicio": 54.653,
+          "fin": 54.899
+        }
+      ]
+    }
+  ],
+  "marcas": {
+    "rayo": 15.724,
+    "partio": 17.631,
+    "clavicula": 24.56,
+    "corte": 25.521,
+    "sola": 27.781,
+    "regla": 32.33,
+    "camino": 35.689,
+    "noveno": 39.867,
+    "encontraron": 42.906,
+    "pueblo": 45.238,
+    "noventaydos": 47.433,
+    "una": 50.054,
+    "biologa": 51.649
+  },
+  "ambiente": [
+    {
+      "texto": "viento",
+      "inicio": 0.3,
+      "duracion": 3.2
+    },
+    {
+      "texto": "trueno lejano",
+      "inicio": 3.9,
+      "duracion": 3.2
+    },
+    {
+      "texto": "lluvia sobre el fuselaje",
+      "inicio": 8.889,
+      "duracion": 3.6
+    },
+    {
+      "texto": "trueno",
+      "inicio": 15.624,
+      "duracion": 2.4
+    },
+    {
+      "texto": "silencio",
+      "inicio": 19.107,
+      "duracion": 1.6
+    },
+    {
+      "texto": "insectos y aves de la selva",
+      "inicio": 21.207,
+      "duracion": 4.0
+    },
+    {
+      "texto": "agua que corre",
+      "inicio": 28.871,
+      "duracion": 3.8
+    },
+    {
+      "texto": "pasos en el agua",
+      "inicio": 35.489,
+      "duracion": 3.0
+    },
+    {
+      "texto": "remos en el río",
+      "inicio": 39.501,
+      "duracion": 3.4
+    },
+    {
+      "texto": "grillos al atardecer",
+      "inicio": 44.638,
+      "duracion": 2.4
+    },
+    {
+      "texto": "viento suave",
+      "inicio": 46.368,
+      "duracion": 2.6
+    }
+  ]
+}

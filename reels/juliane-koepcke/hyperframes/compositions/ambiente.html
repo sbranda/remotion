@@ -1,0 +1,54 @@
+<template>
+  <style>
+
+@font-face { font-family: "Reel Titular"; src: url("assets/fuentes/oswald-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Titular"; src: url("assets/fuentes/oswald-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Reel Texto"; src: url("assets/fuentes/inter-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Texto"; src: url("assets/fuentes/inter-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "Reel Cita"; src: url("assets/fuentes/eb-garamond-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Reel Cita"; src: url("assets/fuentes/eb-garamond-latin-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; }
+
+    #root { position: absolute; inset: 0; }
+    .amb { position: absolute; left: 120px; top: 1000px; width: 768px; height: 60px; text-align: center; }
+    .pill { display: inline-block; font: 400 italic 42px/1 "Reel Cita", serif; letter-spacing: .02em; color: rgba(244,239,230,.82); text-shadow: 0 2px 12px rgba(0,0,0,.85); }
+  </style>
+  <div id="root" data-composition-id="ambiente" data-width="1080" data-height="1920">
+    <div id="amb0" class="clip amb" data-start="0.300" data-duration="3.200" data-track-index="0"><span id="amb0-in" class="pill">[ viento ]</span></div>
+    <div id="amb1" class="clip amb" data-start="3.900" data-duration="3.200" data-track-index="0"><span id="amb1-in" class="pill">[ trueno lejano ]</span></div>
+    <div id="amb2" class="clip amb" data-start="8.889" data-duration="3.600" data-track-index="0"><span id="amb2-in" class="pill">[ lluvia sobre el fuselaje ]</span></div>
+    <div id="amb3" class="clip amb" data-start="15.624" data-duration="2.400" data-track-index="0"><span id="amb3-in" class="pill">[ trueno ]</span></div>
+    <div id="amb4" class="clip amb" data-start="19.107" data-duration="1.600" data-track-index="0"><span id="amb4-in" class="pill">[ silencio ]</span></div>
+    <div id="amb5" class="clip amb" data-start="21.207" data-duration="4.000" data-track-index="0"><span id="amb5-in" class="pill">[ insectos y aves de la selva ]</span></div>
+    <div id="amb6" class="clip amb" data-start="28.871" data-duration="3.800" data-track-index="0"><span id="amb6-in" class="pill">[ agua que corre ]</span></div>
+    <div id="amb7" class="clip amb" data-start="35.489" data-duration="3.000" data-track-index="0"><span id="amb7-in" class="pill">[ pasos en el agua ]</span></div>
+    <div id="amb8" class="clip amb" data-start="39.501" data-duration="3.400" data-track-index="0"><span id="amb8-in" class="pill">[ remos en el río ]</span></div>
+    <div id="amb9" class="clip amb" data-start="44.638" data-duration="2.400" data-track-index="0"><span id="amb9-in" class="pill">[ grillos al atardecer ]</span></div>
+    <div id="amb10" class="clip amb" data-start="46.368" data-duration="2.600" data-track-index="0"><span id="amb10-in" class="pill">[ viento suave ]</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#amb0-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.300);
+    tl.to("#amb0-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.180);
+    tl.fromTo("#amb1-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 3.900);
+    tl.to("#amb1-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 6.780);
+    tl.fromTo("#amb2-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 8.889);
+    tl.to("#amb2-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 12.169);
+    tl.fromTo("#amb3-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 15.624);
+    tl.to("#amb3-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 17.704);
+    tl.fromTo("#amb4-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 19.107);
+    tl.to("#amb4-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 20.387);
+    tl.fromTo("#amb5-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 21.207);
+    tl.to("#amb5-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 24.887);
+    tl.fromTo("#amb6-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 28.871);
+    tl.to("#amb6-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 32.351);
+    tl.fromTo("#amb7-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 35.489);
+    tl.to("#amb7-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 38.169);
+    tl.fromTo("#amb8-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 39.501);
+    tl.to("#amb8-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 42.581);
+    tl.fromTo("#amb9-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 44.638);
+    tl.to("#amb9-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 46.718);
+    tl.fromTo("#amb10-in", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 46.368);
+    tl.to("#amb10-in", { opacity: 0, duration: 0.3, ease: "power2.in" }, 48.648);
+    window.__timelines["ambiente"] = tl;
+  </script>
+</template>

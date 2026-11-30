@@ -1,0 +1,54 @@
+<template>
+  <style>
+
+@font-face { font-family: "Reel Titular"; src: url("assets/fuentes/oswald-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Titular"; src: url("assets/fuentes/oswald-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Reel Texto"; src: url("assets/fuentes/inter-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Texto"; src: url("assets/fuentes/inter-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "Reel Cita"; src: url("assets/fuentes/eb-garamond-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Reel Cita"; src: url("assets/fuentes/eb-garamond-latin-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; }
+
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #050607; color: #F4EFE6; font-family: "Reel Texto", sans-serif; }
+.foto { position: absolute; left: -60px; top: -100px; width: 1200px; height: 2120px; }
+.foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.velo-sup { position: absolute; left: 0; top: 0; width: 1080px; height: 760px; background: linear-gradient(180deg, rgba(5,6,7,.78) 0%, rgba(5,6,7,.35) 55%, rgba(5,6,7,0) 100%); }
+.velo-inf { position: absolute; left: 0; bottom: 0; width: 1080px; height: 1100px; background: linear-gradient(0deg, rgba(5,6,7,.92) 0%, rgba(5,6,7,.6) 45%, rgba(5,6,7,0) 100%); }
+.vineta { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); }
+.negro { position: absolute; inset: 0; background: #000; }
+.kicker { position: absolute; left: 120px; top: 300px; width: 760px; font: 500 30px/1.2 "Reel Titular", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: rgba(244,239,230,.85); }
+.kicker b { color: #FFC94A; font-weight: 700; }
+.etiqueta { font: 500 28px/1 "Reel Titular", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: rgba(244,239,230,.7); }
+.cifra { font: 700 150px/1 "Reel Titular", sans-serif; letter-spacing: -.01em; color: #F4EFE6; font-variant-numeric: tabular-nums; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+
+  </style>
+  <div id="root" data-composition-id="asientos" data-width="1080" data-height="1920">
+    <div id="asientos-foto" class="foto"><img id="asientos-img" src="assets/imagenes/03-asientos.jpg" alt="" /></div>
+    <div class="velo-sup"></div>
+    <div class="velo-inf"></div>
+    <div class="vineta"></div>
+    <div id="asientos-dia" style="position:absolute; left:120px; top:300px; width:600px;">
+      <div class="etiqueta">25 de diciembre</div>
+      <div class="cifra" style="font-size:120px; margin-top:10px;">DÍA 1</div>
+    </div>
+    <div id="asientos-heridas" style="position:absolute; left:120px; top:520px; width:760px;">
+      <div id="asientos-h0" style="display:flex; align-items:center; gap:16px; margin-top:18px;"><span style="width:14px; height:14px; border-radius:50%; background:#FF4B3E; box-shadow:0 0 12px #FF4B3E;"></span><span style="font:500 40px/1.15 'Reel Titular'; letter-spacing:.04em; text-transform:uppercase;">Clavícula rota</span></div>
+      <div id="asientos-h1" style="display:flex; align-items:center; gap:16px; margin-top:18px;"><span style="width:14px; height:14px; border-radius:50%; background:#FF4B3E; box-shadow:0 0 12px #FF4B3E;"></span><span style="font:500 40px/1.15 'Reel Titular'; letter-spacing:.04em; text-transform:uppercase;">Corte profundo en el brazo</span></div>
+      <div id="asientos-h2" style="display:flex; align-items:center; gap:16px; margin-top:18px;"><span style="width:14px; height:14px; border-radius:50%; background:#FF4B3E; box-shadow:0 0 12px #FF4B3E;"></span><span style="font:500 40px/1.15 'Reel Titular'; letter-spacing:.04em; text-transform:uppercase;">Conmoción cerebral</span></div>
+    </div>
+    <div id="asientos-negro" class="negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 9.564;
+    tl.fromTo("#asientos-foto", { scale: 1.0, x: 0, y: 60 }, { scale: 1.16, x: 0, y: -20, duration: D, ease: "power1.inOut" }, 0);
+    tl.fromTo("#asientos-negro", { opacity: 1 }, { opacity: 0, duration: 1.8, ease: "power1.inOut" }, 0.6);
+    tl.fromTo("#asientos-dia", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 1.4);
+    tl.fromTo("#asientos-h0", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 5.453);
+    tl.fromTo("#asientos-h1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 6.414);
+    tl.fromTo("#asientos-h2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 8.674);
+    tl.to("#asientos-negro", { opacity: 1, duration: 0.35, ease: "power2.in" }, D - 0.37);
+
+    window.__timelines["asientos"] = tl;
+  </script>
+</template>

@@ -1,0 +1,10 @@
+// Copia los recursos compartidos (shared/) a public/ y la línea de tiempo a src/.
+import { cpSync, rmSync } from "node:fs";
+const shared = new URL("../../shared/", import.meta.url);
+for (const sub of ["imagenes", "voz", "audio", "fuentes"]) {
+  const destino = new URL(`../public/${sub}`, import.meta.url);
+  rmSync(destino, { recursive: true, force: true });
+  cpSync(new URL(sub, shared), destino, { recursive: true });
+}
+cpSync(new URL("linea-de-tiempo.json", shared), new URL("../src/linea-de-tiempo.json", import.meta.url));
+console.log("Recursos copiados a public/ y src/linea-de-tiempo.json");
