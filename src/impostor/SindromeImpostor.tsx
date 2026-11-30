@@ -210,7 +210,7 @@ export const SindromeImpostor: React.FC = () => (
   <ReelRevista
     paginas={PAGINAS}
     fps={FPS}
-    categoria="Salud"
+    categoria="Mente"
     titulo="Síndrome del impostor"
     // Música original suave: scripts/musica_reel.py --paginas 7,12,12,10,14,10,14,11 --bpm 84 --transponer 7 --estilo suave
     musica={staticFile("audio/impostor-musica.mp3")}

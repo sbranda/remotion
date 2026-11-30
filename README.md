@@ -1098,7 +1098,7 @@ Papel crema, titulares grandes con serifa (Liberation Serif) y bajadas en cursiv
 
 ## Síndrome del impostor (90 s, Remotion, estilo revista)
 
-Reel `SindromeImpostor` (`src/impostor/SindromeImpostor.tsx`): portada "¿Y si se dan cuenta?", qué es (no es un diagnóstico; Clance e Imes, 1978), las frases que se dicen por dentro como citas, "7 de cada 10" en cifras, el ciclo del impostor en 5 pasos, la paradoja, qué ayuda y cierre "si te sentís un impostor, probablemente estás creciendo". Música original suave.
+Reel `SindromeImpostor` (`src/impostor/SindromeImpostor.tsx`), con la sección "MENTE" arriba: portada "¿Y si se dan cuenta?", qué es (no es un diagnóstico; Clance e Imes, 1978), las frases que se dicen por dentro como citas, "7 de cada 10" en cifras, el ciclo del impostor en 5 pasos, la paradoja, qué ayuda y cierre "si te sentís un impostor, probablemente estás creciendo". Música original suave.
 
 ```bash
 npm run impostor   # → out/sindrome-impostor.mp4
