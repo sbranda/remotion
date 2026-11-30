@@ -1079,3 +1079,15 @@ Reel `ReflujoGastritis` (`src/reflujo/ReflujoGastritis.tsx`): "NIVEL 1: TU ESTÓ
 python3 scripts/chiptune.py --paginas 5,10,13,11,15,10,12,8,6 --bpm 132 --tono 2 --salida public/audio/reflujo-chiptune.wav
 npm run reflujo   # → out/reflujo-gastritis.mp4
 ```
+
+## Estilo nuevo: minimalista (`src/salud/minimal.tsx`)
+
+Fondo blanco roto, tipografía negra (Inter), líneas finas y un único color de acento configurable (`acento`), cabecera con etiqueta y número de página ("03 / 09"), barra de progreso de 2 px y entradas limpias que suben. Exporta `ReelMinimal`, `Titulo`, `Texto`, `Ac`, `Etiqueta`, `Linea`, `Lista`, `Aparece`, `Pagina`, `useAcento` y la paleta `M`.
+
+## TOC: no es "ser ordenado" (90 s, Remotion, estilo minimalista)
+
+Reel `Toc` (`src/toc/Toc.tsx`): lápices perfectamente alineados que se tachan ("Esto no es TOC."), qué es (obsesiones y compulsiones), el ciclo obsesión → ansiedad → compulsión → alivio, obsesiones reales como pensamientos intrusivos que interrumpen la pantalla, compulsiones (incluidas las invisibles), tabla "ser ordenado vs. TOC", por qué el mito daña, tratamiento (TCC con exposición y prevención de respuesta) y cierre. Música original suave en tono menor.
+
+```bash
+npm run toc   # → out/toc.mp4
+```

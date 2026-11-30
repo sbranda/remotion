@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_TOC, Toc } from "./toc/Toc";
 import { DURACION_REFLUJO, ReflujoGastritis } from "./reflujo/ReflujoGastritis";
 import { ColonIrritable, DURACION_COLON } from "./colon/ColonIrritable";
 import { DURACION_FASCITIS, FascitisPlantar } from "./fascitis/FascitisPlantar";
@@ -236,5 +237,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ColonIrritable" component={ColonIrritable} durationInFrames={DURACION_COLON} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: reflujo, gastritis y H. pylori, estilo pixel art retro */}
     <Composition id="ReflujoGastritis" component={ReflujoGastritis} durationInFrames={DURACION_REFLUJO} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: TOC no es ser ordenado, estilo minimalista */}
+    <Composition id="Toc" component={Toc} durationInFrames={DURACION_TOC} fps={30} width={1080} height={1920} />
   </>
 );
