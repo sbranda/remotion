@@ -308,6 +308,7 @@ export const Toc: React.FC = () => (
     fps={FPS}
     acento={ACENTO}
     etiqueta="TOC"
+    categoria="Salud"
     // Música original suave en tono menor: scripts/musica_reel.py --paginas 6,11,14,13,11,11,8,10,6 --bpm 76 --transponer 9 --estilo suave --menor
     musica={staticFile("audio/toc-musica.mp3")}
   />

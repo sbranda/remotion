@@ -1082,7 +1082,7 @@ npm run reflujo   # → out/reflujo-gastritis.mp4
 
 ## Estilo nuevo: minimalista (`src/salud/minimal.tsx`)
 
-Fondo blanco roto, tipografía negra (Inter), líneas finas y un único color de acento configurable (`acento`), cabecera con etiqueta y número de página ("03 / 09"), barra de progreso de 2 px y entradas limpias que suben. Exporta `ReelMinimal`, `Titulo`, `Texto`, `Ac`, `Etiqueta`, `Linea`, `Lista`, `Aparece`, `Pagina`, `useAcento` y la paleta `M`.
+Fondo blanco roto, tipografía negra (Inter), líneas finas y un único color de acento configurable (`acento`), categoría resaltada opcional arriba a la izquierda (`categoria="Salud"`), cabecera con etiqueta y número de página ("03 / 09"), barra de progreso de 2 px y entradas limpias que suben. Exporta `ReelMinimal`, `Titulo`, `Texto`, `Ac`, `Etiqueta`, `Linea`, `Lista`, `Aparece`, `Pagina`, `useAcento` y la paleta `M`.
 
 ## TOC: no es "ser ordenado" (90 s, Remotion, estilo minimalista)
 
