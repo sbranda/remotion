@@ -79,7 +79,8 @@
     "fascitis": "remotion render FascitisPlantar out/fascitis-plantar.mp4 --crf=24",
     "colon": "remotion render ColonIrritable out/colon-irritable.mp4 --crf=24",
     "reflujo": "remotion render ReflujoGastritis out/reflujo-gastritis.mp4 --crf=24",
-    "toc": "remotion render Toc out/toc.mp4 --crf=24"
+    "toc": "remotion render Toc out/toc.mp4 --crf=24",
+    "impostor": "remotion render SindromeImpostor out/sindrome-impostor.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

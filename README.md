@@ -1091,3 +1091,15 @@ Reel `Toc` (`src/toc/Toc.tsx`): lápices perfectamente alineados que se tachan (
 ```bash
 npm run toc   # → out/toc.mp4
 ```
+
+## Estilo nuevo: revista / editorial (`src/salud/revista.tsx`)
+
+Papel crema, titulares grandes con serifa (Liberation Serif) y bajadas en cursiva, rúbricas en mayúsculas, doble línea editorial, citas destacadas con comillas rojas, cabecera con la sección resaltada ("SALUD"), título del artículo y número de página, firma "por @sebranda" y transición de página que se da vuelta. Exporta `ReelRevista`, `Titular`, `Bajada`, `Texto`, `Rubrica`, `Regla`, `Cita`, `Aparece`, `Pagina` y la paleta `R`.
+
+## Síndrome del impostor (90 s, Remotion, estilo revista)
+
+Reel `SindromeImpostor` (`src/impostor/SindromeImpostor.tsx`): portada "¿Y si se dan cuenta?", qué es (no es un diagnóstico; Clance e Imes, 1978), las frases que se dicen por dentro como citas, "7 de cada 10" en cifras, el ciclo del impostor en 5 pasos, la paradoja, qué ayuda y cierre "si te sentís un impostor, probablemente estás creciendo". Música original suave.
+
+```bash
+npm run impostor   # → out/sindrome-impostor.mp4
+```
