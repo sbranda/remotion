@@ -41,27 +41,39 @@ const Cerebro: React.FC<{ alarma: number; archivo: number; freno: number; etique
 };
 
 // ─── 1. Gancho ──────────────────────────────────────────────────────────────
-const Gancho: React.FC = () => (
-  <Pagina gap={34} centro>
-    <svg width={500} height={220} style={{ overflow: "visible" }}>
-      <Defs />
-      <Mancha cx={250} cy={110} r={100} rx={200} color={A.rojo} opacidad={0.35} semilla={2} />
-    </svg>
-    <Aparece desde={10} style={{ marginTop: -180 }}>
-      <Titulo size={84}>Pasó hace meses…</Titulo>
-    </Aparece>
-    <Aparece desde={50}>
-      <Titulo size={76} color={A.rojo}>
-        pero tu cuerpo reacciona como si fuera hoy.
-      </Titulo>
-    </Aparece>
-    <Aparece desde={110}>
-      <Texto size={30} color={A.gris}>
-        Si este tema te moviliza, podés pausar cuando quieras 💛
-      </Texto>
-    </Aparece>
-  </Pagina>
-);
+const Gancho: React.FC = () => {
+  const frame = useCurrentFrame();
+  const GOLPE = 40;
+  const t = frame - GOLPE;
+  const sac = t >= 0 && t < 14 ? Math.sin(t * 2.6) * 16 * (1 - t / 14) : 0;
+  const late = frame > 70 ? 1 + 0.1 * Math.max(0, Math.sin(frame / 3)) : 1;
+  return (
+    <Pagina gap={26} centro>
+      <div style={{ transform: `translateX(${sac}px)`, display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
+        <svg width={600} height={320} viewBox="0 0 600 320" style={{ overflow: "visible" }}>
+          <Defs />
+          {frame >= GOLPE && <Mancha cx={300} cy={170} r={130} rx={260} color={A.rojo} opacidad={0.35} semilla={2} desde={GOLPE} dur={14} />}
+          <text x={300} y={frame < GOLPE ? 150 + (frame / GOLPE) ** 2 * 60 : 210} textAnchor="middle" fontSize={130} style={{ fontFamily: "'Noto Color Emoji', sans-serif" }}>
+            {frame < GOLPE ? "🥛" : "💥"}
+          </text>
+          {frame > 70 && (
+            <text x={500} y={130} textAnchor="middle" fontSize={80 * late} style={{ fontFamily: "'Noto Color Emoji', sans-serif" }}>
+              ❤️
+            </text>
+          )}
+        </svg>
+        <Aparece desde={0}>
+          <Titulo size={78}>Se cae un vaso en la cocina…</Titulo>
+        </Aparece>
+        <Aparece desde={60}>
+          <Titulo size={72} color={A.rojo}>
+            y tu corazón se dispara como si estuvieras otra vez <Pincel color={A.rojo}>ahí</Pincel>.
+          </Titulo>
+        </Aparece>
+      </div>
+    </Pagina>
+  );
+};
 
 // ─── 2. Qué es ──────────────────────────────────────────────────────────────
 const QueEs: React.FC = () => (
@@ -84,6 +96,11 @@ const QueEs: React.FC = () => (
     <Aparece desde={200}>
       <Texto size={42}>
         No a todos les pasa, y <b>no es debilidad</b>: es el cerebro intentando protegerte.
+      </Texto>
+    </Aparece>
+    <Aparece desde={250}>
+      <Texto size={30} color={A.gris}>
+        Si este tema te moviliza, podés pausar cuando quieras 💛
       </Texto>
     </Aparece>
   </Pagina>
@@ -256,8 +273,8 @@ const Cierre: React.FC = () => (
 
 // ─── Composición ────────────────────────────────────────────────────────────
 const PAGINAS = [
-  { id: "gancho", seg: 6, Escena: Gancho },
-  { id: "queEs", seg: 12, Escena: QueEs },
+  { id: "gancho", seg: 7, Escena: Gancho },
+  { id: "queEs", seg: 11, Escena: QueEs },
   { id: "alarma", seg: 16, Escena: Alarma },
   { id: "sinFecha", seg: 12, Escena: SinFecha },
   { id: "sintomas", seg: 14, Escena: Sintomas },
@@ -274,7 +291,7 @@ export const EstresPostraumatico: React.FC = () => (
     fps={FPS}
     categoria="Salud mental"
     color={A.violeta}
-    // Música original suave en tono menor: scripts/musica_reel.py --paginas 6,12,16,12,14,8,14,8 --bpm 68 --transponer 4 --estilo suave --menor
+    // Música original suave en tono menor: scripts/musica_reel.py --paginas 7,11,16,12,14,8,14,8 --bpm 68 --transponer 4 --estilo suave --menor
     musica={staticFile("audio/tept-musica.mp3")}
   />
 );

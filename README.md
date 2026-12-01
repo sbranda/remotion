@@ -1110,7 +1110,7 @@ Papel con grano, manchas de color que se expanden con bordes irregulares (filtro
 
 ## Estrés postraumático: por qué el cerebro queda "en alerta" (90 s, Remotion, estilo acuarela)
 
-Reel `EstresPostraumatico` (`src/tept/EstresPostraumatico.tsx`), con "SALUD MENTAL" arriba: aviso amable al inicio, qué es, el cerebro en acuarela (alarma/amígdala, archivo/hipocampo y freno/corteza prefrontal, antes y después del trauma), el recuerdo "sin fecha" y sus disparadores, cómo se manifiesta, cuándo consultar, tratamiento y cierre con líneas de ayuda de Argentina. Música original suave en tono menor.
+Reel `EstresPostraumatico` (`src/tept/EstresPostraumatico.tsx`), con "SALUD MENTAL" arriba: gancho cotidiano (se cae un vaso y el corazón se dispara), qué es con un aviso amable, el cerebro en acuarela (alarma/amígdala, archivo/hipocampo y freno/corteza prefrontal, antes y después del trauma), el recuerdo "sin fecha" y sus disparadores, cómo se manifiesta, cuándo consultar, tratamiento y cierre con líneas de ayuda de Argentina. Música original suave en tono menor.
 
 ```bash
 npm run tept   # → out/estres-postraumatico.mp4
