@@ -7,6 +7,7 @@ etc. con las escenas, y baja el volumen cuando habla la voz.
 Uso: python3 shared/scripts/generar_ambiente.py
 """
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -17,7 +18,8 @@ RAIZ = Path(__file__).resolve().parents[1]
 SR = 48000
 rng = np.random.default_rng(1966)
 
-lt = json.loads((RAIZ / "linea-de-tiempo.json").read_text())
+SUFIJO = "-misterio" if "misterio" in sys.argv else ""
+lt = json.loads((RAIZ / f"linea-de-tiempo{SUFIJO}.json").read_text())
 DUR = lt["duracion"]
 N = int(DUR * SR)
 T = np.arange(N) / SR
@@ -179,5 +181,5 @@ mezcla *= np.clip((DUR - T) / 0.4, 0, 1)[:, None]
 pico = np.abs(mezcla).max()
 mezcla *= db(-3) / pico
 (RAIZ / "audio").mkdir(exist_ok=True)
-sf.write(RAIZ / "audio" / "ambiente.wav", mezcla.astype(np.float32), SR)
+sf.write(RAIZ / "audio" / f"ambiente{SUFIJO}.wav", mezcla.astype(np.float32), SR)
 print(f"ambiente.wav: {DUR:.2f} s, pico normalizado a -3 dBFS")

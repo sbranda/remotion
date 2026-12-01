@@ -7,7 +7,14 @@
 import React, { useState } from "react";
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Nota } from "./escenas";
-import { ESC, FMT, FPS, FUENTES, LT, M, TITULO, fuentesCss, local, s } from "./estilo";
+import { FMT, FPS, FUENTES, MANO, TITULO, fuentesCss, s } from "./estilo";
+import ltMisterio from "./linea-de-tiempo-misterio.json";
+
+// Esta versión tiene su propia línea de tiempo (arranca con las máscaras y la nota)
+export const LT = ltMisterio;
+const M = LT.marcas;
+const ESC = Object.fromEntries(LT.escenas.map((e) => [e.id, e])) as Record<string, (typeof LT.escenas)[number]>;
+const local = (t: number, escena: string) => Math.round((t - ESC[escena].inicio) * FPS);
 import { Destello, Foto, Grano, Negro, sacudida, useFundido } from "./piezas";
 
 export const MAGENTA = "#e0245e";
@@ -33,7 +40,7 @@ const contorno = (px: number) =>
 type Cam = { escala: [number, number]; origen: string; y?: [number, number]; x?: [number, number]; golpes?: number[]; filtro?: string };
 const CAMARAS: Record<string, Cam> = {
   barrilete: { escala: [1.2, 1.04], origen: "50% 30%", y: [160, -40] },
-  gancho: { escala: [1.4, 1.12], origen: "50% 50%", golpes: [M.mascaras], filtro: "contrast(1.12)" },
+  gancho: { escala: [1.25, 1.55], origen: "50% 50%", golpes: [M.mascaras, M.nota], filtro: "contrast(1.12)" },
   tecnicos: { escala: [1.04, 1.18], origen: "50% 70%", x: [30, -30] },
   ruta: { escala: [1.02, 1.14], origen: "50% 50%", y: [-20, 40] },
   bar: { escala: [1.05, 1.7], origen: "62% 57%" },
@@ -45,10 +52,31 @@ const CAMARAS: Record<string, Cam> = {
   cierre: { escala: [1.3, 1.05], origen: "45% 52%", golpes: [M.nadie], filtro: "brightness(.75) saturate(.75)" },
 };
 
+/** En el gancho, un pedazo de la nota aparece de golpe cuando la voz dice "nota". */
+const Papelito: React.FC<{ en: number }> = ({ en }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < en) return null;
+  const p = spring({ frame: f - en, fps, config: { damping: 11, stiffness: 240 } });
+  return (
+    <div
+      style={{
+        position: "absolute", left: 540, top: 560, transform: `translate(-50%, -50%) rotate(${-6 + 2 * p}deg) scale(${1.8 - 0.8 * p})`, opacity: Math.min(1, p * 1.5),
+        background: "linear-gradient(170deg, #f3ead2, #d8c79f)", padding: "26px 44px 20px", borderRadius: 4, boxShadow: "0 24px 60px rgba(0,0,0,.75)",
+        fontFamily: MANO, fontSize: 92, color: "#1d2a4a", whiteSpace: "nowrap", lineHeight: 1.05, textAlign: "center",
+      }}
+    >
+      ingerir cápsulas…
+      <br />
+      <span style={{ color: "#8b1a1a" }}>aguardar sinal</span>
+    </div>
+  );
+};
+
 const EscenaFoto: React.FC<{ id: string }> = ({ id }) => {
   const f = useCurrentFrame();
   const cam = CAMARAS[id];
-  const neg = useFundido(id === "barrilete" ? 0.5 : 0.15, id === "cierre" ? 0 : 0.12);
+  const neg = useFundido(id === "gancho" ? 0 : 0.15, id === "cierre" ? 0 : 0.12);
   const golpes = (cam.golpes ?? []).map((t) => local(t, id));
   const t = golpes.map((g) => sacudida(f, g, 20, 12)).reduce((a, b) => ({ x: a.x + b.x, y: a.y + b.y }), { x: 0, y: 0 });
   return (
@@ -66,7 +94,7 @@ const EscenaFoto: React.FC<{ id: string }> = ({ id }) => {
       {/* sombra suave arriba y abajo para que se lean la etiqueta y la firma */}
       <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 380, background: "linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,0))" }} />
       <div style={{ position: "absolute", left: 0, bottom: 0, width: 1080, height: 800, background: "linear-gradient(0deg, rgba(0,0,0,.55), rgba(0,0,0,0))" }} />
-      {id === "gancho" && <Destello en={0} dur={6} />}
+      {id === "gancho" && <Papelito en={local(M.nota, "gancho")} />}
       {golpes.map((g, i) => (
         <Destello key={i} en={g} dur={7} max={id === "mascaras" ? 0.35 : 0.6} color={id === "mascaras" ? MAGENTA : "#fff"} />
       ))}
@@ -133,15 +161,12 @@ const Subtitulos: React.FC = () => {
 };
 
 const Etiqueta: React.FC = () => {
-  const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const p = spring({ frame: f - 4, fps, config: { damping: 14 } });
   return (
     <div style={{ position: "absolute", left: 0, top: 48, width: 1080, display: "flex", justifyContent: "center" }}>
       <div
         style={{
           fontFamily: TITULO, fontSize: 76, lineHeight: 1, color: "white", background: MAGENTA, borderRadius: 14, padding: "14px 30px 12px",
-          letterSpacing: 2, transform: `scale(${p})`, boxShadow: "0 8px 24px rgba(0,0,0,.45)", textShadow: "0 2px 6px rgba(0,0,0,.35)",
+          letterSpacing: 2, boxShadow: "0 8px 24px rgba(0,0,0,.45)", textShadow: "0 2px 6px rgba(0,0,0,.35)",
         }}
       >
         MISTERIO
@@ -194,7 +219,7 @@ export const Misterio: React.FC = () => {
       <Pregunta />
       <Etiqueta />
       <Firma />
-      <Audio src={staticFile("audio/ambiente.wav")} volume={0.55} />
+      <Audio src={staticFile("audio/ambiente-misterio.wav")} volume={0.55} />
       {LT.voces.map((v) => (
         <Sequence key={v.id} name={`voz ${v.id}`} from={s(v.inicio)} durationInFrames={Math.ceil(v.duracion * FPS)} layout="none">
           <Audio src={staticFile(v.src)} />

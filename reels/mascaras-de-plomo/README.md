@@ -23,4 +23,11 @@ npm run render   # → out/mascaras-de-plomo.mp4 (estilo Historia única)
 npm run render:misterio   # → out/mascaras-de-plomo-misterio.mp4 (estilo Misterio, como el de Mary Celeste)
 ```
 
+La versión Misterio arranca con otro gancho y tiene su propia línea de tiempo y su propio ambiente:
+
+```bash
+python3 shared/scripts/construir_linea_de_tiempo.py misterio
+python3 shared/scripts/generar_ambiente.py misterio
+```
+
 En la nube de Claude, agregá `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` al render.

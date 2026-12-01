@@ -7,6 +7,7 @@ palabras se sincronizan en proporción a sus letras dentro de cada parte.
 Uso: python3 shared/scripts/construir_linea_de_tiempo.py
 """
 import json
+import sys
 import re
 import subprocess
 from pathlib import Path
@@ -45,9 +46,22 @@ ESCENAS = [
     ("grupo", "08-taller.jpg", ["l11"], 0.3),
     ("cierre", "01-mascaras.jpg", ["l12"], 0.6),
 ]
+# Versión "Misterio" (python3 ... misterio): arranca con las máscaras y la nota
+MISTERIO = "misterio" in sys.argv
+if MISTERIO:
+    LOCUCIONES += [
+        ("m0", "Dos hombres aparecieron muertos con máscaras de plomo…|y una nota que nadie pudo explicar."),
+        ("m2", "Y entre el pasto, los encontró."),
+    ]
+    ESCENAS = [
+        ("gancho", "01-mascaras.jpg", ["m0"], 0.15),
+        ("barrilete", "02-barrilete.jpg", ["l1", "m2"], 0.3),
+    ] + ESCENAS[2:]
+    ESCENAS[2] = ("tecnicos", "03-tecnicos.jpg", ["l3"], 0.5)
+
 # Cómo se agrupan las escenas en capítulos (barra de progreso de arriba)
 CAPITULOS = [
-    ("hallazgo", ["barrilete", "gancho"]),
+    ("hallazgo", ["gancho", "barrilete"] if MISTERIO else ["barrilete", "gancho"]),
     ("quienes", ["tecnicos", "ruta", "bar"]),
     ("escena", ["cerro", "mascaras", "objetos"]),
     ("nota", ["nota"]),
@@ -188,7 +202,7 @@ def main():
 
     # Momentos clave que usan las animaciones
     marcas = {
-        "mascaras": palabra("máscaras", "l2"),
+        "mascaras": palabra("máscaras", "m0" if MISTERIO else "l2"),
         "manoel": palabra("manoel", "l3"),
         "miguel": palabra("miguel", "l3"),
         "tecnicos": palabra("dos", "l3"),
@@ -210,6 +224,8 @@ def main():
     # "Ni señales" es el segundo "ni" de l7
     nis = [p["inicio"] for s in subtitulos if s["locucion"] == "l7" for p in s["palabras"] if p["texto"].lower() == "ni"]
     marcas["pelea"] = nis[1]
+    if MISTERIO:
+        marcas["nota"] = palabra("nota", "m0")
     marcas = {k: round(v, 3) for k, v in marcas.items()}
     esc_por_id = {e["id"]: e for e in escenas}
     capitulos = []
@@ -230,7 +246,7 @@ def main():
         "marcas": marcas,
         "capitulos": capitulos,
     }
-    (RAIZ / "linea-de-tiempo.json").write_text(json.dumps(salida, ensure_ascii=False, indent=2))
+    (RAIZ / ("linea-de-tiempo-misterio.json" if MISTERIO else "linea-de-tiempo.json")).write_text(json.dumps(salida, ensure_ascii=False, indent=2))
     print(f"Duración total {total:.2f} s, {len(subtitulos)} subtítulos")
     for e in escenas:
         print(f"  {e['id']:10s} {e['inicio']:6.2f} → {e['inicio'] + e['duracion']:6.2f}")
