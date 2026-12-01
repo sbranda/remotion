@@ -1,0 +1,21 @@
+{
+  "name": "mascaras-de-plomo-remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Mascaras out/mascaras-de-plomo.mp4 --crf=20",
+    "portada": "remotion still Mascaras out/portada.png --frame=120",
+    "preparar": "node scripts/preparar.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
