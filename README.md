@@ -1103,3 +1103,15 @@ Reel `SindromeImpostor` (`src/impostor/SindromeImpostor.tsx`), con la sección "
 ```bash
 npm run impostor   # → out/sindrome-impostor.mp4
 ```
+
+## Estilo nuevo: acuarela (`src/salud/acuarela.tsx`)
+
+Papel con grano, manchas de color que se expanden con bordes irregulares (filtros SVG `Defs` + `Mancha`), títulos con serifa en cursiva, pinceladas detrás de palabras (`Pincel`), tarjetas con lavado de color (`Lavado`), entradas que se asientan con desenfoque, categoría resaltada arriba y puntos de progreso. Exporta `ReelAcuarela`, `Titulo`, `Texto`, `Pincel`, `Lavado`, `Mancha`, `Defs`, `Aparece`, `Pagina` y la paleta `A`.
+
+## Estrés postraumático: por qué el cerebro queda "en alerta" (90 s, Remotion, estilo acuarela)
+
+Reel `EstresPostraumatico` (`src/tept/EstresPostraumatico.tsx`), con "SALUD MENTAL" arriba: aviso amable al inicio, qué es, el cerebro en acuarela (alarma/amígdala, archivo/hipocampo y freno/corteza prefrontal, antes y después del trauma), el recuerdo "sin fecha" y sus disparadores, cómo se manifiesta, cuándo consultar, tratamiento y cierre con líneas de ayuda de Argentina. Música original suave en tono menor.
+
+```bash
+npm run tept   # → out/estres-postraumatico.mp4
+```
