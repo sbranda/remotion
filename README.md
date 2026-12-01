@@ -1116,9 +1116,9 @@ Reel `EstresPostraumatico` (`src/tept/EstresPostraumatico.tsx`), con "SALUD MENT
 npm run tept   # → out/estres-postraumatico.mp4
 ```
 
-## Menopausia: lo que nadie te cuenta (3 min, Remotion, estilo revista)
+## Menopausia: lo que nadie te cuenta (3 min, Remotion, estilo acuarela)
 
-Reel `Menopausia` (`src/menopausia/Menopausia.tsx`), con "SALUD" arriba: portada, qué es (12 meses sin período; perimenopausia de 4 a 10 años), la curva del estrógeno animada (estable, zigzag en la perimenopausia y baja), dónde actúa el estrógeno, cuatro síntomas con su porqué (sofocos, insomnio, niebla mental, ánimo), lo que casi nadie dice, huesos y corazón, qué ayuda (incluida la terapia hormonal evaluada caso a caso), mitos y cierre. Música original suave.
+Reel `Menopausia` (`src/menopausia/Menopausia.tsx`), con "SALUD" arriba: gancho de la heladera ("abrís la heladera… y no te acordás qué ibas a buscar. Otra vez."), qué es (12 meses sin período; perimenopausia de 4 a 10 años), la curva del estrógeno animada (estable, zigzag en la perimenopausia y baja), dónde actúa el estrógeno, cuatro síntomas con su porqué (sofocos, insomnio, niebla mental, ánimo), lo que casi nadie dice, huesos y corazón, qué ayuda (incluida la terapia hormonal evaluada caso a caso), mitos y cierre. Música original suave.
 
 ```bash
 npm run menopausia   # → out/menopausia.mp4
