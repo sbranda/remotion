@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_MENOPAUSIA, Menopausia } from "./menopausia/Menopausia";
 import { DURACION_TEPT, EstresPostraumatico } from "./tept/EstresPostraumatico";
 import { DURACION_IMPOSTOR, SindromeImpostor } from "./impostor/SindromeImpostor";
 import { DURACION_TOC, Toc } from "./toc/Toc";
@@ -245,5 +246,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SindromeImpostor" component={SindromeImpostor} durationInFrames={DURACION_IMPOSTOR} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: estrés postraumático, estilo acuarela */}
     <Composition id="EstresPostraumatico" component={EstresPostraumatico} durationInFrames={DURACION_TEPT} fps={30} width={1080} height={1920} />
+    {/* Reel de 3 minutos: menopausia, estilo revista */}
+    <Composition id="Menopausia" component={Menopausia} durationInFrames={DURACION_MENOPAUSIA} fps={30} width={1080} height={1920} />
   </>
 );
