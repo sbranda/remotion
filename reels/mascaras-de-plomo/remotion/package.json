@@ -4,6 +4,7 @@
   "scripts": {
     "dev": "remotion studio",
     "render": "remotion render Mascaras out/mascaras-de-plomo.mp4 --crf=20",
+    "render:misterio": "remotion render Misterio out/mascaras-de-plomo-misterio.mp4 --crf=20",
     "portada": "remotion still Mascaras out/portada.png --frame=120",
     "preparar": "node scripts/preparar.mjs",
     "typecheck": "tsc"

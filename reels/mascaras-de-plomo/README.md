@@ -19,7 +19,8 @@ python3 shared/scripts/construir_linea_de_tiempo.py
 python3 shared/scripts/generar_ambiente.py
 cd remotion && npm install && npm run preparar
 npm run dev      # Remotion Studio
-npm run render   # → out/mascaras-de-plomo.mp4
+npm run render   # → out/mascaras-de-plomo.mp4 (estilo Historia única)
+npm run render:misterio   # → out/mascaras-de-plomo-misterio.mp4 (estilo Misterio, como el de Mary Celeste)
 ```
 
 En la nube de Claude, agregá `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` al render.
