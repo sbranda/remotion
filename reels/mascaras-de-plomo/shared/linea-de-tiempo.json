@@ -1,0 +1,1519 @@
+{
+  "fps": 30,
+  "ancho": 1080,
+  "alto": 1920,
+  "duracion": 70.614,
+  "escenas": [
+    {
+      "id": "barrilete",
+      "imagen": "imagenes/02-barrilete.jpg",
+      "inicio": 0.0,
+      "duracion": 6.226
+    },
+    {
+      "id": "gancho",
+      "imagen": "imagenes/01-mascaras.jpg",
+      "inicio": 6.226,
+      "duracion": 3.714
+    },
+    {
+      "id": "tecnicos",
+      "imagen": "imagenes/03-tecnicos.jpg",
+      "inicio": 9.94,
+      "duracion": 5.438
+    },
+    {
+      "id": "ruta",
+      "imagen": "imagenes/04-ruta.jpg",
+      "inicio": 15.378,
+      "duracion": 6.118
+    },
+    {
+      "id": "bar",
+      "imagen": "imagenes/05-bar.jpg",
+      "inicio": 21.496,
+      "duracion": 4.902
+    },
+    {
+      "id": "cerro",
+      "imagen": "imagenes/06-cerro.jpg",
+      "inicio": 26.398,
+      "duracion": 4.718
+    },
+    {
+      "id": "mascaras",
+      "imagen": "imagenes/01-mascaras.jpg",
+      "inicio": 31.116,
+      "duracion": 5.066
+    },
+    {
+      "id": "objetos",
+      "imagen": "imagenes/01-mascaras.jpg",
+      "inicio": 36.182,
+      "duracion": 4.091
+    },
+    {
+      "id": "nota",
+      "imagen": "imagenes/01-mascaras.jpg",
+      "inicio": 40.273,
+      "duracion": 10.25
+    },
+    {
+      "id": "luz",
+      "imagen": "imagenes/07-luz.jpg",
+      "inicio": 50.523,
+      "duracion": 6.823
+    },
+    {
+      "id": "grupo",
+      "imagen": "imagenes/08-taller.jpg",
+      "inicio": 57.347,
+      "duracion": 5.286
+    },
+    {
+      "id": "cierre",
+      "imagen": "imagenes/01-mascaras.jpg",
+      "inicio": 62.633,
+      "duracion": 7.981
+    }
+  ],
+  "voces": [
+    {
+      "id": "l1",
+      "src": "voz/l1.wav",
+      "inicio": 0.6,
+      "duracion": 5.376
+    },
+    {
+      "id": "l2",
+      "src": "voz/l2.wav",
+      "inicio": 6.426,
+      "duracion": 3.264
+    },
+    {
+      "id": "l3",
+      "src": "voz/l3.wav",
+      "inicio": 10.84,
+      "duracion": 4.288
+    },
+    {
+      "id": "l4",
+      "src": "voz/l4.wav",
+      "inicio": 15.678,
+      "duracion": 5.568
+    },
+    {
+      "id": "l5",
+      "src": "voz/l5.wav",
+      "inicio": 21.796,
+      "duracion": 4.352
+    },
+    {
+      "id": "l6",
+      "src": "voz/l6.wav",
+      "inicio": 26.898,
+      "duracion": 3.968
+    },
+    {
+      "id": "l7",
+      "src": "voz/l7.wav",
+      "inicio": 31.516,
+      "duracion": 4.416
+    },
+    {
+      "id": "l8",
+      "src": "voz/l8.wav",
+      "inicio": 36.482,
+      "duracion": 3.541
+    },
+    {
+      "id": "l9",
+      "src": "voz/l9.wav",
+      "inicio": 40.673,
+      "duracion": 9.6
+    },
+    {
+      "id": "l10",
+      "src": "voz/l10.wav",
+      "inicio": 51.123,
+      "duracion": 5.973
+    },
+    {
+      "id": "l11",
+      "src": "voz/l11.wav",
+      "inicio": 57.647,
+      "duracion": 4.736
+    },
+    {
+      "id": "l12",
+      "src": "voz/l12.wav",
+      "inicio": 63.233,
+      "duracion": 4.181
+    }
+  ],
+  "subtitulos": [
+    {
+      "id": "s01",
+      "locucion": "l1",
+      "texto": "En agosto de 1966,",
+      "inicio": 0.6,
+      "fin": 3.167,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 0.6,
+          "fin": 0.785
+        },
+        {
+          "texto": "agosto",
+          "inicio": 0.785,
+          "fin": 1.182
+        },
+        {
+          "texto": "de",
+          "inicio": 1.182,
+          "fin": 1.368
+        },
+        {
+          "texto": "1966,",
+          "inicio": 1.368,
+          "fin": 2.823
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "locucion": "l1",
+      "texto": "un chico remontaba un barrilete",
+      "inicio": 3.167,
+      "fin": 4.81,
+      "palabras": [
+        {
+          "texto": "un",
+          "inicio": 3.167,
+          "fin": 3.334
+        },
+        {
+          "texto": "chico",
+          "inicio": 3.334,
+          "fin": 3.643
+        },
+        {
+          "texto": "remontaba",
+          "inicio": 3.643,
+          "fin": 4.143
+        },
+        {
+          "texto": "un",
+          "inicio": 4.143,
+          "fin": 4.31
+        },
+        {
+          "texto": "barrilete",
+          "inicio": 4.31,
+          "fin": 4.81
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "locucion": "l1",
+      "texto": "en un cerro de Brasil.",
+      "inicio": 4.81,
+      "fin": 6.426,
+      "palabras": [
+        {
+          "texto": "en",
+          "inicio": 4.81,
+          "fin": 4.976
+        },
+        {
+          "texto": "un",
+          "inicio": 4.976,
+          "fin": 5.143
+        },
+        {
+          "texto": "cerro",
+          "inicio": 5.143,
+          "fin": 5.452
+        },
+        {
+          "texto": "de",
+          "inicio": 5.452,
+          "fin": 5.619
+        },
+        {
+          "texto": "Brasil.",
+          "inicio": 5.619,
+          "fin": 5.976
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "locucion": "l2",
+      "texto": "Y entre el pasto,",
+      "inicio": 6.426,
+      "fin": 7.363,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 6.426,
+          "fin": 6.549
+        },
+        {
+          "texto": "entre",
+          "inicio": 6.549,
+          "fin": 6.87
+        },
+        {
+          "texto": "el",
+          "inicio": 6.87,
+          "fin": 7.042
+        },
+        {
+          "texto": "pasto,",
+          "inicio": 7.042,
+          "fin": 7.363
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "locucion": "l2",
+      "texto": "encontró dos cuerpos…",
+      "inicio": 7.363,
+      "fin": 8.625,
+      "palabras": [
+        {
+          "texto": "encontró",
+          "inicio": 7.363,
+          "fin": 7.831
+        },
+        {
+          "texto": "dos",
+          "inicio": 7.831,
+          "fin": 8.053
+        },
+        {
+          "texto": "cuerpos…",
+          "inicio": 8.053,
+          "fin": 8.472
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "locucion": "l2",
+      "texto": "con máscaras de plomo.",
+      "inicio": 8.625,
+      "fin": 10.29,
+      "palabras": [
+        {
+          "texto": "con",
+          "inicio": 8.625,
+          "fin": 8.825
+        },
+        {
+          "texto": "máscaras",
+          "inicio": 8.825,
+          "fin": 9.246
+        },
+        {
+          "texto": "de",
+          "inicio": 9.246,
+          "fin": 9.402
+        },
+        {
+          "texto": "plomo.",
+          "inicio": 9.402,
+          "fin": 9.69
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "locucion": "l3",
+      "texto": "Eran Manoel Pereira da",
+      "inicio": 10.84,
+      "fin": 12.006,
+      "palabras": [
+        {
+          "texto": "Eran",
+          "inicio": 10.84,
+          "fin": 11.096
+        },
+        {
+          "texto": "Manoel",
+          "inicio": 11.096,
+          "fin": 11.446
+        },
+        {
+          "texto": "Pereira",
+          "inicio": 11.446,
+          "fin": 11.843
+        },
+        {
+          "texto": "da",
+          "inicio": 11.843,
+          "fin": 12.006
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "locucion": "l3",
+      "texto": "Cruz y Miguel José Viana.",
+      "inicio": 12.006,
+      "fin": 13.613,
+      "palabras": [
+        {
+          "texto": "Cruz",
+          "inicio": 12.006,
+          "fin": 12.262
+        },
+        {
+          "texto": "y",
+          "inicio": 12.262,
+          "fin": 12.379
+        },
+        {
+          "texto": "Miguel",
+          "inicio": 12.379,
+          "fin": 12.729
+        },
+        {
+          "texto": "José",
+          "inicio": 12.729,
+          "fin": 12.985
+        },
+        {
+          "texto": "Viana.",
+          "inicio": 12.985,
+          "fin": 13.288
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "locucion": "l3",
+      "texto": "Dos técnicos en electrónica.",
+      "inicio": 13.613,
+      "fin": 15.678,
+      "palabras": [
+        {
+          "texto": "Dos",
+          "inicio": 13.613,
+          "fin": 13.84
+        },
+        {
+          "texto": "técnicos",
+          "inicio": 13.84,
+          "fin": 14.32
+        },
+        {
+          "texto": "en",
+          "inicio": 14.32,
+          "fin": 14.497
+        },
+        {
+          "texto": "electrónica.",
+          "inicio": 14.497,
+          "fin": 15.128
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "locucion": "l4",
+      "texto": "Tres días antes habían salido",
+      "inicio": 15.678,
+      "fin": 17.458,
+      "palabras": [
+        {
+          "texto": "Tres",
+          "inicio": 15.678,
+          "fin": 15.979
+        },
+        {
+          "texto": "días",
+          "inicio": 15.979,
+          "fin": 16.281
+        },
+        {
+          "texto": "antes",
+          "inicio": 16.281,
+          "fin": 16.637
+        },
+        {
+          "texto": "habían",
+          "inicio": 16.637,
+          "fin": 17.048
+        },
+        {
+          "texto": "salido",
+          "inicio": 17.048,
+          "fin": 17.458
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "locucion": "l4",
+      "texto": "de Campos dos Goytacazes.",
+      "inicio": 17.458,
+      "fin": 19.298,
+      "palabras": [
+        {
+          "texto": "de",
+          "inicio": 17.458,
+          "fin": 17.65
+        },
+        {
+          "texto": "Campos",
+          "inicio": 17.65,
+          "fin": 18.061
+        },
+        {
+          "texto": "dos",
+          "inicio": 18.061,
+          "fin": 18.308
+        },
+        {
+          "texto": "Goytacazes.",
+          "inicio": 18.308,
+          "fin": 18.938
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "locucion": "l4",
+      "texto": "Dijeron que iban",
+      "inicio": 19.298,
+      "fin": 20.177,
+      "palabras": [
+        {
+          "texto": "Dijeron",
+          "inicio": 19.298,
+          "fin": 19.702
+        },
+        {
+          "texto": "que",
+          "inicio": 19.702,
+          "fin": 19.915
+        },
+        {
+          "texto": "iban",
+          "inicio": 19.915,
+          "fin": 20.177
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "locucion": "l4",
+      "texto": "a comprar materiales.",
+      "inicio": 20.177,
+      "fin": 21.796,
+      "palabras": [
+        {
+          "texto": "a",
+          "inicio": 20.177,
+          "fin": 20.296
+        },
+        {
+          "texto": "comprar",
+          "inicio": 20.296,
+          "fin": 20.7
+        },
+        {
+          "texto": "materiales.",
+          "inicio": 20.7,
+          "fin": 21.246
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "locucion": "l5",
+      "texto": "En un bar compraron agua.",
+      "inicio": 21.796,
+      "fin": 23.448,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 21.796,
+          "fin": 21.966
+        },
+        {
+          "texto": "un",
+          "inicio": 21.966,
+          "fin": 22.137
+        },
+        {
+          "texto": "bar",
+          "inicio": 22.137,
+          "fin": 22.356
+        },
+        {
+          "texto": "compraron",
+          "inicio": 22.356,
+          "fin": 22.866
+        },
+        {
+          "texto": "agua.",
+          "inicio": 22.866,
+          "fin": 23.134
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "locucion": "l5",
+      "texto": "La moza recordó que uno miraba",
+      "inicio": 23.448,
+      "fin": 24.966,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 23.448,
+          "fin": 23.605
+        },
+        {
+          "texto": "moza",
+          "inicio": 23.605,
+          "fin": 23.85
+        },
+        {
+          "texto": "recordó",
+          "inicio": 23.85,
+          "fin": 24.229
+        },
+        {
+          "texto": "que",
+          "inicio": 24.229,
+          "fin": 24.43
+        },
+        {
+          "texto": "uno",
+          "inicio": 24.43,
+          "fin": 24.631
+        },
+        {
+          "texto": "miraba",
+          "inicio": 24.631,
+          "fin": 24.966
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "locucion": "l5",
+      "texto": "el reloj todo el tiempo.",
+      "inicio": 24.966,
+      "fin": 26.748,
+      "palabras": [
+        {
+          "texto": "el",
+          "inicio": 24.966,
+          "fin": 25.122
+        },
+        {
+          "texto": "reloj",
+          "inicio": 25.122,
+          "fin": 25.412
+        },
+        {
+          "texto": "todo",
+          "inicio": 25.412,
+          "fin": 25.657
+        },
+        {
+          "texto": "el",
+          "inicio": 25.657,
+          "fin": 25.813
+        },
+        {
+          "texto": "tiempo.",
+          "inicio": 25.813,
+          "fin": 26.148
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "locucion": "l6",
+      "texto": "Los encontraron",
+      "inicio": 26.898,
+      "fin": 27.632,
+      "palabras": [
+        {
+          "texto": "Los",
+          "inicio": 26.898,
+          "fin": 27.092
+        },
+        {
+          "texto": "encontraron",
+          "inicio": 27.092,
+          "fin": 27.632
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "locucion": "l6",
+      "texto": "en el Morro do Vintém.",
+      "inicio": 27.632,
+      "fin": 28.967,
+      "palabras": [
+        {
+          "texto": "en",
+          "inicio": 27.632,
+          "fin": 27.784
+        },
+        {
+          "texto": "el",
+          "inicio": 27.784,
+          "fin": 27.935
+        },
+        {
+          "texto": "Morro",
+          "inicio": 27.935,
+          "fin": 28.216
+        },
+        {
+          "texto": "do",
+          "inicio": 28.216,
+          "fin": 28.367
+        },
+        {
+          "texto": "Vintém.",
+          "inicio": 28.367,
+          "fin": 28.691
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "locucion": "l6",
+      "texto": "Acostados,",
+      "inicio": 28.967,
+      "fin": 29.537,
+      "palabras": [
+        {
+          "texto": "Acostados,",
+          "inicio": 28.967,
+          "fin": 29.537
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "locucion": "l6",
+      "texto": "de traje y con piloto.",
+      "inicio": 29.537,
+      "fin": 31.466,
+      "palabras": [
+        {
+          "texto": "de",
+          "inicio": 29.537,
+          "fin": 29.727
+        },
+        {
+          "texto": "traje",
+          "inicio": 29.727,
+          "fin": 30.079
+        },
+        {
+          "texto": "y",
+          "inicio": 30.079,
+          "fin": 30.215
+        },
+        {
+          "texto": "con",
+          "inicio": 30.215,
+          "fin": 30.459
+        },
+        {
+          "texto": "piloto.",
+          "inicio": 30.459,
+          "fin": 30.866
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "locucion": "l7",
+      "texto": "Sobre los ojos, máscaras",
+      "inicio": 31.516,
+      "fin": 32.719,
+      "palabras": [
+        {
+          "texto": "Sobre",
+          "inicio": 31.516,
+          "fin": 31.817
+        },
+        {
+          "texto": "los",
+          "inicio": 31.817,
+          "fin": 32.025
+        },
+        {
+          "texto": "ojos,",
+          "inicio": 32.025,
+          "fin": 32.279
+        },
+        {
+          "texto": "máscaras",
+          "inicio": 32.279,
+          "fin": 32.719
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "locucion": "l7",
+      "texto": "de plomo hechas a mano.",
+      "inicio": 32.719,
+      "fin": 34.039,
+      "palabras": [
+        {
+          "texto": "de",
+          "inicio": 32.719,
+          "fin": 32.88
+        },
+        {
+          "texto": "plomo",
+          "inicio": 32.88,
+          "fin": 33.181
+        },
+        {
+          "texto": "hechas",
+          "inicio": 33.181,
+          "fin": 33.528
+        },
+        {
+          "texto": "a",
+          "inicio": 33.528,
+          "fin": 33.644
+        },
+        {
+          "texto": "mano.",
+          "inicio": 33.644,
+          "fin": 33.898
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "locucion": "l7",
+      "texto": "Ni una herida.",
+      "inicio": 34.039,
+      "fin": 34.876,
+      "palabras": [
+        {
+          "texto": "Ni",
+          "inicio": 34.039,
+          "fin": 34.174
+        },
+        {
+          "texto": "una",
+          "inicio": 34.174,
+          "fin": 34.348
+        },
+        {
+          "texto": "herida.",
+          "inicio": 34.348,
+          "fin": 34.637
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "locucion": "l7",
+      "texto": "Ni señales de pelea.",
+      "inicio": 34.876,
+      "fin": 36.482,
+      "palabras": [
+        {
+          "texto": "Ni",
+          "inicio": 34.876,
+          "fin": 35.044
+        },
+        {
+          "texto": "señales",
+          "inicio": 35.044,
+          "fin": 35.452
+        },
+        {
+          "texto": "de",
+          "inicio": 35.452,
+          "fin": 35.62
+        },
+        {
+          "texto": "pelea.",
+          "inicio": 35.62,
+          "fin": 35.932
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "locucion": "l8",
+      "texto": "Al lado, una botella vacía,",
+      "inicio": 36.482,
+      "fin": 38.023,
+      "palabras": [
+        {
+          "texto": "Al",
+          "inicio": 36.482,
+          "fin": 36.671
+        },
+        {
+          "texto": "lado,",
+          "inicio": 36.671,
+          "fin": 36.969
+        },
+        {
+          "texto": "una",
+          "inicio": 36.969,
+          "fin": 37.212
+        },
+        {
+          "texto": "botella",
+          "inicio": 37.212,
+          "fin": 37.671
+        },
+        {
+          "texto": "vacía,",
+          "inicio": 37.671,
+          "fin": 38.023
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "locucion": "l8",
+      "texto": "dos toallas mojadas…",
+      "inicio": 38.023,
+      "fin": 39.345,
+      "palabras": [
+        {
+          "texto": "dos",
+          "inicio": 38.023,
+          "fin": 38.266
+        },
+        {
+          "texto": "toallas",
+          "inicio": 38.266,
+          "fin": 38.725
+        },
+        {
+          "texto": "mojadas…",
+          "inicio": 38.725,
+          "fin": 39.185
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "locucion": "l8",
+      "texto": "y una libreta.",
+      "inicio": 39.345,
+      "fin": 40.623,
+      "palabras": [
+        {
+          "texto": "y",
+          "inicio": 39.345,
+          "fin": 39.454
+        },
+        {
+          "texto": "una",
+          "inicio": 39.454,
+          "fin": 39.651
+        },
+        {
+          "texto": "libreta.",
+          "inicio": 39.651,
+          "fin": 40.023
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "locucion": "l9",
+      "texto": "Con una nota.",
+      "inicio": 40.673,
+      "fin": 41.422,
+      "palabras": [
+        {
+          "texto": "Con",
+          "inicio": 40.673,
+          "fin": 40.868
+        },
+        {
+          "texto": "una",
+          "inicio": 40.868,
+          "fin": 41.063
+        },
+        {
+          "texto": "nota.",
+          "inicio": 41.063,
+          "fin": 41.301
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "locucion": "l9",
+      "texto": "16:30: estar",
+      "inicio": 41.422,
+      "fin": 42.775,
+      "palabras": [
+        {
+          "texto": "16:30:",
+          "inicio": 41.422,
+          "fin": 42.423
+        },
+        {
+          "texto": "estar",
+          "inicio": 42.423,
+          "fin": 42.775
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "locucion": "l9",
+      "texto": "en el lugar indicado.",
+      "inicio": 42.775,
+      "fin": 44.295,
+      "palabras": [
+        {
+          "texto": "en",
+          "inicio": 42.775,
+          "fin": 42.964
+        },
+        {
+          "texto": "el",
+          "inicio": 42.964,
+          "fin": 43.154
+        },
+        {
+          "texto": "lugar",
+          "inicio": 43.154,
+          "fin": 43.505
+        },
+        {
+          "texto": "indicado.",
+          "inicio": 43.505,
+          "fin": 44.019
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "locucion": "l9",
+      "texto": "18:30: tomar las cápsulas.",
+      "inicio": 44.295,
+      "fin": 46.71,
+      "palabras": [
+        {
+          "texto": "18:30:",
+          "inicio": 44.295,
+          "fin": 45.303
+        },
+        {
+          "texto": "tomar",
+          "inicio": 45.303,
+          "fin": 45.657
+        },
+        {
+          "texto": "las",
+          "inicio": 45.657,
+          "fin": 45.903
+        },
+        {
+          "texto": "cápsulas.",
+          "inicio": 45.903,
+          "fin": 46.421
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "locucion": "l9",
+      "texto": "Después del efecto,",
+      "inicio": 46.71,
+      "fin": 47.513,
+      "palabras": [
+        {
+          "texto": "Después",
+          "inicio": 46.71,
+          "fin": 46.995
+        },
+        {
+          "texto": "del",
+          "inicio": 46.995,
+          "fin": 47.146
+        },
+        {
+          "texto": "efecto,",
+          "inicio": 47.146,
+          "fin": 47.397
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "locucion": "l9",
+      "texto": "proteger metales.",
+      "inicio": 47.513,
+      "fin": 48.549,
+      "palabras": [
+        {
+          "texto": "proteger",
+          "inicio": 47.513,
+          "fin": 48.06
+        },
+        {
+          "texto": "metales.",
+          "inicio": 48.06,
+          "fin": 48.549
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "locucion": "l9",
+      "texto": "Esperar la señal.",
+      "inicio": 48.549,
+      "fin": 49.746,
+      "palabras": [
+        {
+          "texto": "Esperar",
+          "inicio": 48.549,
+          "fin": 49.038
+        },
+        {
+          "texto": "la",
+          "inicio": 49.038,
+          "fin": 49.24
+        },
+        {
+          "texto": "señal.",
+          "inicio": 49.24,
+          "fin": 49.614
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "locucion": "l9",
+      "texto": "Máscara.",
+      "inicio": 49.746,
+      "fin": 50.873,
+      "palabras": [
+        {
+          "texto": "Máscara.",
+          "inicio": 49.746,
+          "fin": 50.273
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "locucion": "l10",
+      "texto": "Nunca se supo de qué murieron.",
+      "inicio": 51.123,
+      "fin": 52.921,
+      "palabras": [
+        {
+          "texto": "Nunca",
+          "inicio": 51.123,
+          "fin": 51.403
+        },
+        {
+          "texto": "se",
+          "inicio": 51.403,
+          "fin": 51.554
+        },
+        {
+          "texto": "supo",
+          "inicio": 51.554,
+          "fin": 51.79
+        },
+        {
+          "texto": "de",
+          "inicio": 51.79,
+          "fin": 51.941
+        },
+        {
+          "texto": "qué",
+          "inicio": 51.941,
+          "fin": 52.134
+        },
+        {
+          "texto": "murieron.",
+          "inicio": 52.134,
+          "fin": 52.543
+        }
+      ]
+    },
+    {
+      "id": "s37",
+      "locucion": "l10",
+      "texto": "Y un diario publicó que esa noche,",
+      "inicio": 52.921,
+      "fin": 54.721,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 52.921,
+          "fin": 53.041
+        },
+        {
+          "texto": "un",
+          "inicio": 53.041,
+          "fin": 53.209
+        },
+        {
+          "texto": "diario",
+          "inicio": 53.209,
+          "fin": 53.569
+        },
+        {
+          "texto": "publicó",
+          "inicio": 53.569,
+          "fin": 53.977
+        },
+        {
+          "texto": "que",
+          "inicio": 53.977,
+          "fin": 54.193
+        },
+        {
+          "texto": "esa",
+          "inicio": 54.193,
+          "fin": 54.409
+        },
+        {
+          "texto": "noche,",
+          "inicio": 54.409,
+          "fin": 54.721
+        }
+      ]
+    },
+    {
+      "id": "s38",
+      "locucion": "l10",
+      "texto": "un vecino vio una luz",
+      "inicio": 54.721,
+      "fin": 55.897,
+      "palabras": [
+        {
+          "texto": "un",
+          "inicio": 54.721,
+          "fin": 54.889
+        },
+        {
+          "texto": "vecino",
+          "inicio": 54.889,
+          "fin": 55.249
+        },
+        {
+          "texto": "vio",
+          "inicio": 55.249,
+          "fin": 55.465
+        },
+        {
+          "texto": "una",
+          "inicio": 55.465,
+          "fin": 55.681
+        },
+        {
+          "texto": "luz",
+          "inicio": 55.681,
+          "fin": 55.897
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "locucion": "l10",
+      "texto": "naranja sobre el cerro.",
+      "inicio": 55.897,
+      "fin": 57.647,
+      "palabras": [
+        {
+          "texto": "naranja",
+          "inicio": 55.897,
+          "fin": 56.305
+        },
+        {
+          "texto": "sobre",
+          "inicio": 56.305,
+          "fin": 56.617
+        },
+        {
+          "texto": "el",
+          "inicio": 56.617,
+          "fin": 56.785
+        },
+        {
+          "texto": "cerro.",
+          "inicio": 56.785,
+          "fin": 57.097
+        }
+      ]
+    },
+    {
+      "id": "s40",
+      "locucion": "l11",
+      "texto": "Un amigo contó que estaban",
+      "inicio": 57.647,
+      "fin": 59.065,
+      "palabras": [
+        {
+          "texto": "Un",
+          "inicio": 57.647,
+          "fin": 57.815
+        },
+        {
+          "texto": "amigo",
+          "inicio": 57.815,
+          "fin": 58.127
+        },
+        {
+          "texto": "contó",
+          "inicio": 58.127,
+          "fin": 58.44
+        },
+        {
+          "texto": "que",
+          "inicio": 58.44,
+          "fin": 58.656
+        },
+        {
+          "texto": "estaban",
+          "inicio": 58.656,
+          "fin": 59.065
+        }
+      ]
+    },
+    {
+      "id": "s41",
+      "locucion": "l11",
+      "texto": "en un grupo que buscaba hacer",
+      "inicio": 59.065,
+      "fin": 60.652,
+      "palabras": [
+        {
+          "texto": "en",
+          "inicio": 59.065,
+          "fin": 59.233
+        },
+        {
+          "texto": "un",
+          "inicio": 59.233,
+          "fin": 59.402
+        },
+        {
+          "texto": "grupo",
+          "inicio": 59.402,
+          "fin": 59.714
+        },
+        {
+          "texto": "que",
+          "inicio": 59.714,
+          "fin": 59.931
+        },
+        {
+          "texto": "buscaba",
+          "inicio": 59.931,
+          "fin": 60.339
+        },
+        {
+          "texto": "hacer",
+          "inicio": 60.339,
+          "fin": 60.652
+        }
+      ]
+    },
+    {
+      "id": "s42",
+      "locucion": "l11",
+      "texto": "contacto con seres de otro mundo.",
+      "inicio": 60.652,
+      "fin": 62.983,
+      "palabras": [
+        {
+          "texto": "contacto",
+          "inicio": 60.652,
+          "fin": 61.109
+        },
+        {
+          "texto": "con",
+          "inicio": 61.109,
+          "fin": 61.325
+        },
+        {
+          "texto": "seres",
+          "inicio": 61.325,
+          "fin": 61.637
+        },
+        {
+          "texto": "de",
+          "inicio": 61.637,
+          "fin": 61.806
+        },
+        {
+          "texto": "otro",
+          "inicio": 61.806,
+          "fin": 62.07
+        },
+        {
+          "texto": "mundo.",
+          "inicio": 62.07,
+          "fin": 62.383
+        }
+      ]
+    },
+    {
+      "id": "s43",
+      "locucion": "l12",
+      "texto": "¿Qué señal estaban esperando?",
+      "inicio": 63.233,
+      "fin": 64.871,
+      "palabras": [
+        {
+          "texto": "¿Qué",
+          "inicio": 63.233,
+          "fin": 63.459
+        },
+        {
+          "texto": "señal",
+          "inicio": 63.459,
+          "fin": 63.785
+        },
+        {
+          "texto": "estaban",
+          "inicio": 63.785,
+          "fin": 64.212
+        },
+        {
+          "texto": "esperando?",
+          "inicio": 64.212,
+          "fin": 64.739
+        }
+      ]
+    },
+    {
+      "id": "s44",
+      "locucion": "l12",
+      "texto": "Casi 60 años después…",
+      "inicio": 64.871,
+      "fin": 66.602,
+      "palabras": [
+        {
+          "texto": "Casi",
+          "inicio": 64.871,
+          "fin": 65.183
+        },
+        {
+          "texto": "60",
+          "inicio": 65.183,
+          "fin": 65.666
+        },
+        {
+          "texto": "años",
+          "inicio": 65.666,
+          "fin": 65.978
+        },
+        {
+          "texto": "después…",
+          "inicio": 65.978,
+          "fin": 66.461
+        }
+      ]
+    },
+    {
+      "id": "s45",
+      "locucion": "l12",
+      "texto": "nadie lo sabe.",
+      "inicio": 66.602,
+      "fin": 68.214,
+      "palabras": [
+        {
+          "texto": "nadie",
+          "inicio": 66.602,
+          "fin": 66.943
+        },
+        {
+          "texto": "lo",
+          "inicio": 66.943,
+          "fin": 67.126
+        },
+        {
+          "texto": "sabe.",
+          "inicio": 67.126,
+          "fin": 67.414
+        }
+      ]
+    }
+  ],
+  "marcas": {
+    "mascaras": 8.825,
+    "manoel": 11.096,
+    "miguel": 12.379,
+    "tecnicos": 13.613,
+    "reloj": 25.122,
+    "traje": 29.727,
+    "herida": 34.039,
+    "botella": 37.212,
+    "toallas": 38.023,
+    "libreta": 39.651,
+    "n1": 41.422,
+    "n2": 44.295,
+    "n3": 46.71,
+    "n4": 48.549,
+    "n5": 49.746,
+    "diario": 53.209,
+    "luz": 55.681,
+    "nadie": 66.602,
+    "pelea": 34.876
+  },
+  "capitulos": [
+    {
+      "id": "hallazgo",
+      "inicio": 0.0,
+      "duracion": 9.94
+    },
+    {
+      "id": "quienes",
+      "inicio": 9.94,
+      "duracion": 16.458
+    },
+    {
+      "id": "escena",
+      "inicio": 26.398,
+      "duracion": 13.875
+    },
+    {
+      "id": "nota",
+      "inicio": 40.273,
+      "duracion": 10.25
+    },
+    {
+      "id": "misterio",
+      "inicio": 50.523,
+      "duracion": 12.11
+    },
+    {
+      "id": "cierre",
+      "inicio": 62.633,
+      "duracion": 7.981
+    }
+  ]
+}
