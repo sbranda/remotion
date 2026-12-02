@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_HASHIMOTO, Hashimoto } from "./hashimoto/Hashimoto";
 import { DURACION_MENOPAUSIA, Menopausia } from "./menopausia/Menopausia";
 import { DURACION_TEPT, EstresPostraumatico } from "./tept/EstresPostraumatico";
 import { DURACION_IMPOSTOR, SindromeImpostor } from "./impostor/SindromeImpostor";
@@ -248,5 +249,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EstresPostraumatico" component={EstresPostraumatico} durationInFrames={DURACION_TEPT} fps={30} width={1080} height={1920} />
     {/* Reel de 3 minutos: menopausia, estilo revista */}
     <Composition id="Menopausia" component={Menopausia} durationInFrames={DURACION_MENOPAUSIA} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: Hashimoto, estilo neón (serie de tiroides) */}
+    <Composition id="Hashimoto" component={Hashimoto} durationInFrames={DURACION_HASHIMOTO} fps={30} width={1080} height={1920} />
   </>
 );

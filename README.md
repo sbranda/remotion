@@ -1123,3 +1123,11 @@ Reel `Menopausia` (`src/menopausia/Menopausia.tsx`), con "SALUD" arriba: gancho 
 ```bash
 npm run menopausia   # → out/menopausia.mp4
 ```
+
+## Hashimoto (90 s, Remotion, estilo neón) — serie de tiroides
+
+Reel `Hashimoto` (`src/hashimoto/Hashimoto.tsx`), complemento de hipertiroidismo e hipotiroidismo: gancho "tus propias defensas pueden estar atacando tu tiroides… y no te enterás por años" con la mariposa rodeada de defensas, qué es (autoinmune; causa más común de hipotiroidismo con sal yodada), el ataque en cámara lenta (contador de años), el análisis (TSH alta, T4 baja, anticuerpos anti-TPO), a quién le pasa, síntomas, tratamiento con levotiroxina, mitos y cierre. Reutiliza `Hormona` y `Sintoma` del reel de hipertiroidismo. Música original enérgica en tono menor.
+
+```bash
+npm run hashimoto   # → out/hashimoto.mp4
+```

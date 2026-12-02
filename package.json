@@ -82,7 +82,8 @@
     "toc": "remotion render Toc out/toc.mp4 --crf=24",
     "impostor": "remotion render SindromeImpostor out/sindrome-impostor.mp4 --crf=24",
     "tept": "remotion render EstresPostraumatico out/estres-postraumatico.mp4 --crf=24",
-    "menopausia": "remotion render Menopausia out/menopausia.mp4 --crf=24"
+    "menopausia": "remotion render Menopausia out/menopausia.mp4 --crf=24",
+    "hashimoto": "remotion render Hashimoto out/hashimoto.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",
