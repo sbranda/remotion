@@ -1,0 +1,883 @@
+{
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion": 43.509,
+ "finVoz": 40.658,
+ "escenas": [
+  {
+   "id": "torre",
+   "inicio": 0.0,
+   "duracion": 7.653
+  },
+  {
+   "id": "mecanismo",
+   "inicio": 7.653,
+   "duracion": 7.235
+  },
+  {
+   "id": "mapa",
+   "inicio": 14.888,
+   "duracion": 18.117
+  },
+  {
+   "id": "horizonte",
+   "inicio": 33.005,
+   "duracion": 10.504
+  }
+ ],
+ "voces": [
+  {
+   "id": "l1",
+   "src": "voz/l1.wav",
+   "inicio": 0.15,
+   "duracion": 7.253
+  },
+  {
+   "id": "l2",
+   "src": "voz/l2.wav",
+   "inicio": 8.003,
+   "duracion": 6.635
+  },
+  {
+   "id": "l3",
+   "src": "voz/l3.wav",
+   "inicio": 15.238,
+   "duracion": 4.309
+  },
+  {
+   "id": "l4",
+   "src": "voz/l4.wav",
+   "inicio": 19.847,
+   "duracion": 6.699
+  },
+  {
+   "id": "l5",
+   "src": "voz/l5.wav",
+   "inicio": 26.846,
+   "duracion": 5.909
+  },
+  {
+   "id": "l6",
+   "src": "voz/l6.wav",
+   "inicio": 33.405,
+   "duracion": 7.253
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Antes",
+   "inicio": 0.17,
+   "fin": 0.417,
+   "voz": "l1"
+  },
+  {
+   "texto": "de",
+   "inicio": 0.417,
+   "fin": 0.569,
+   "voz": "l1"
+  },
+  {
+   "texto": "internet,",
+   "inicio": 0.569,
+   "fin": 0.91,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "las",
+   "inicio": 1.143,
+   "fin": 1.337,
+   "voz": "l1"
+  },
+  {
+   "texto": "noticias",
+   "inicio": 1.337,
+   "fin": 1.775,
+   "voz": "l1"
+  },
+  {
+   "texto": "cruzaban",
+   "inicio": 1.775,
+   "fin": 2.213,
+   "voz": "l1"
+  },
+  {
+   "texto": "Francia",
+   "inicio": 2.213,
+   "fin": 2.529,
+   "voz": "l1"
+  },
+  {
+   "texto": "en",
+   "inicio": 2.529,
+   "fin": 2.724,
+   "voz": "l1"
+  },
+  {
+   "texto": "torres",
+   "inicio": 2.724,
+   "fin": 3.04,
+   "voz": "l1"
+  },
+  {
+   "texto": "con",
+   "inicio": 3.04,
+   "fin": 3.234,
+   "voz": "l1"
+  },
+  {
+   "texto": "brazos",
+   "inicio": 3.234,
+   "fin": 3.55,
+   "voz": "l1"
+  },
+  {
+   "texto": "de",
+   "inicio": 3.55,
+   "fin": 3.745,
+   "voz": "l1"
+  },
+  {
+   "texto": "madera.",
+   "inicio": 3.745,
+   "fin": 4.183,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 4.62,
+   "fin": 4.843,
+   "voz": "l1"
+  },
+  {
+   "texto": "en",
+   "inicio": 4.843,
+   "fin": 5.067,
+   "voz": "l1"
+  },
+  {
+   "texto": "1834,",
+   "inicio": 5.067,
+   "fin": 6.405,
+   "voz": "l1"
+  },
+  {
+   "texto": "alguien",
+   "inicio": 6.405,
+   "fin": 6.768,
+   "voz": "l1"
+  },
+  {
+   "texto": "las",
+   "inicio": 6.768,
+   "fin": 6.991,
+   "voz": "l1"
+  },
+  {
+   "texto": "hackeó.",
+   "inicio": 6.991,
+   "fin": 7.353,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "Cada",
+   "inicio": 8.023,
+   "fin": 8.309,
+   "voz": "l2"
+  },
+  {
+   "texto": "torre",
+   "inicio": 8.309,
+   "fin": 8.595,
+   "voz": "l2"
+  },
+  {
+   "texto": "copiaba,",
+   "inicio": 8.595,
+   "fin": 8.991,
+   "voz": "l2"
+  },
+  {
+   "texto": "con",
+   "inicio": 8.991,
+   "fin": 9.167,
+   "voz": "l2"
+  },
+  {
+   "texto": "catalejo,",
+   "inicio": 9.167,
+   "fin": 9.673,
+   "voz": "l2"
+  },
+  {
+   "texto": "la",
+   "inicio": 9.673,
+   "fin": 9.849,
+   "voz": "l2"
+  },
+  {
+   "texto": "señal",
+   "inicio": 9.849,
+   "fin": 10.135,
+   "voz": "l2"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.135,
+   "fin": 10.311,
+   "voz": "l2"
+  },
+  {
+   "texto": "la",
+   "inicio": 10.311,
+   "fin": 10.487,
+   "voz": "l2"
+  },
+  {
+   "texto": "anterior.",
+   "inicio": 10.487,
+   "fin": 10.883,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "De",
+   "inicio": 11.174,
+   "fin": 11.334,
+   "voz": "l2"
+  },
+  {
+   "texto": "París",
+   "inicio": 11.334,
+   "fin": 11.594,
+   "voz": "l2"
+  },
+  {
+   "texto": "a",
+   "inicio": 11.594,
+   "fin": 11.753,
+   "voz": "l2"
+  },
+  {
+   "texto": "Lille,",
+   "inicio": 11.753,
+   "fin": 12.013,
+   "voz": "l2"
+  },
+  {
+   "texto": "en",
+   "inicio": 12.013,
+   "fin": 12.172,
+   "voz": "l2"
+  },
+  {
+   "texto": "nueve",
+   "inicio": 12.172,
+   "fin": 12.432,
+   "voz": "l2"
+  },
+  {
+   "texto": "minutos.",
+   "inicio": 12.432,
+   "fin": 12.791,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 13.03,
+   "fin": 13.268,
+   "voz": "l2"
+  },
+  {
+   "texto": "solo",
+   "inicio": 13.268,
+   "fin": 13.506,
+   "voz": "l2"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.506,
+   "fin": 13.653,
+   "voz": "l2"
+  },
+  {
+   "texto": "día…",
+   "inicio": 13.653,
+   "fin": 13.799,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 13.964,
+   "fin": 14.136,
+   "voz": "l2"
+  },
+  {
+   "texto": "sin",
+   "inicio": 14.136,
+   "fin": 14.308,
+   "voz": "l2"
+  },
+  {
+   "texto": "niebla.",
+   "inicio": 14.308,
+   "fin": 14.588,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 15.258,
+   "fin": 15.463,
+   "voz": "l3"
+  },
+  {
+   "texto": "hermanos",
+   "inicio": 15.463,
+   "fin": 15.925,
+   "voz": "l3"
+  },
+  {
+   "texto": "Blanc,",
+   "inicio": 15.925,
+   "fin": 16.13,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "banqueros",
+   "inicio": 16.303,
+   "fin": 16.72,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 16.72,
+   "fin": 16.905,
+   "voz": "l3"
+  },
+  {
+   "texto": "Burdeos,",
+   "inicio": 16.905,
+   "fin": 17.206,
+   "voz": "l3"
+  },
+  {
+   "texto": "sobornaron",
+   "inicio": 17.206,
+   "fin": 17.738,
+   "voz": "l3"
+  },
+  {
+   "texto": "al",
+   "inicio": 17.738,
+   "fin": 17.923,
+   "voz": "l3"
+  },
+  {
+   "texto": "operador",
+   "inicio": 17.923,
+   "fin": 18.456,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 18.456,
+   "fin": 18.641,
+   "voz": "l3"
+  },
+  {
+   "texto": "la",
+   "inicio": 18.641,
+   "fin": 18.826,
+   "voz": "l3"
+  },
+  {
+   "texto": "torre",
+   "inicio": 18.826,
+   "fin": 19.127,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 19.127,
+   "fin": 19.312,
+   "voz": "l3"
+  },
+  {
+   "texto": "Tours.",
+   "inicio": 19.312,
+   "fin": 19.497,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 19.867,
+   "fin": 20.128,
+   "voz": "l4"
+  },
+  {
+   "texto": "la",
+   "inicio": 20.128,
+   "fin": 20.289,
+   "voz": "l4"
+  },
+  {
+   "texto": "renta",
+   "inicio": 20.289,
+   "fin": 20.549,
+   "voz": "l4"
+  },
+  {
+   "texto": "subía",
+   "inicio": 20.549,
+   "fin": 20.81,
+   "voz": "l4"
+  },
+  {
+   "texto": "o",
+   "inicio": 20.81,
+   "fin": 20.97,
+   "voz": "l4"
+  },
+  {
+   "texto": "bajaba",
+   "inicio": 20.97,
+   "fin": 21.331,
+   "voz": "l4"
+  },
+  {
+   "texto": "en",
+   "inicio": 21.331,
+   "fin": 21.492,
+   "voz": "l4"
+  },
+  {
+   "texto": "la",
+   "inicio": 21.492,
+   "fin": 21.652,
+   "voz": "l4"
+  },
+  {
+   "texto": "Bolsa",
+   "inicio": 21.652,
+   "fin": 21.913,
+   "voz": "l4"
+  },
+  {
+   "texto": "de",
+   "inicio": 21.913,
+   "fin": 22.074,
+   "voz": "l4"
+  },
+  {
+   "texto": "París,",
+   "inicio": 22.074,
+   "fin": 22.334,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "él",
+   "inicio": 22.489,
+   "fin": 22.665,
+   "voz": "l4"
+  },
+  {
+   "texto": "metía",
+   "inicio": 22.665,
+   "fin": 22.951,
+   "voz": "l4"
+  },
+  {
+   "texto": "un",
+   "inicio": 22.951,
+   "fin": 23.127,
+   "voz": "l4"
+  },
+  {
+   "texto": "error",
+   "inicio": 23.127,
+   "fin": 23.413,
+   "voz": "l4"
+  },
+  {
+   "texto": "falso",
+   "inicio": 23.413,
+   "fin": 23.699,
+   "voz": "l4"
+  },
+  {
+   "texto": "en",
+   "inicio": 23.699,
+   "fin": 23.875,
+   "voz": "l4"
+  },
+  {
+   "texto": "los",
+   "inicio": 23.875,
+   "fin": 24.051,
+   "voz": "l4"
+  },
+  {
+   "texto": "mensajes",
+   "inicio": 24.051,
+   "fin": 24.447,
+   "voz": "l4"
+  },
+  {
+   "texto": "del",
+   "inicio": 24.447,
+   "fin": 24.623,
+   "voz": "l4"
+  },
+  {
+   "texto": "gobierno…",
+   "inicio": 24.623,
+   "fin": 25.019,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 25.408,
+   "fin": 25.561,
+   "voz": "l4"
+  },
+  {
+   "texto": "enseguida",
+   "inicio": 25.561,
+   "fin": 26.0,
+   "voz": "l4"
+  },
+  {
+   "texto": "lo",
+   "inicio": 26.0,
+   "fin": 26.152,
+   "voz": "l4"
+  },
+  {
+   "texto": "corregía.",
+   "inicio": 26.152,
+   "fin": 26.496,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "Cerca",
+   "inicio": 26.866,
+   "fin": 27.185,
+   "voz": "l5"
+  },
+  {
+   "texto": "de",
+   "inicio": 27.185,
+   "fin": 27.381,
+   "voz": "l5"
+  },
+  {
+   "texto": "Burdeos,",
+   "inicio": 27.381,
+   "fin": 27.7,
+   "voz": "l5"
+  },
+  {
+   "texto": "un",
+   "inicio": 27.7,
+   "fin": 27.896,
+   "voz": "l5"
+  },
+  {
+   "texto": "cómplice",
+   "inicio": 27.896,
+   "fin": 28.337,
+   "voz": "l5"
+  },
+  {
+   "texto": "con",
+   "inicio": 28.337,
+   "fin": 28.533,
+   "voz": "l5"
+  },
+  {
+   "texto": "catalejo",
+   "inicio": 28.533,
+   "fin": 29.098,
+   "voz": "l5"
+  },
+  {
+   "texto": "leía",
+   "inicio": 29.098,
+   "fin": 29.294,
+   "voz": "l5"
+  },
+  {
+   "texto": "ese",
+   "inicio": 29.294,
+   "fin": 29.612,
+   "voz": "l5"
+  },
+  {
+   "texto": "error.",
+   "inicio": 29.612,
+   "fin": 29.931,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 30.368,
+   "fin": 30.546,
+   "voz": "l5"
+  },
+  {
+   "texto": "ellos",
+   "inicio": 30.546,
+   "fin": 30.835,
+   "voz": "l5"
+  },
+  {
+   "texto": "sabían",
+   "inicio": 30.835,
+   "fin": 31.125,
+   "voz": "l5"
+  },
+  {
+   "texto": "el",
+   "inicio": 31.125,
+   "fin": 31.303,
+   "voz": "l5"
+  },
+  {
+   "texto": "precio",
+   "inicio": 31.303,
+   "fin": 31.592,
+   "voz": "l5"
+  },
+  {
+   "texto": "días",
+   "inicio": 31.592,
+   "fin": 31.77,
+   "voz": "l5"
+  },
+  {
+   "texto": "antes",
+   "inicio": 31.77,
+   "fin": 32.06,
+   "voz": "l5"
+  },
+  {
+   "texto": "que",
+   "inicio": 32.06,
+   "fin": 32.238,
+   "voz": "l5"
+  },
+  {
+   "texto": "el",
+   "inicio": 32.238,
+   "fin": 32.416,
+   "voz": "l5"
+  },
+  {
+   "texto": "correo.",
+   "inicio": 32.416,
+   "fin": 32.705,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 33.425,
+   "fin": 33.601,
+   "voz": "l6"
+  },
+  {
+   "texto": "descubrieron",
+   "inicio": 33.601,
+   "fin": 34.106,
+   "voz": "l6"
+  },
+  {
+   "texto": "dos",
+   "inicio": 34.106,
+   "fin": 34.282,
+   "voz": "l6"
+  },
+  {
+   "texto": "años",
+   "inicio": 34.282,
+   "fin": 34.567,
+   "voz": "l6"
+  },
+  {
+   "texto": "después,",
+   "inicio": 34.567,
+   "fin": 34.852,
+   "voz": "l6"
+  },
+  {
+   "texto": "pero",
+   "inicio": 34.852,
+   "fin": 35.138,
+   "voz": "l6"
+  },
+  {
+   "texto": "no",
+   "inicio": 35.138,
+   "fin": 35.313,
+   "voz": "l6"
+  },
+  {
+   "texto": "había",
+   "inicio": 35.313,
+   "fin": 35.599,
+   "voz": "l6"
+  },
+  {
+   "texto": "ley",
+   "inicio": 35.599,
+   "fin": 35.774,
+   "voz": "l6"
+  },
+  {
+   "texto": "que",
+   "inicio": 35.774,
+   "fin": 35.95,
+   "voz": "l6"
+  },
+  {
+   "texto": "lo",
+   "inicio": 35.95,
+   "fin": 36.126,
+   "voz": "l6"
+  },
+  {
+   "texto": "prohibiera.",
+   "inicio": 36.126,
+   "fin": 36.631,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "Cambió",
+   "inicio": 36.913,
+   "fin": 37.214,
+   "voz": "l6"
+  },
+  {
+   "texto": "la",
+   "inicio": 37.214,
+   "fin": 37.399,
+   "voz": "l6"
+  },
+  {
+   "texto": "tecnología.",
+   "inicio": 37.399,
+   "fin": 37.931,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "La",
+   "inicio": 38.254,
+   "fin": 38.43,
+   "voz": "l6"
+  },
+  {
+   "texto": "carrera",
+   "inicio": 38.43,
+   "fin": 38.826,
+   "voz": "l6"
+  },
+  {
+   "texto": "por",
+   "inicio": 38.826,
+   "fin": 39.002,
+   "voz": "l6"
+  },
+  {
+   "texto": "tener",
+   "inicio": 39.002,
+   "fin": 39.288,
+   "voz": "l6"
+  },
+  {
+   "texto": "el",
+   "inicio": 39.288,
+   "fin": 39.464,
+   "voz": "l6"
+  },
+  {
+   "texto": "dato",
+   "inicio": 39.464,
+   "fin": 39.751,
+   "voz": "l6"
+  },
+  {
+   "texto": "antes,",
+   "inicio": 39.751,
+   "fin": 40.037,
+   "voz": "l6"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 40.037,
+   "fin": 40.323,
+   "voz": "l6"
+  },
+  {
+   "texto": "igual.",
+   "inicio": 40.323,
+   "fin": 40.609,
+   "voz": "l6",
+   "finFrase": true
+  }
+ ],
+ "marcas": {
+  "internet": 0.569,
+  "torres": 2.724,
+  "brazos": 3.234,
+  "y1834": 5.067,
+  "hackeo": 6.991,
+  "copiaba": 8.595,
+  "paris": 11.334,
+  "nueve": 12.172,
+  "dia": 13.653,
+  "niebla": 14.308,
+  "blanc": 15.925,
+  "burdeos": 16.905,
+  "sobornaron": 17.206,
+  "tours": 19.312,
+  "renta": 20.289,
+  "subia": 20.549,
+  "bajaba": 20.97,
+  "error": 23.127,
+  "gobierno": 24.623,
+  "corregia": 26.152,
+  "complice": 27.896,
+  "leia": 29.098,
+  "sabian": 30.835,
+  "dias": 31.592,
+  "correo": 32.416,
+  "descubrieron": 33.601,
+  "ley": 35.599,
+  "tecnologia": 37.399,
+  "dato": 39.464,
+  "igual": 40.323
+ },
+ "golpes": [
+  5.067,
+  6.991,
+  12.172,
+  17.206,
+  23.127,
+  31.592,
+  35.599
+ ]
+}

@@ -1,0 +1,6 @@
+l1|Antes de internet, las noticias cruzaban Francia en torres con brazos de madera. Y en mil ochocientos treinta y cuatro, alguien las jaqueó.
+l2|Cada torre copiaba, con catalejo, la señal de la anterior. De París a Lil, en nueve minutos. Pero solo de día... y sin niebla.
+l3|Los hermanos Blan, banqueros de Burdeos, sobornaron al operador de la torre de Tur.
+l4|Cuando la renta subía o bajaba en la Bolsa de París, él metía un error falso en los mensajes del gobierno... y enseguida lo corregía.
+l5|Cerca de Burdeos, un cómplice con catalejo leía ese error. Y ellos sabían el precio días antes que el correo.
+l6|Los descubrieron dos años después, pero no había ley que lo prohibiera. Cambió la tecnología. La carrera por tener el dato antes, sigue igual.
