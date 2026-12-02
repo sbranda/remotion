@@ -214,21 +214,18 @@ const Chip: React.FC<{ en: number; hasta?: number; x: number; y: number; childre
   );
 };
 
-// ---------------------------------------------------------------- escena 1: la torre
+// ---------------------------------------------------------------- gancho: la torre
 const Torre: React.FC = () => {
   const f = useCurrentFrame();
   const abs = f;
-  // glitch del "hackeó": separación RGB y cortes horizontales
   const dg = abs - s(M.trampa);
   const glitch = dg >= 0 && dg < 16 ? 1 - dg / 16 : 0;
-  // relámpago lejano al principio
   const rayo = interpolate(f, [2, 4, 7, 9, 12], [0, 0.7, 0.1, 0.45, 0], clamp);
-  const n1834 = useEntrada(M.y1834, { damping: 11, stiffness: 200 });
+  const n1834 = useEntrada(0.2, { damping: 11, stiffness: 200 });
   return (
     <AbsoluteFill>
       <Foto src="imagenes/1-torre.jpg" inicio={0} escala={[1.55, 1.12]} origen="57% 30%" y={[120, 0]} filtro="contrast(1.12) saturate(.9)" />
       <AbsoluteFill style={{ background: "#dfe8ff", opacity: rayo * 0.5, mixBlendMode: "screen" }} />
-      {/* "1834" enorme detrás del texto, como sello de época */}
       {n1834 > 0 && (
         <div
           style={{
@@ -250,278 +247,351 @@ const Torre: React.FC = () => {
           ))}
         </>
       )}
-      <Sello en={M.trampa} texto="TRAMPA" x={540} y={640} rot={-9} tam={130} />
+      <Sello en={M.trampa} texto="TRAMPA" x={540} y={620} rot={-9} tam={150} />
+      <Chip en={M.paso - 0.05} x={540} y={900} fondo={ORO} tam={64}><span style={{ color: "#111" }}>👇 PASO A PASO</span></Chip>
       <Fundido entrada={0} />
     </AbsoluteFill>
   );
 };
 
-// ---------------------------------------------------------------- escena 2: el mecanismo
-const Diagrama: React.FC = () => {
-  const abs = useAbs();
-  const p = useEntrada(M.brazos - 0.2);
-  const cambios = [M.ponian, M.letra, M.palabra, M.copiaba, M.asi, M.asi + 0.5, M.asi + 1.0, M.minutos];
-  const codigo = abs >= s(M.letra);
-  const [reg, a, b] = poseEn(cambios, abs);
-  return (
-    <div
-      style={{
-        position: "absolute", left: 600, top: 230, width: 420, padding: "18px 20px 16px", background: "rgba(243,234,210,.94)", borderRadius: 18,
-        boxShadow: "0 24px 60px rgba(0,0,0,.65)", transform: `translateX(${(1 - p) * 500}px) rotate(2deg)`, textAlign: "center",
-      }}
-    >
-      <div style={{ fontFamily: MAQUINA, fontSize: 26, letterSpacing: 3, color: "#8b1a1a" }}>SISTEMA CHAPPE</div>
-      <svg width={380} height={240} viewBox="-190 -130 380 260">
-        <line x1={0} y1={0} x2={0} y2={150} stroke="#3a2c1e" strokeWidth={14} />
-        <Brazos reg={reg} a={a} b={b} largo={230} grosor={16} color="#1d1610" />
-      </svg>
-      <div style={{ fontFamily: TITULO, fontSize: 50, color: "#1d1610", lineHeight: 1.05 }}>{codigo ? <>CADA POSICIÓN<br />= UNA LETRA</> : <>BRAZOS DE<br />MADERA</>}</div>
-      <div style={{ fontFamily: MANO, fontSize: 38, color: "#5a3b1e", marginTop: 4 }}>{codigo ? "o una palabra" : "arriba de cada torre"}</div>
-    </div>
-  );
+/** Cartel grande "PASO N" al empezar cada paso. */
+const PasoN: React.FC<{ n: number; escena: string }> = ({ n, escena }) => {
+  const e = ESC[escena];
+  return <Sello en={e.inicio + 0.45} hasta={e.inicio + 2.0} texto={`PASO ${n}`} x={540} y={760} rot={-5} tam={170} color={ORO} />;
 };
 
-/** Cadena de torres: cada una mira a la anterior con catalejo y copia la posición. */
-const Cadena: React.FC = () => {
+// ---------------------------------------------------------------- lo básico: torres en fila que se copian
+const Telegrafo: React.FC = () => {
+  const inicio = ESC.telegrafo.inicio;
   const f = useAbs();
-  const p = useEntrada(M.hombre - 0.2);
-  if (p === 0) return null;
-  const N = 5;
-  const xs = Array.from({ length: N }, (_, i) => 120 + i * 210);
-  // la señal pasa de torre en torre desde "así"
-  const paso = (i: number) => M.asi + i * 0.42;
+  const p = useEntrada(M.torres - 0.15);
+  const N = 6;
+  const xs = Array.from({ length: N }, (_, i) => 130 + i * 160);
+  const paso = (i: number) => M.copiaba + i * 0.5;
   const pos = interpolate(f, [s(paso(0)), s(paso(N - 1))], [0, N - 1], clamp);
-  const ojo = f >= s(M.catalejo1) && f < s(M.asi);
-  return (
-    <div style={{ position: "absolute", left: 20, top: 770, width: 1040, height: 230, borderRadius: 22, background: "rgba(12,10,8,.78)", border: "3px solid rgba(255,200,87,.3)", opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - p) * 60}px)` }}>
-      <svg width={1040} height={230}>
-        <line x1={xs[0]} y1={170} x2={xs[N - 1]} y2={170} stroke="rgba(255,255,255,.2)" strokeWidth={5} strokeDasharray="4 12" />
-        {f >= s(paso(0)) && <line x1={xs[0]} y1={170} x2={lerp(xs[0], xs[N - 1], pos / (N - 1))} y2={170} stroke={ORO} strokeWidth={7} />}
-        {xs.map((x, i) => {
-          const pose = f >= s(paso(i)) ? POSES[3] : i === 0 && f >= s(M.copiaba) ? POSES[3] : POSES[0];
-          const on = f >= s(paso(i)) || (i <= 1 && f >= s(M.copiaba));
-          return (
-            <g key={i} transform={`translate(${x}, 170)`}>
-              <line x1={0} y1={0} x2={0} y2={-80} stroke={on ? "#fff" : "rgba(255,255,255,.5)"} strokeWidth={5} />
-              <g transform="translate(0, -80)">
-                <Brazos reg={pose[0]} a={pose[1]} b={pose[2]} largo={80} grosor={8} color={on ? "#fff" : "rgba(255,255,255,.5)"} />
-              </g>
-              <circle r={12} fill={on ? ORO : "#3a342c"} stroke="#000" strokeWidth={3} />
-            </g>
-          );
-        })}
-        {ojo && (
-          <g transform={`translate(${(xs[0] + xs[1]) / 2}, 60)`}>
-            <line x1={-70} y1={0} x2={70} y2={0} stroke={ORO} strokeWidth={4} strokeDasharray="8 8" strokeDashoffset={-f * 2} />
-          </g>
-        )}
-      </svg>
-      {ojo && <div style={{ position: "absolute", left: (xs[0] + xs[1]) / 2 - 140, top: 14, width: 280, textAlign: "center", fontFamily: MANO, fontSize: 40, color: ORO }}>🔭 mira y copia</div>}
-    </div>
-  );
-};
-
-const Mecanismo: React.FC = () => {
-  const inicio = ESC.mecanismo.inicio;
+  const fin = f >= s(M.burdeos0) - 30;
   return (
     <AbsoluteFill>
-      <Foto src="imagenes/2-mecanismo.jpg" inicio={inicio} escala={[1.1, 1.32]} origen="52% 48%" x={[-40, 20]} filtro="contrast(1.1) saturate(1.05)" />
-      <Diagrama />
-      <Cadena />
-      <Chip en={M.minutos - 0.1} x={540} y={1030}>
-        PARÍS <span style={{ color: ORO }}>→</span> LILLE · 230 KM · <span style={{ background: MAGENTA, borderRadius: 10, padding: "0 12px" }}>9 MIN</span>
-      </Chip>
+      <Foto src="imagenes/2-mecanismo.jpg" inicio={inicio} escala={[1.1, 1.3]} origen="52% 48%" x={[-40, 20]} filtro="contrast(1.1) saturate(1.05) brightness(.55)" />
+      {p > 0 && (
+        <div style={{ position: "absolute", left: 30, top: 330, width: 1020, height: 520, borderRadius: 24, background: "rgba(12,10,8,.82)", border: "3px solid rgba(255,200,87,.35)", opacity: Math.min(1, p * 1.5), transform: `scale(${0.9 + 0.1 * p})` }}>
+          <div style={{ position: "absolute", left: 0, top: 26, width: 1020, textAlign: "center", fontFamily: TITULO, fontSize: 58, color: "white" }}>
+            {f >= s(M.copiaba) - 6 ? <>CADA TORRE <span style={{ background: MAGENTA, borderRadius: 10, padding: "0 12px" }}>COPIA</span> A LA ANTERIOR</> : "TORRES EN FILA"}
+          </div>
+          <svg width={1020} height={520} style={{ position: "absolute", left: 0, top: 0 }}>
+            <line x1={xs[0]} y1={370} x2={xs[N - 1]} y2={370} stroke="rgba(255,255,255,.2)" strokeWidth={6} strokeDasharray="4 14" />
+            {f >= s(paso(0)) && <line x1={xs[0]} y1={370} x2={lerp(xs[0], xs[N - 1], pos / (N - 1))} y2={370} stroke={ORO} strokeWidth={8} />}
+            {xs.map((x, i) => {
+              const on = f >= s(paso(i));
+              const pose = on ? POSES[2] : POSES[0];
+              const c = on ? "#fff" : "rgba(255,255,255,.5)";
+              return (
+                <g key={i} transform={`translate(${x}, 370)`}>
+                  <line x1={0} y1={0} x2={0} y2={-150} stroke={c} strokeWidth={7} />
+                  <g transform="translate(0, -150)">
+                    <Brazos reg={pose[0]} a={pose[1]} b={pose[2]} largo={110} grosor={11} color={c} />
+                  </g>
+                  <circle r={15} fill={on ? ORO : "#3a342c"} stroke="#000" strokeWidth={3} />
+                  {i > 0 && f >= s(paso(i)) - 12 && f < s(paso(i)) + 4 && <text x={-86} y={-210} fontSize={44}>🔭</text>}
+                </g>
+              );
+            })}
+          </svg>
+          {fin && (
+            <>
+              <div style={{ position: "absolute", left: xs[0] - 100, top: 410, width: 200, textAlign: "center", fontFamily: TITULO, fontSize: 52, color: "white" }}>PARÍS</div>
+              <div style={{ position: "absolute", left: xs[N - 1] - 110, top: 410, width: 220, textAlign: "center", fontFamily: TITULO, fontSize: 52, color: "white" }}>BURDEOS</div>
+            </>
+          )}
+        </div>
+      )}
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
 };
 
-// ---------------------------------------------------------------- escena 3: el plan de los Blanc
-/** Línea de torres París → Tours → Burdeos, con la señal viajando y el error falso en Tours. */
-const Linea: React.FC<{ aparece: number }> = ({ aparece }) => {
+// ---------------------------------------------------------------- los Blanc
+const Blanc: React.FC = () => {
   const f = useCurrentFrame();
-  const abs = useAbs();
-  const p = useEntrada(aparece);
-  const catalejo = useEntrada(M.complice - 0.1);
-  if (p === 0) return null;
-  const X0 = 130;
-  const X1 = 890;
-  const N = 13;
-  const TOURS = 5; // índice de la torre de Tours
-  const xs = Array.from({ length: N }, (_, i) => lerp(X0, X1, i / (N - 1)));
-  // la señal: sale de París cuando suena "renta"; se detiene en Tours en "error" y sigue corregida
-  const salida = s(M.cuando);
-  const llegaTours = s(M.error) - 4;
-  const sigue = s(M.corregia);
-  const llega = s(M.llegaba + 0.8);
-  let pos: number;
-  if (abs < salida) pos = -1;
-  else if (abs < llegaTours) pos = interpolate(abs, [salida, llegaTours], [0, TOURS], { ...clamp, easing: Easing.inOut(Easing.quad) });
-  else if (abs < sigue) pos = TOURS;
-  else pos = interpolate(abs, [sigue, llega], [TOURS, N - 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
-  const enError = abs >= s(M.error) && abs < sigue;
-  const corregido = abs >= sigue;
-  const xSenal = pos < 0 ? X0 : lerp(X0, X1, pos / (N - 1));
-  const cambios = [M.cuando, M.subia, M.bajaba, M.error, M.gobierno, M.corregia, M.llegaba, M.complice, M.senal];
-  return (
-    <div
-      style={{
-        position: "absolute", left: 30, top: 240, width: 1020, height: 520, borderRadius: 24, background: "rgba(12,10,8,.8)", border: "3px solid rgba(255,200,87,.35)",
-        boxShadow: "0 30px 70px rgba(0,0,0,.7)", transform: `translateY(${(1 - p) * -80}px)`, opacity: Math.min(1, p * 1.4), overflow: "hidden",
-      }}
-    >
-      <div style={{ position: "absolute", left: 0, top: 22, width: 1020, textAlign: "center", fontFamily: MAQUINA, fontSize: 30, letterSpacing: 4, color: ORO }}>
-        LÍNEA PARÍS — BURDEOS · 1834
-      </div>
-      <svg width={1020} height={520} style={{ position: "absolute", left: 0, top: 0 }}>
-        {/* la línea */}
-        <line x1={X0} y1={300} x2={X1} y2={300} stroke="rgba(255,255,255,.25)" strokeWidth={6} strokeDasharray="4 14" strokeLinecap="round" />
-        <line x1={X0} y1={300} x2={xSenal} y2={300} stroke={corregido ? VERDE : enError ? MAGENTA : ORO} strokeWidth={8} strokeLinecap="round" />
-        {xs.map((x, i) => {
-          const grande = i === 0 || i === TOURS || i === N - 1;
-          const encendida = pos >= i;
-          const poseLocal = poseEn(cambios.map((c) => c + i * 0.04), abs);
-          return (
-            <g key={i} transform={`translate(${x}, 300)`}>
-              <line x1={0} y1={0} x2={0} y2={grande ? -70 : -48} stroke={encendida ? "#fff" : "rgba(255,255,255,.45)"} strokeWidth={4} />
-              <g transform={`translate(0, ${grande ? -70 : -48})`}>
-                <Brazos reg={poseLocal[0]} a={poseLocal[1]} b={poseLocal[2]} largo={grande ? 60 : 40} grosor={grande ? 7 : 5} color={encendida ? (i === TOURS && enError ? MAGENTA : "#fff") : "rgba(255,255,255,.45)"} />
-              </g>
-              <circle r={grande ? 13 : 8} fill={encendida ? (i === TOURS && enError ? MAGENTA : ORO) : "#3a342c"} stroke="#000" strokeWidth={3} />
-            </g>
-          );
-        })}
-        {/* pulso de la señal */}
-        {pos >= 0 && <circle cx={xSenal} cy={300} r={20 + 6 * Math.sin(f / 3)} fill={corregido ? VERDE : enError ? MAGENTA : ORO} opacity={0.85} />}
-      </svg>
-      {[
-        ["PARÍS", X0, "BOLSA"],
-        ["TOURS", xs[TOURS], "OPERADOR SOBORNADO"],
-        ["BURDEOS", X1, "LOS BLANC"],
-      ].map(([nom, x, sub]) => (
-        <div key={nom as string} style={{ position: "absolute", left: (x as number) - 160, top: 340, width: 320, textAlign: "center" }}>
-          <div style={{ fontFamily: TITULO, fontSize: 50, color: "white" }}>{nom}</div>
-          <div style={{ fontFamily: MAQUINA, fontSize: 22, color: nom === "TOURS" ? MAGENTA : "rgba(255,255,255,.7)", marginTop: 2 }}>{sub}</div>
-        </div>
-      ))}
-      {/* cartel del error falso en Tours */}
-      {abs >= s(M.error) && (
-        <div
-          style={{
-            position: "absolute", left: xs[TOURS] - 140, top: 110, width: 280, textAlign: "center", fontFamily: TITULO, fontSize: 52, color: "white",
-            background: corregido ? "rgba(47,209,122,.9)" : MAGENTA, borderRadius: 12, padding: "4px 0 2px", boxShadow: "0 0 0 4px #000",
-            transform: `translate(${!corregido ? (random(`e${f}`) - 0.5) * 10 : 0}px, 0)`,
-          }}
-        >
-          {corregido ? "CORREGIDO ✓" : "⚠ ERROR"}
-        </div>
-      )}
-      {/* catalejo del cómplice cerca de Burdeos */}
-      {catalejo > 0 && (
-        <div style={{ position: "absolute", left: X1 - 210, top: 92, transform: `scale(${catalejo})`, transformOrigin: "100% 100%", fontFamily: MANO, fontSize: 40, color: ORO, textAlign: "right", width: 200 }}>
-          el cómplice
-          <br />
-          mira 🔭
-        </div>
-      )}
-    </div>
-  );
-};
-
-/** Cotización de la renta francesa que sube y baja. */
-const Renta: React.FC = () => {
-  const abs = useAbs();
-  const p = useEntrada(M.bolsa - 0.1);
-  if (p === 0 || abs > s(M.correo) + 4) return null;
-  const sale = interpolate(abs, [s(M.correo) - 8, s(M.correo)], [1, 0], clamp);
-  const baja = abs >= s(M.bajaba1);
-  const sube = abs >= s(M.subia1) && !baja;
-  return (
-    <div
-      style={{
-        position: "absolute", left: 540, top: 800, transform: `translateX(-50%) scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p) * sale, display: "flex", gap: 20, alignItems: "center",
-        background: "rgba(10,12,18,.86)", borderRadius: 18, padding: "14px 30px 10px", border: "3px solid rgba(255,255,255,.18)", boxShadow: "0 16px 40px rgba(0,0,0,.55)",
-      }}
-    >
-      <span style={{ fontFamily: MAQUINA, fontSize: 34, color: ORO, letterSpacing: 2, whiteSpace: "nowrap" }}>BOLSA DE PARÍS</span>
-      <span style={{ fontFamily: TITULO, fontSize: 64, color: sube ? VERDE : baja ? "#ff4d5e" : "white", minWidth: 60 }}>{sube ? "▲" : baja ? "▼" : "?"}</span>
-    </div>
-  );
-};
-
-/** Comparación final: el telégrafo en minutos contra el correo a caballo en días. */
-const Ventaja: React.FC = () => {
-  const abs = useAbs();
-  const p = useEntrada(M.correo - 0.2);
-  if (p === 0) return null;
-  const barra = (hasta: number, desde: number) => interpolate(abs, [s(desde), s(desde) + 18], [0, hasta], { ...clamp, easing: Easing.out(Easing.cubic) });
-  return (
-    <div style={{ position: "absolute", left: 60, top: 770, width: 960, opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - p) * 40}px)` }}>
-      {[
-        ["CORREO A CABALLO", "DÍAS", 760, M.dias1, "#ff4d5e"],
-        ["TELÉGRAFO", "MINUTOS", 90, M.telegrafo, VERDE],
-      ].map(([nom, val, w, desde, color]) => (
-        <div key={nom as string} style={{ marginBottom: 16 }}>
-          <div style={{ fontFamily: TITULO, fontSize: 44, color: "white", textShadow: contorno(3), letterSpacing: 2 }}>{nom}</div>
-          <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-            <div style={{ height: 46, width: barra(w as number, desde as number), background: color as string, borderRadius: 8, boxShadow: "0 0 0 3px #000" }} />
-            <div style={{ fontFamily: TITULO, fontSize: 64, color: color as string, textShadow: contorno(3) }}>{val}</div>
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-};
-
-const Mapa: React.FC = () => {
-  const f = useCurrentFrame();
-  const inicio = ESC.mapa.inicio;
-  const abs = f + s(inicio);
-  // dos planos sobre la misma foto: escritorio con la vela → ruta del mapa
-  const corte1 = s(M.correo - 0.35);
-  const destello = interpolate(abs, [corte1 - 2, corte1, corte1 + 6], [0, 0.5, 0], clamp);
+  const inicio = ESC.blanc.inicio;
   const vela = 0.08 * Math.sin(f / 2.3) + 0.05 * Math.sin(f / 1.1);
   return (
     <AbsoluteFill>
-      <Sequence durationInFrames={corte1 - s(inicio)} layout="none">
-        <Foto src="imagenes/3-mapa.jpg" inicio={inicio} escala={[1.25, 1.05]} origen="35% 35%" filtro={`brightness(${0.95 + vela}) contrast(1.08)`} />
-      </Sequence>
-      <Sequence from={corte1 - s(inicio)} layout="none">
-        <Foto src="imagenes/3-mapa.jpg" inicio={M.correo - 0.35} escala={[1.9, 2.2]} origen="62% 55%" filtro={`brightness(${0.72 + vela}) contrast(1.1)`} />
-      </Sequence>
-      {/* brillo cálido de la vela */}
+      <Foto src="imagenes/3-mapa.jpg" inicio={inicio} escala={[1.25, 1.05]} origen="35% 35%" filtro={`brightness(${0.9 + vela}) contrast(1.08)`} />
       <AbsoluteFill style={{ background: `radial-gradient(circle at 20% 20%, rgba(255,170,70,${0.22 + vela}) 0%, rgba(255,120,0,0) 45%)`, mixBlendMode: "screen" }} />
-      <Ficha en={M.burdeos - 0.1} hasta={M.correo - 0.4} x={90} y={250} ancho={640} rot={-3} lineas={["BURDEOS · 1834", "François y", "Joseph BLANC", "banqueros"]} />
-      <Renta />
-      <Ventaja />
-      <Sello en={M.gobierno1} texto={<>SOLO PARA EL<br />GOBIERNO</>} x={540} y={430} rot={-7} tam={78} />
-      <AbsoluteFill style={{ background: "#fff", opacity: destello, mixBlendMode: "screen" }} />
+      <Ficha en={M.blanc - 0.2} x={110} y={300} ancho={860} rot={-2} tam={60} lineas={["BURDEOS · 1834", "François y Joseph BLANC", "banqueros"]} />
+      <Sello en={M.antes} texto="ANTES QUE NADIE" x={540} y={760} rot={-6} tam={90} />
+      <Chip en={M.subido0 - 0.3} x={540} y={960} tam={56}>
+        ¿LA BOLSA DE PARÍS <span style={{ color: VERDE }}>▲ SUBIÓ</span> O <span style={{ color: "#ff4d5e" }}>▼ BAJÓ</span>?
+      </Chip>
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
 };
 
-// ---------------------------------------------------------------- escena 4: la trampa en la torre de Tours
-const Tours: React.FC = () => {
-  const inicio = ESC.tours.inicio;
+// ---------------------------------------------------------------- paso 1: el paquete
+const Paquete: React.FC = () => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const inicio = ESC.paquete.inicio;
+  const p = useEntrada(M.paquete - 0.2);
+  const ropa = useEntrada(M.ropa - 0.15);
+  const xCarro = interpolate(abs, [s(M.carruaje), s(M.tours0 + 0.8)], [190, 830], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const filas: [string, string, string, number][] = [
+    ["🧤", "▲ SUBIÓ", VERDE, M.subio5],
+    ["🧦", "▼ BAJÓ", "#ff4d5e", M.bajo5],
+  ];
   return (
     <AbsoluteFill>
-      <Foto src="imagenes/1-torre.jpg" inicio={inicio} escala={[1.7, 2.0]} origen="57% 34%" filtro="brightness(.6) saturate(.6) contrast(1.15) hue-rotate(-10deg)" />
-      <Sello en={M.pagaron} hasta={M.cuando - 0.3} texto="SOBORNO" x={540} y={560} rot={-10} tam={120} />
-      <Chip en={M.tours - 0.05} hasta={M.cuando - 0.3} x={540} y={790} fondo="rgba(140,20,50,.88)">
-        📍 TORRE DE TOURS
-      </Chip>
-      <Linea aparece={M.cuando - 0.3} />
-      <Chip en={M.sospechaba - 0.1} hasta={M.complice - 0.3} x={540} y={830} fondo="rgba(20,110,60,.9)">
-        ✓ EL GOBIERNO NO NOTA NADA
-      </Chip>
-      <Sello en={M.senal} texto={<>ERROR =<br />SEÑAL SECRETA</>} x={540} y={980} rot={-6} tam={78} />
+      <Foto src="imagenes/3-mapa.jpg" inicio={inicio} escala={[1.9, 2.2]} origen="62% 55%" filtro="brightness(.45) contrast(1.1) blur(2px)" />
+      <PasoN n={1} escena="paquete" />
+      {p > 0 && (
+        <div style={{ position: "absolute", left: 30, top: 250, width: 1020, height: 400, borderRadius: 24, background: "rgba(12,10,8,.85)", border: "3px solid rgba(255,200,87,.35)", opacity: Math.min(1, p * 1.5) }}>
+          <div style={{ position: "absolute", left: 30, top: 30, width: 300, textAlign: "center" }}>
+            <div style={{ fontSize: 84 }}>🏛</div>
+            <div style={{ fontFamily: TITULO, fontSize: 58, color: "white" }}>PARÍS</div>
+            <div style={{ fontFamily: MANO, fontSize: 38, color: ORO, lineHeight: 1 }}>el cómplice</div>
+          </div>
+          <div style={{ position: "absolute", left: 690, top: 30, width: 300, textAlign: "center" }}>
+            <div style={{ fontSize: 84 }}>🗼</div>
+            <div style={{ fontFamily: TITULO, fontSize: 58, color: "white" }}>TOURS</div>
+            <div style={{ fontFamily: MANO, fontSize: 38, color: MAGENTA, lineHeight: 1 }}>el de la torre</div>
+          </div>
+          <svg width={1020} height={400} style={{ position: "absolute", left: 0, top: 0 }}>
+            <line x1={190} y1={330} x2={830} y2={330} stroke="rgba(255,255,255,.3)" strokeWidth={8} strokeDasharray="6 16" strokeLinecap="round" />
+          </svg>
+          {abs >= s(M.carruaje) - 6 && (
+            <div style={{ position: "absolute", left: xCarro - 80, top: 250 + Math.sin(f / 3) * 4, fontSize: 80, whiteSpace: "nowrap" }}>
+              <span style={{ display: "inline-block", transform: "scaleX(-1)" }}>🐎</span>📦
+            </div>
+          )}
+        </div>
+      )}
+      {ropa > 0 && (
+        <div style={{ position: "absolute", left: 90, top: 690, width: 900, padding: "24px 30px", background: "rgba(243,234,210,.96)", borderRadius: 20, boxShadow: "0 24px 60px rgba(0,0,0,.65)", opacity: Math.min(1, ropa * 1.5), transform: `translateY(${(1 - ropa) * 60}px)` }}>
+          <div style={{ fontFamily: TITULO, fontSize: 58, color: "#1d1610", textAlign: "center" }}>📦 ADENTRO: ROPA</div>
+          {filas.map(([emoji, texto, color, en], i) => (
+            <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 24, marginTop: 10, opacity: abs >= s(en) - 8 ? 1 : 0.12 }}>
+              <span style={{ fontSize: 90 }}>{emoji}</span>
+              <span style={{ fontFamily: TITULO, fontSize: 64, color: "#1d1610" }}>=</span>
+              <span style={{ fontFamily: TITULO, fontSize: 72, color: "white", background: color, borderRadius: 12, padding: "0 18px", boxShadow: "0 0 0 4px #000" }}>{texto}</span>
+            </div>
+          ))}
+          <div style={{ fontFamily: MANO, fontSize: 36, color: "#5a3b1e", textAlign: "center", marginTop: 6 }}>(un ejemplo: cada prenda era una señal)</div>
+        </div>
+      )}
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
 };
 
-// ---------------------------------------------------------------- escena 5: torres hasta el horizonte (compuesta)
+// ---------------------------------------------------------------- paso 2: el error a propósito
+const POSE_NORMAL: [number, number, number] = [0, 90, 90];
+const POSE_A: [number, number, number] = [0, 135, -90];
+const POSE_B: [number, number, number] = [0, -45, 45];
+const POSE_C: [number, number, number] = [0, -90, -90];
+
+const ErrorTours: React.FC = () => {
+  const abs = useAbs();
+  const inicio = ESC.error.inicio;
+  const p = useEntrada(M.error6 - 0.2);
+  const filas: [readonly [number, number, number], string, string, string, number][] = [
+    [POSE_A, "ERROR A", "▲ SUBIÓ", VERDE, M.subio],
+    [POSE_B, "ERROR B", "▼ BAJÓ", "#ff4d5e", M.bajo],
+    [POSE_C, "CORRECCIÓN", "BORRAR LO ANTERIOR", "#3a6fd8", M.correccion],
+  ];
+  // la torre grande muestra lo que se va mandando
+  const actual = abs >= s(M.correccion) ? POSE_C : abs >= s(M.bajo) ? POSE_B : abs >= s(M.error6) ? POSE_A : POSE_NORMAL;
+  const enError = abs >= s(M.error6) && abs < s(M.correccion);
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/1-torre.jpg" inicio={inicio} escala={[1.7, 2.0]} origen="57% 34%" filtro="brightness(.45) saturate(.6) contrast(1.15) hue-rotate(-10deg)" />
+      <PasoN n={2} escena="error" />
+      <Sello en={M.sobornado} hasta={M.error6 - 0.2} texto="SOBORNADO 💰" x={540} y={560} rot={-8} tam={110} />
+      {p > 0 && (
+        <div style={{ position: "absolute", left: 40, top: 240, width: 1000, padding: "20px 30px 26px", background: "rgba(243,234,210,.96)", borderRadius: 22, boxShadow: "0 24px 60px rgba(0,0,0,.7)", opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - p) * 60}px)` }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+            <svg width={260} height={260} viewBox="-130 -110 260 260">
+              <line x1={0} y1={0} x2={0} y2={150} stroke="#3a2c1e" strokeWidth={12} />
+              <Brazos reg={actual[0]} a={actual[1]} b={actual[2]} largo={180} grosor={14} color={enError ? MAGENTA : "#1d1610"} />
+            </svg>
+            <div style={{ flex: 1 }}>
+              <div style={{ fontFamily: MAQUINA, fontSize: 30, color: "#8b1a1a", letterSpacing: 3 }}>TORRE DE TOURS</div>
+              <div style={{ fontFamily: TITULO, fontSize: 60, color: "#1d1610", lineHeight: 1.05 }}>
+                METE UN <span style={{ color: "white", background: MAGENTA, borderRadius: 10, padding: "0 12px" }}>ERROR</span>
+                <br />A PROPÓSITO
+              </div>
+              <div style={{ fontFamily: MANO, fontSize: 38, color: "#5a3b1e" }}>en un mensaje del gobierno</div>
+            </div>
+          </div>
+          {filas.map(([pose, nom, texto, color, en], i) => (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 14, opacity: abs >= s(en) - 8 ? 1 : 0.1, transform: `scale(${abs >= s(en) - 8 ? 1 : 0.95})` }}>
+              <svg width={130} height={90} viewBox="-65 -45 130 90">
+                <Brazos reg={pose[0]} a={pose[1]} b={pose[2]} largo={80} grosor={9} color={i === 2 ? "#3a6fd8" : MAGENTA} />
+              </svg>
+              <div style={{ fontFamily: TITULO, fontSize: 52, color: "#1d1610", width: 280 }}>{nom} =</div>
+              <div style={{ fontFamily: TITULO, fontSize: i === 2 ? 44 : 60, color: "white", background: color, borderRadius: 12, padding: "0 16px", boxShadow: "0 0 0 4px #000" }}>{texto}</div>
+            </div>
+          ))}
+        </div>
+      )}
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- paso 3: las torres copian todo
+const Copias: React.FC = () => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const inicio = ESC.copias.inicio;
+  const p = useEntrada(inicio + 0.3);
+  const N = 7;
+  const X0 = 120;
+  const X1 = 900;
+  const xs = Array.from({ length: N }, (_, i) => lerp(X0, X1, i / (N - 1)));
+  // pulso del error (magenta) y, detrás, el de la corrección (azul)
+  const pErr = interpolate(abs, [s(M.copiaban), s(M.tambien)], [0, N - 1], clamp);
+  const pCor = interpolate(abs, [s(M.tambien), s(M.sospechaba)], [0, N - 1], clamp);
+  const empezo = abs >= s(M.copiaban);
+  const corr = abs >= s(M.tambien);
+  const descarte = useEntrada(M.descartaba);
+  const oficial = useEntrada(M.oficial - 0.1);
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/2-mecanismo.jpg" inicio={inicio} escala={[1.3, 1.45]} origen="50% 50%" filtro="brightness(.35) saturate(.5) blur(3px)" />
+      <PasoN n={3} escena="copias" />
+      {p > 0 && (
+        <div style={{ position: "absolute", left: 30, top: 240, width: 1020, height: 470, borderRadius: 24, background: "rgba(12,10,8,.85)", border: "3px solid rgba(255,200,87,.35)", opacity: Math.min(1, p * 1.5) }}>
+          <div style={{ position: "absolute", left: 0, top: 22, width: 1020, textAlign: "center", fontFamily: TITULO, fontSize: 54, color: "white" }}>
+            LAS TORRES COPIAN <span style={{ background: MAGENTA, borderRadius: 10, padding: "0 12px" }}>TODO</span>
+          </div>
+          <svg width={1020} height={470} style={{ position: "absolute", left: 0, top: 0 }}>
+            <line x1={X0} y1={330} x2={X1} y2={330} stroke="rgba(255,255,255,.25)" strokeWidth={6} strokeDasharray="4 14" />
+            {xs.map((x, i) => {
+              const tieneErr = empezo && pErr >= i;
+              const tieneCor = corr && pCor >= i;
+              const pose = tieneCor ? POSE_C : tieneErr ? POSE_A : POSE_NORMAL;
+              const c = tieneCor ? "#6f9cff" : tieneErr ? MAGENTA : "rgba(255,255,255,.6)";
+              return (
+                <g key={i} transform={`translate(${x}, 330)`}>
+                  <line x1={0} y1={0} x2={0} y2={-110} stroke={c} strokeWidth={6} />
+                  <g transform="translate(0, -110)">
+                    <Brazos reg={pose[0]} a={pose[1]} b={pose[2]} largo={90} grosor={9} color={c} />
+                  </g>
+                  <circle r={13} fill={c} stroke="#000" strokeWidth={3} />
+                </g>
+              );
+            })}
+            {empezo && pErr < N - 1 && <circle cx={lerp(X0, X1, pErr / (N - 1))} cy={330} r={22 + 5 * Math.sin(f / 3)} fill={MAGENTA} opacity={0.9} />}
+            {corr && pCor < N - 1 && <circle cx={lerp(X0, X1, pCor / (N - 1))} cy={330} r={22 + 5 * Math.sin(f / 3)} fill="#6f9cff" opacity={0.9} />}
+          </svg>
+          <div style={{ position: "absolute", left: X0 - 110, top: 370, width: 220, textAlign: "center", fontFamily: TITULO, fontSize: 48, color: "white" }}>TOURS</div>
+          <div style={{ position: "absolute", left: X1 - 120, top: 370, width: 240, textAlign: "center", fontFamily: TITULO, fontSize: 48, color: "white" }}>BURDEOS</div>
+          <div style={{ position: "absolute", left: 320, top: 380, width: 380, textAlign: "center", fontFamily: MANO, fontSize: 38, lineHeight: 1 }}>
+            {empezo && <span style={{ color: MAGENTA }}>● error </span>}
+            {corr && <span style={{ color: "#6f9cff" }}>● corrección</span>}
+          </div>
+        </div>
+      )}
+      <Chip en={M.sospechaba - 0.2} hasta={M.descartaba - 0.2} x={540} y={760} tam={50}>
+        LOS ERRORES ERAN NORMALES → <span style={{ color: VERDE }}>NADIE SOSPECHA</span>
+      </Chip>
+      {descarte > 0 && (
+        <div style={{ position: "absolute", left: 90, top: 750, width: 900, padding: "24px 30px", background: "rgba(12,10,8,.9)", border: `5px solid ${VERDE}`, borderRadius: 22, opacity: Math.min(1, descarte * 1.5), transform: `scale(${0.8 + 0.2 * descarte})`, textAlign: "center" }}>
+          <div style={{ fontFamily: TITULO, fontSize: 56, color: "white" }}>EN BURDEOS:</div>
+          <div style={{ fontFamily: TITULO, fontSize: 60, color: "#ff8aa5", marginTop: 6 }}>🗑 EL ERROR SE DESCARTA</div>
+          {oficial > 0 && <div style={{ fontFamily: TITULO, fontSize: 60, color: VERDE, marginTop: 6, opacity: Math.min(1, oficial * 1.5) }}>📜 EL MENSAJE LLEGA BIEN ✓</div>}
+        </div>
+      )}
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- paso 4: el cómplice mira
+const Complice: React.FC = () => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const inicio = ESC.complice.inicio;
+  const p = useEntrada(M.complice - 0.2);
+  const conError = abs >= s(M.error10);
+  const cual = useEntrada(M.cual - 0.05);
+  const pose = conError ? POSE_A : POSE_NORMAL;
+  const temb = conError && abs < s(M.error10) + 12 ? (random(`c${f}`) - 0.5) * 8 : 0;
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/1-torre.jpg" inicio={inicio} escala={[1.2, 1.35]} origen="57% 50%" filtro="brightness(.4) saturate(.6) blur(4px)" />
+      <PasoN n={4} escena="complice" />
+      {p > 0 && (
+        <>
+          <div style={{ position: "absolute", left: 0, top: 250, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 58, color: "white", textShadow: contorno(4), opacity: Math.min(1, p * 1.5) }}>
+            🔭 LO QUE VE EL CÓMPLICE
+          </div>
+          <div style={{ position: "absolute", left: 240, top: 340, width: 600, height: 600, borderRadius: "50%", overflow: "hidden", border: "14px solid #1a1410", boxShadow: "0 0 0 6px #6b5a3a, 0 30px 80px rgba(0,0,0,.8)", transform: `scale(${0.7 + 0.3 * p}) translateX(${temb}px)`, opacity: Math.min(1, p * 1.5), background: "linear-gradient(180deg, #8aa2c0 0%, #c9d4dd 60%, #5d6b4a 61%, #3b4630 100%)" }}>
+            <svg width={600} height={600} viewBox="0 0 600 600">
+              <rect x={240} y={330} width={120} height={140} fill="#3a3028" />
+              <polygon points="225,330 375,330 300,290" fill="#2a221c" />
+              <line x1={300} y1={300} x2={300} y2={190} stroke="#1a1410" strokeWidth={10} />
+              <g transform="translate(300, 190)">
+                <Brazos reg={pose[0]} a={pose[1]} b={pose[2]} largo={230} grosor={16} color={conError ? MAGENTA : "#1a1410"} />
+              </g>
+            </svg>
+          </div>
+        </>
+      )}
+      <Chip en={M.importaba - 0.2} hasta={M.error10 - 0.2} x={540} y={990} fondo="rgba(60,60,70,.9)" tam={54}>EL MENSAJE: NO LE IMPORTA ✗</Chip>
+      {conError && (
+        <div style={{ position: "absolute", left: 0, top: 980, width: 1080, display: "flex", justifyContent: "center", gap: 20, alignItems: "center" }}>
+          <span style={{ fontFamily: TITULO, fontSize: 76, color: "white", background: MAGENTA, borderRadius: 12, padding: "0 18px", boxShadow: "0 0 0 5px #000" }}>⚠ ERROR A</span>
+          {cual > 0 && (
+            <span style={{ fontFamily: TITULO, fontSize: 76, color: "white", background: VERDE, borderRadius: 12, padding: "0 18px", boxShadow: "0 0 0 5px #000", transform: `scale(${cual})`, display: "inline-block" }}>= ▲ SUBIÓ</span>
+          )}
+        </div>
+      )}
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- paso 5: la ganancia
+const Ganancia: React.FC = () => {
+  const abs = useAbs();
+  const inicio = ESC.ganancia.inicio;
+  const p = useEntrada(M.dias - 0.2);
+  const filas: [string, string, string, number][] = [
+    ["▲ SUBÍA", "COMPRABAN", VERDE, M.compraban],
+    ["▼ BAJABA", "VENDÍAN", "#ff4d5e", M.vendian],
+  ];
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/3-mapa.jpg" inicio={inicio} escala={[1.3, 1.45]} origen="40% 40%" filtro="brightness(.4) blur(4px) saturate(.6)" />
+      <PasoN n={5} escena="ganancia" />
+      {p > 0 && (
+        <div style={{ position: "absolute", left: 40, top: 260, width: 1000, padding: "30px 30px 40px", borderRadius: 26, background: "rgba(12,10,8,.86)", border: "3px solid rgba(255,200,87,.35)", opacity: Math.min(1, p * 1.5), transform: `scale(${0.9 + 0.1 * p})` }}>
+          <div style={{ textAlign: "center", fontFamily: TITULO, fontSize: 70, color: "white" }}>
+            SABÍAN <span style={{ background: MAGENTA, borderRadius: 12, padding: "0 14px" }}>DÍAS ANTES</span>
+            <br />QUE TODOS
+          </div>
+          {filas.map(([si, accion, color, en], i) => {
+            const on = abs >= s(en) - 8;
+            return (
+              <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 24, marginTop: 30, opacity: on ? 1 : 0.1 }}>
+                <span style={{ fontFamily: TITULO, fontSize: 68, color }}>{si}</span>
+                <span style={{ fontFamily: TITULO, fontSize: 68, color: "white" }}>→</span>
+                <span style={{ fontFamily: TITULO, fontSize: 72, color: "white", background: color, borderRadius: 12, padding: "0 18px", boxShadow: "0 0 0 4px #000" }}>{accion}</span>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      <Sello en={M.ganaban} texto="💰 GANABAN" x={540} y={1060} rot={-6} tam={110} color={VERDE} />
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- escena 7: el final, torres hasta el horizonte (compuesta)
 /** Una torre de Chappe: casilla de piedra con techo, mástil y semáforo. */
 const TorreChappe: React.FC<{ x: number; y: number; h: number; pose: readonly [number, number, number]; color: string; luz?: number }> = ({ x, y, h, pose, color, luz = 0 }) => {
   const w = h * 0.42;
@@ -543,7 +613,7 @@ const TorreChappe: React.FC<{ x: number; y: number; h: number; pose: readonly [n
 const Horizonte: React.FC = () => {
   const f = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
-  const inicio = ESC.horizonte.inicio;
+  const inicio = ESC.final.inicio;
   const abs = f + s(inicio);
   const p = interpolate(f, [0, durationInFrames], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   const escala = lerp(1.18, 1.0, p) + golpe(abs);
@@ -559,7 +629,7 @@ const Horizonte: React.FC = () => {
     { x: 565, y: 1110, h: 20 },
   ];
   // la señal se copia de torre en torre, cada vez más lejos
-  const ola = (i: number) => [inicio + 0.4 + i * 0.55, M.tecnologia + i * 0.35, M.dato + i * 0.3];
+  const ola = (i: number) => [inicio + 0.4 + i * 0.55, M.descubrieron + i * 0.35, M.libres + i * 0.3];
   const sol = 0.6 + 0.4 * Math.sin(f / 40);
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
@@ -607,15 +677,15 @@ const Horizonte: React.FC = () => {
           {/* rayos de "señal" que unen las torres cuando pasa el mensaje */}
           {TORRES.slice(0, -1).map((tw, i) => {
             const sig = TORRES[i + 1];
-            const t0 = s(M.dato + i * 0.3);
+            const t0 = s(M.libres + i * 0.3);
             const o = interpolate(abs, [t0, t0 + 4, t0 + 16], [0, 0.9, 0], clamp);
             return o > 0 ? <line key={i} x1={tw.x} y1={tw.y - tw.h} x2={sig.x} y2={sig.y - sig.h} stroke={ORO} strokeWidth={6 - i * 0.7} opacity={o} filter="url(#suave)" /> : null;
           })}
         </svg>
       </AbsoluteFill>
-      <Sello en={M.dias} hasta={M.descubrieron - 0.2} texto={<>DÍAS DE<br />VENTAJA</>} x={540} y={600} rot={-7} tam={90} color={ORO} />
+      <Chip en={inicio + 0.4} hasta={M.descubrieron - 0.2} x={540} y={560} fondo={ORO} tam={80}><span style={{ color: "#111" }}>2 AÑOS ASÍ</span></Chip>
       <Sello en={M.descubrieron} hasta={M.ley - 0.2} texto={<>DESCUBIERTOS<br />1836</>} x={540} y={600} rot={6} tam={86} />
-      <Sello en={M.ley} hasta={M.tecnologia - 0.2} texto={<>LIBRES:<br />NO HABÍA LEY</>} x={540} y={600} rot={-8} tam={86} />
+      <Sello en={M.ley} texto={<>LIBRES:<br />NO HABÍA LEY</>} x={540} y={600} rot={-8} tam={86} />
       <Fundido entrada={12} />
     </AbsoluteFill>
   );
@@ -694,9 +764,9 @@ const Cierre: React.FC = () => {
       <div style={{ position: "absolute", left: 40, top: 1000, width: 1000, textAlign: "center", fontFamily: TITULO, color: "white" }}>
         <div style={{ fontSize: 76, letterSpacing: 2, textShadow: contorno(4), opacity: Math.min(1, a * 1.5), transform: `translateY(${(1 - a) * 40}px)` }}>FRANCIA · 1834</div>
         <div style={{ fontSize: 128, lineHeight: 1.2, marginTop: 8, textShadow: contorno(6), opacity: Math.min(1, b * 1.5), transform: `scale(${1.5 - 0.5 * b})` }}>
-          EL PRIMER
+          LA TRAMPA DEL
           <br />
-          <Caja>HACKEO</Caja>
+          <Caja>TELÉGRAFO</Caja>
         </div>
         <div style={{ fontSize: 58, marginTop: 40, textShadow: contorno(3), opacity: Math.min(1, c * 1.5), transform: `translateY(${(1 - c) * 30}px)` }}>¿LA CONOCÍAS? COMENTÁ ↓</div>
       </div>
@@ -706,14 +776,42 @@ const Cierre: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- marco fijo
-const Etiqueta: React.FC = () => (
-  <div style={{ position: "absolute", left: 0, top: 48, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-    <div style={{ fontFamily: TITULO, fontSize: 76, lineHeight: 1, color: "white", background: MAGENTA, borderRadius: 14, padding: "14px 30px 12px", letterSpacing: 2, boxShadow: "0 8px 24px rgba(0,0,0,.45)", textShadow: "0 2px 6px rgba(0,0,0,.35)" }}>
-      HISTORIA
+const CAPITULOS: Record<string, string> = {
+  torre: "EL TELÉGRAFO DE CHAPPE · 1834", telegrafo: "LO BÁSICO: EL TELÉGRAFO", blanc: "LOS HERMANOS BLANC",
+  paquete: "PASO 1 · EL PAQUETE", error: "PASO 2 · EL ERROR A PROPÓSITO", copias: "PASO 3 · LAS TORRES COPIAN",
+  complice: "PASO 4 · EL CÓMPLICE MIRA", ganancia: "PASO 5 · LA GANANCIA", final: "EL FINAL",
+};
+const PASOS = ["paquete", "error", "copias", "complice", "ganancia"];
+const Etiqueta: React.FC = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / FPS;
+  const esc = [...LT.escenas].reverse().find((e) => t >= e.inicio) ?? LT.escenas[0];
+  const p = spring({ frame: f - s(esc.inicio), fps, config: { damping: 14, stiffness: 200 } });
+  const capitulo = esc.id !== "torre";
+  return (
+    <div style={{ position: "absolute", left: 0, top: 48, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
+      <div style={{ fontFamily: TITULO, fontSize: 76, lineHeight: 1, color: "white", background: MAGENTA, borderRadius: 14, padding: "14px 30px 12px", letterSpacing: 2, boxShadow: "0 8px 24px rgba(0,0,0,.45)", textShadow: "0 2px 6px rgba(0,0,0,.35)" }}>
+        HISTORIA
+      </div>
+      <div
+        style={{
+          fontFamily: TITULO, fontSize: capitulo ? 48 : 40, letterSpacing: capitulo ? 2 : 4, color: capitulo ? "#111" : "white", background: capitulo ? ORO : "transparent",
+          borderRadius: 10, padding: capitulo ? "6px 20px 2px" : 0, textShadow: capitulo ? "none" : contorno(3), transform: `scale(${0.8 + 0.2 * p})`, opacity: Math.min(1, p * 1.5),
+        }}
+      >
+        {CAPITULOS[esc.id]}
+      </div>
+      {PASOS.includes(esc.id) && (
+        <div style={{ display: "flex", gap: 14 }}>
+          {PASOS.map((id, i) => (
+            <div key={id} style={{ width: 54, height: 12, borderRadius: 6, background: PASOS.indexOf(esc.id) >= i ? ORO : "rgba(255,255,255,.35)", boxShadow: "0 2px 6px rgba(0,0,0,.5)" }} />
+          ))}
+        </div>
+      )}
     </div>
-    <div style={{ fontFamily: TITULO, fontSize: 40, letterSpacing: 4, color: "white", textShadow: contorno(3) }}>EL TELÉGRAFO DE CHAPPE · FRANCIA</div>
-  </div>
-);
+  );
+};
 
 const Firma: React.FC = () => (
   <div style={{ position: "absolute", left: 0, top: 1735, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 62, color: "rgba(255,255,255,.9)", textShadow: contorno(3), letterSpacing: 1 }}>
@@ -743,7 +841,7 @@ const Destellos: React.FC = () => {
   return <AbsoluteFill style={{ background: "#fff", opacity: o, mixBlendMode: "screen" }} />;
 };
 
-const ESCENAS: Record<string, React.FC> = { torre: Torre, mecanismo: Mecanismo, mapa: Mapa, tours: Tours, horizonte: Horizonte };
+const ESCENAS: Record<string, React.FC> = { torre: Torre, telegrafo: Telegrafo, blanc: Blanc, paquete: Paquete, error: ErrorTours, copias: Copias, complice: Complice, ganancia: Ganancia, final: Horizonte };
 
 export const Reel: React.FC = () => {
   useFuentes();

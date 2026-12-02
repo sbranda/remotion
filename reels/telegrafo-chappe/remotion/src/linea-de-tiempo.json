@@ -2,33 +2,53 @@
  "fps": 30,
  "ancho": 1080,
  "alto": 1920,
- "duracion": 70.623,
- "finVoz": 67.773,
+ "duracion": 103.183,
+ "finVoz": 100.333,
  "escenas": [
   {
    "id": "torre",
    "inicio": 0.0,
-   "duracion": 7.739
+   "duracion": 8.485
   },
   {
-   "id": "mecanismo",
-   "inicio": 7.739,
-   "duracion": 14.931
+   "id": "telegrafo",
+   "inicio": 8.485,
+   "duracion": 9.817
   },
   {
-   "id": "mapa",
-   "inicio": 22.669,
-   "duracion": 13.501
+   "id": "blanc",
+   "inicio": 18.302,
+   "duracion": 7.641
   },
   {
-   "id": "tours",
-   "inicio": 36.171,
-   "duracion": 17.704
+   "id": "paquete",
+   "inicio": 25.943,
+   "duracion": 13.685
   },
   {
-   "id": "horizonte",
-   "inicio": 53.875,
-   "duracion": 16.748
+   "id": "error",
+   "inicio": 39.627,
+   "duracion": 16.295
+  },
+  {
+   "id": "copias",
+   "inicio": 55.923,
+   "duracion": 14.887
+  },
+  {
+   "id": "complice",
+   "inicio": 70.81,
+   "duracion": 11.023
+  },
+  {
+   "id": "ganancia",
+   "inicio": 81.833,
+   "duracion": 10.063
+  },
+  {
+   "id": "final",
+   "inicio": 91.897,
+   "duracion": 11.286
   }
  ],
  "voces": [
@@ -36,1344 +56,1680 @@
    "id": "l1",
    "src": "voz/l1.wav",
    "inicio": 0.15,
-   "duracion": 7.339
+   "duracion": 8.085
   },
   {
    "id": "l2",
    "src": "voz/l2.wav",
-   "inicio": 8.089,
-   "duracion": 6.016
+   "inicio": 8.985,
+   "duracion": 9.067
   },
   {
    "id": "l3",
    "src": "voz/l3.wav",
-   "inicio": 14.505,
-   "duracion": 7.915
+   "inicio": 18.802,
+   "duracion": 6.891
   },
   {
    "id": "l4",
    "src": "voz/l4.wav",
-   "inicio": 23.019,
-   "duracion": 6.677
+   "inicio": 26.543,
+   "duracion": 5.675
   },
   {
    "id": "l5",
    "src": "voz/l5.wav",
-   "inicio": 30.097,
-   "duracion": 5.824
+   "inicio": 32.817,
+   "duracion": 5.76
   },
   {
    "id": "l6",
    "src": "voz/l6.wav",
-   "inicio": 36.521,
-   "duracion": 8.427
+   "inicio": 40.227,
+   "duracion": 5.845
   },
   {
    "id": "l7",
    "src": "voz/l7.wav",
-   "inicio": 45.347,
-   "duracion": 8.277
+   "inicio": 46.673,
+   "duracion": 8.0
   },
   {
    "id": "l8",
    "src": "voz/l8.wav",
-   "inicio": 54.275,
-   "duracion": 9.109
+   "inicio": 56.523,
+   "duracion": 7.765
   },
   {
    "id": "l9",
    "src": "voz/l9.wav",
-   "inicio": 63.784,
-   "duracion": 3.989
+   "inicio": 64.888,
+   "duracion": 4.672
+  },
+  {
+   "id": "l10",
+   "src": "voz/l10.wav",
+   "inicio": 71.41,
+   "duracion": 9.173
+  },
+  {
+   "id": "l11",
+   "src": "voz/l11.wav",
+   "inicio": 82.433,
+   "duracion": 8.213
+  },
+  {
+   "id": "l12",
+   "src": "voz/l12.wav",
+   "inicio": 92.397,
+   "duracion": 7.936
   }
  ],
  "palabras": [
   {
-   "texto": "Antes",
+   "texto": "En",
    "inicio": 0.17,
-   "fin": 0.436,
-   "voz": "l1"
-  },
-  {
-   "texto": "de",
-   "inicio": 0.436,
-   "fin": 0.599,
-   "voz": "l1"
-  },
-  {
-   "texto": "internet,",
-   "inicio": 0.599,
-   "fin": 0.967,
-   "voz": "l1",
-   "finFrase": true
-  },
-  {
-   "texto": "en",
-   "inicio": 1.17,
-   "fin": 1.394,
-   "voz": "l1"
-  },
-  {
-   "texto": "Francia",
-   "inicio": 1.394,
-   "fin": 1.758,
-   "voz": "l1"
-  },
-  {
-   "texto": "las",
-   "inicio": 1.758,
-   "fin": 1.982,
-   "voz": "l1"
-  },
-  {
-   "texto": "noticias",
-   "inicio": 1.982,
-   "fin": 2.486,
-   "voz": "l1"
-  },
-  {
-   "texto": "viajaban",
-   "inicio": 2.486,
-   "fin": 2.99,
-   "voz": "l1"
-  },
-  {
-   "texto": "por",
-   "inicio": 2.99,
-   "fin": 3.214,
-   "voz": "l1"
-  },
-  {
-   "texto": "torres.",
-   "inicio": 3.214,
-   "fin": 3.578,
-   "voz": "l1",
-   "finFrase": true
-  },
-  {
-   "texto": "Y",
-   "inicio": 3.994,
-   "fin": 4.215,
-   "voz": "l1"
-  },
-  {
-   "texto": "en",
-   "inicio": 4.215,
-   "fin": 4.436,
+   "fin": 0.431,
    "voz": "l1"
   },
   {
    "texto": "1834,",
-   "inicio": 4.436,
-   "fin": 5.762,
+   "inicio": 0.431,
+   "fin": 1.998,
    "voz": "l1",
    "finFrase": true
   },
   {
-   "texto": "alguien",
-   "inicio": 5.962,
-   "fin": 6.282,
+   "texto": "dos",
+   "inicio": 2.272,
+   "fin": 2.478,
    "voz": "l1"
   },
   {
-   "texto": "hizo",
-   "inicio": 6.282,
-   "fin": 6.602,
+   "texto": "hermanos",
+   "inicio": 2.478,
+   "fin": 2.941,
+   "voz": "l1"
+  },
+  {
+   "texto": "banqueros",
+   "inicio": 2.941,
+   "fin": 3.404,
+   "voz": "l1"
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 3.404,
+   "fin": 3.867,
    "voz": "l1"
   },
   {
    "texto": "trampa",
-   "inicio": 6.602,
-   "fin": 6.922,
+   "inicio": 3.867,
+   "fin": 4.202,
    "voz": "l1"
   },
   {
    "texto": "con",
-   "inicio": 6.922,
-   "fin": 7.119,
+   "inicio": 4.202,
+   "fin": 4.408,
    "voz": "l1"
   },
   {
-   "texto": "ellas.",
-   "inicio": 7.119,
-   "fin": 7.439,
+   "texto": "el",
+   "inicio": 4.408,
+   "fin": 4.614,
+   "voz": "l1"
+  },
+  {
+   "texto": "telégrafo",
+   "inicio": 4.614,
+   "fin": 5.205,
+   "voz": "l1"
+  },
+  {
+   "texto": "de",
+   "inicio": 5.205,
+   "fin": 5.411,
+   "voz": "l1"
+  },
+  {
+   "texto": "Francia.",
+   "inicio": 5.411,
+   "fin": 5.746,
    "voz": "l1",
    "finFrase": true
   },
   {
+   "texto": "Te",
+   "inicio": 6.271,
+   "fin": 6.46,
+   "voz": "l1"
+  },
+  {
+   "texto": "explico",
+   "inicio": 6.46,
+   "fin": 6.886,
+   "voz": "l1"
+  },
+  {
+   "texto": "la",
+   "inicio": 6.886,
+   "fin": 7.075,
+   "voz": "l1"
+  },
+  {
+   "texto": "trampa,",
+   "inicio": 7.075,
+   "fin": 7.382,
+   "voz": "l1"
+  },
+  {
+   "texto": "paso",
+   "inicio": 7.382,
+   "fin": 7.689,
+   "voz": "l1"
+  },
+  {
+   "texto": "a",
+   "inicio": 7.689,
+   "fin": 7.878,
+   "voz": "l1"
+  },
+  {
+   "texto": "paso.",
+   "inicio": 7.878,
+   "fin": 8.185,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "Primero,",
+   "inicio": 9.005,
+   "fin": 9.465,
+   "voz": "l2"
+  },
+  {
+   "texto": "lo",
+   "inicio": 9.465,
+   "fin": 9.669,
+   "voz": "l2"
+  },
+  {
+   "texto": "básico.",
+   "inicio": 9.669,
+   "fin": 10.129,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 10.296,
+   "fin": 10.44,
+   "voz": "l2"
+  },
+  {
+   "texto": "telégrafo",
+   "inicio": 10.44,
+   "fin": 10.852,
+   "voz": "l2"
+  },
+  {
+   "texto": "eran",
+   "inicio": 10.852,
+   "fin": 11.086,
+   "voz": "l2"
+  },
+  {
+   "texto": "torres",
+   "inicio": 11.086,
+   "fin": 11.319,
+   "voz": "l2"
+  },
+  {
+   "texto": "en",
+   "inicio": 11.319,
+   "fin": 11.463,
+   "voz": "l2"
+  },
+  {
+   "texto": "fila.",
+   "inicio": 11.463,
+   "fin": 11.696,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
    "texto": "Cada",
-   "inicio": 8.109,
-   "fin": 8.396,
+   "inicio": 11.823,
+   "fin": 12.19,
    "voz": "l2"
   },
   {
    "texto": "torre",
-   "inicio": 8.396,
-   "fin": 8.683,
+   "inicio": 12.19,
+   "fin": 12.557,
    "voz": "l2"
   },
   {
-   "texto": "tenía",
-   "inicio": 8.683,
-   "fin": 8.97,
+   "texto": "copiaba",
+   "inicio": 12.557,
+   "fin": 13.065,
+   "voz": "l2"
+  },
+  {
+   "texto": "los",
+   "inicio": 13.065,
+   "fin": 13.291,
    "voz": "l2"
   },
   {
    "texto": "brazos",
-   "inicio": 8.97,
-   "fin": 9.257,
+   "inicio": 13.291,
+   "fin": 13.658,
    "voz": "l2"
   },
   {
    "texto": "de",
-   "inicio": 9.257,
-   "fin": 9.433,
+   "inicio": 13.658,
+   "fin": 13.884,
    "voz": "l2"
-  },
-  {
-   "texto": "madera",
-   "inicio": 9.433,
-   "fin": 9.83,
-   "voz": "l2"
-  },
-  {
-   "texto": "arriba.",
-   "inicio": 9.83,
-   "fin": 10.228,
-   "voz": "l2",
-   "finFrase": true
-  },
-  {
-   "texto": "Según",
-   "inicio": 10.64,
-   "fin": 10.944,
-   "voz": "l2"
-  },
-  {
-   "texto": "cómo",
-   "inicio": 10.944,
-   "fin": 11.248,
-   "voz": "l2"
-  },
-  {
-   "texto": "se",
-   "inicio": 11.248,
-   "fin": 11.435,
-   "voz": "l2"
-  },
-  {
-   "texto": "ponían",
-   "inicio": 11.435,
-   "fin": 11.739,
-   "voz": "l2"
-  },
-  {
-   "texto": "los",
-   "inicio": 11.739,
-   "fin": 11.926,
-   "voz": "l2"
-  },
-  {
-   "texto": "brazos,",
-   "inicio": 11.926,
-   "fin": 12.23,
-   "voz": "l2"
-  },
-  {
-   "texto": "era",
-   "inicio": 12.23,
-   "fin": 12.535,
-   "voz": "l2"
-  },
-  {
-   "texto": "una",
-   "inicio": 12.535,
-   "fin": 12.839,
-   "voz": "l2"
-  },
-  {
-   "texto": "letra",
-   "inicio": 12.839,
-   "fin": 13.143,
-   "voz": "l2"
-  },
-  {
-   "texto": "o",
-   "inicio": 13.143,
-   "fin": 13.33,
-   "voz": "l2"
-  },
-  {
-   "texto": "una",
-   "inicio": 13.33,
-   "fin": 13.634,
-   "voz": "l2"
-  },
-  {
-   "texto": "palabra.",
-   "inicio": 13.634,
-   "fin": 14.055,
-   "voz": "l2",
-   "finFrase": true
-  },
-  {
-   "texto": "Un",
-   "inicio": 14.525,
-   "fin": 14.678,
-   "voz": "l3"
-  },
-  {
-   "texto": "hombre",
-   "inicio": 14.678,
-   "fin": 14.927,
-   "voz": "l3"
-  },
-  {
-   "texto": "miraba",
-   "inicio": 14.927,
-   "fin": 15.272,
-   "voz": "l3"
   },
   {
    "texto": "la",
-   "inicio": 15.272,
-   "fin": 15.425,
-   "voz": "l3"
+   "inicio": 13.884,
+   "fin": 14.11,
+   "voz": "l2"
   },
   {
-   "texto": "torre",
-   "inicio": 15.425,
-   "fin": 15.674,
-   "voz": "l3"
-  },
-  {
-   "texto": "de",
-   "inicio": 15.674,
-   "fin": 15.828,
-   "voz": "l3"
-  },
-  {
-   "texto": "al",
-   "inicio": 15.828,
-   "fin": 15.981,
-   "voz": "l3"
-  },
-  {
-   "texto": "lado",
-   "inicio": 15.981,
-   "fin": 16.23,
-   "voz": "l3"
-  },
-  {
-   "texto": "con",
-   "inicio": 16.23,
-   "fin": 16.383,
-   "voz": "l3"
-  },
-  {
-   "texto": "un",
-   "inicio": 16.383,
-   "fin": 16.537,
-   "voz": "l3"
-  },
-  {
-   "texto": "catalejo,",
-   "inicio": 16.537,
-   "fin": 16.977,
-   "voz": "l3",
-   "finFrase": true
-  },
-  {
-   "texto": "y",
-   "inicio": 17.154,
-   "fin": 17.341,
-   "voz": "l3"
-  },
-  {
-   "texto": "copiaba",
-   "inicio": 17.341,
-   "fin": 17.76,
-   "voz": "l3"
-  },
-  {
-   "texto": "la",
-   "inicio": 17.76,
-   "fin": 17.947,
-   "voz": "l3"
-  },
-  {
-   "texto": "misma",
-   "inicio": 17.947,
-   "fin": 18.25,
-   "voz": "l3"
-  },
-  {
-   "texto": "posición.",
-   "inicio": 18.25,
-   "fin": 18.67,
-   "voz": "l3",
+   "texto": "anterior.",
+   "inicio": 14.11,
+   "fin": 14.618,
+   "voz": "l2",
    "finFrase": true
   },
   {
    "texto": "Así,",
-   "inicio": 19.101,
-   "fin": 19.42,
-   "voz": "l3"
+   "inicio": 15.032,
+   "fin": 15.354,
+   "voz": "l2"
   },
   {
-   "texto": "torre",
-   "inicio": 19.42,
-   "fin": 19.74,
-   "voz": "l3"
-  },
-  {
-   "texto": "por",
-   "inicio": 19.74,
-   "fin": 19.936,
-   "voz": "l3"
-  },
-  {
-   "texto": "torre,",
-   "inicio": 19.936,
-   "fin": 20.256,
-   "voz": "l3"
-  },
-  {
-   "texto": "el",
-   "inicio": 20.256,
-   "fin": 20.452,
-   "voz": "l3"
+   "texto": "un",
+   "inicio": 15.354,
+   "fin": 15.552,
+   "voz": "l2"
   },
   {
    "texto": "mensaje",
-   "inicio": 20.452,
-   "fin": 20.895,
+   "inicio": 15.552,
+   "fin": 15.997,
+   "voz": "l2"
+  },
+  {
+   "texto": "del",
+   "inicio": 15.997,
+   "fin": 16.195,
+   "voz": "l2"
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 16.195,
+   "fin": 16.641,
+   "voz": "l2"
+  },
+  {
+   "texto": "iba",
+   "inicio": 16.641,
+   "fin": 16.962,
+   "voz": "l2"
+  },
+  {
+   "texto": "de",
+   "inicio": 16.962,
+   "fin": 17.16,
+   "voz": "l2"
+  },
+  {
+   "texto": "París",
+   "inicio": 17.16,
+   "fin": 17.482,
+   "voz": "l2"
+  },
+  {
+   "texto": "a",
+   "inicio": 17.482,
+   "fin": 17.68,
+   "voz": "l2"
+  },
+  {
+   "texto": "Burdeos.",
+   "inicio": 17.68,
+   "fin": 18.002,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 18.822,
+   "fin": 19.067,
    "voz": "l3"
   },
   {
-   "texto": "cruzaba",
-   "inicio": 20.895,
-   "fin": 21.337,
+   "texto": "hermanos",
+   "inicio": 19.067,
+   "fin": 19.618,
    "voz": "l3"
   },
   {
-   "texto": "el",
-   "inicio": 21.337,
-   "fin": 21.534,
+   "texto": "Blanc",
+   "inicio": 19.618,
+   "fin": 19.863,
    "voz": "l3"
   },
   {
-   "texto": "país",
-   "inicio": 21.534,
-   "fin": 21.73,
+   "texto": "vivían",
+   "inicio": 19.863,
+   "fin": 20.262,
    "voz": "l3"
   },
   {
    "texto": "en",
-   "inicio": 21.73,
-   "fin": 21.927,
+   "inicio": 20.262,
+   "fin": 20.507,
    "voz": "l3"
   },
   {
-   "texto": "minutos.",
-   "inicio": 21.927,
-   "fin": 22.369,
+   "texto": "Burdeos.",
+   "inicio": 20.507,
+   "fin": 20.905,
    "voz": "l3",
    "finFrase": true
   },
   {
-   "texto": "En",
-   "inicio": 23.039,
-   "fin": 23.335,
-   "voz": "l4"
+   "texto": "Querían",
+   "inicio": 21.33,
+   "fin": 21.495,
+   "voz": "l3"
   },
   {
-   "texto": "Burdeos,",
-   "inicio": 23.335,
-   "fin": 23.816,
-   "voz": "l4"
-  },
-  {
-   "texto": "dos",
-   "inicio": 23.816,
-   "fin": 24.112,
-   "voz": "l4"
-  },
-  {
-   "texto": "hermanos",
-   "inicio": 24.112,
-   "fin": 24.778,
-   "voz": "l4"
-  },
-  {
-   "texto": "banqueros,",
-   "inicio": 24.778,
-   "fin": 25.444,
-   "voz": "l4",
-   "finFrase": true
-  },
-  {
-   "texto": "los",
-   "inicio": 25.574,
-   "fin": 25.733,
-   "voz": "l4"
-  },
-  {
-   "texto": "Blanc,",
-   "inicio": 25.733,
-   "fin": 25.892,
-   "voz": "l4"
-  },
-  {
-   "texto": "querían",
-   "inicio": 25.892,
-   "fin": 26.151,
-   "voz": "l4"
-  },
-  {
-   "texto": "saber",
-   "inicio": 26.151,
-   "fin": 26.409,
-   "voz": "l4"
-  },
-  {
-   "texto": "algo",
-   "inicio": 26.409,
-   "fin": 26.668,
-   "voz": "l4"
+   "texto": "saber,",
+   "inicio": 21.495,
+   "fin": 21.66,
+   "voz": "l3"
   },
   {
    "texto": "antes",
-   "inicio": 26.668,
-   "fin": 26.926,
-   "voz": "l4"
+   "inicio": 21.66,
+   "fin": 21.826,
+   "voz": "l3"
   },
   {
    "texto": "que",
-   "inicio": 26.926,
-   "fin": 27.085,
-   "voz": "l4"
+   "inicio": 21.826,
+   "fin": 21.927,
+   "voz": "l3"
   },
   {
-   "texto": "nadie:",
-   "inicio": 27.085,
-   "fin": 27.343,
-   "voz": "l4",
+   "texto": "nadie,",
+   "inicio": 21.927,
+   "fin": 22.093,
+   "voz": "l3",
    "finFrase": true
   },
   {
    "texto": "si",
-   "inicio": 27.765,
-   "fin": 27.934,
-   "voz": "l4"
-  },
-  {
-   "texto": "en",
-   "inicio": 27.934,
-   "fin": 28.103,
-   "voz": "l4"
-  },
-  {
-   "texto": "París",
-   "inicio": 28.103,
-   "fin": 28.378,
-   "voz": "l4"
+   "inicio": 22.214,
+   "fin": 22.47,
+   "voz": "l3"
   },
   {
    "texto": "la",
-   "inicio": 28.378,
-   "fin": 28.547,
-   "voz": "l4"
+   "inicio": 22.47,
+   "fin": 22.726,
+   "voz": "l3"
   },
   {
    "texto": "Bolsa",
-   "inicio": 28.547,
-   "fin": 28.822,
-   "voz": "l4"
+   "inicio": 22.726,
+   "fin": 23.143,
+   "voz": "l3"
   },
   {
-   "texto": "subía",
-   "inicio": 28.822,
-   "fin": 29.097,
-   "voz": "l4"
+   "texto": "de",
+   "inicio": 23.143,
+   "fin": 23.399,
+   "voz": "l3"
+  },
+  {
+   "texto": "París",
+   "inicio": 23.399,
+   "fin": 23.816,
+   "voz": "l3"
+  },
+  {
+   "texto": "había",
+   "inicio": 23.816,
+   "fin": 24.233,
+   "voz": "l3"
+  },
+  {
+   "texto": "subido",
+   "inicio": 24.233,
+   "fin": 24.809,
+   "voz": "l3"
   },
   {
    "texto": "o",
-   "inicio": 29.097,
-   "fin": 29.266,
+   "inicio": 24.809,
+   "fin": 25.066,
+   "voz": "l3"
+  },
+  {
+   "texto": "bajado.",
+   "inicio": 25.066,
+   "fin": 25.643,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 26.563,
+   "fin": 26.85,
    "voz": "l4"
   },
   {
-   "texto": "bajaba.",
-   "inicio": 29.266,
-   "fin": 29.647,
+   "texto": "uno.",
+   "inicio": 26.85,
+   "fin": 27.137,
    "voz": "l4",
    "finFrase": true
   },
   {
-   "texto": "Esas",
-   "inicio": 30.117,
-   "fin": 30.458,
-   "voz": "l5"
+   "texto": "Un",
+   "inicio": 27.345,
+   "fin": 27.527,
+   "voz": "l4"
   },
   {
-   "texto": "noticias",
-   "inicio": 30.458,
-   "fin": 30.932,
-   "voz": "l5"
-  },
-  {
-   "texto": "llegaban",
-   "inicio": 30.932,
-   "fin": 31.405,
-   "voz": "l5"
-  },
-  {
-   "texto": "por",
-   "inicio": 31.405,
-   "fin": 31.615,
-   "voz": "l5"
-  },
-  {
-   "texto": "correo",
-   "inicio": 31.615,
-   "fin": 31.957,
-   "voz": "l5"
-  },
-  {
-   "texto": "a",
-   "inicio": 31.957,
-   "fin": 32.167,
-   "voz": "l5"
-  },
-  {
-   "texto": "caballo,",
-   "inicio": 32.167,
-   "fin": 32.641,
-   "voz": "l5"
-  },
-  {
-   "texto": "y",
-   "inicio": 32.641,
-   "fin": 32.851,
-   "voz": "l5"
-  },
-  {
-   "texto": "tardaban",
-   "inicio": 32.851,
-   "fin": 33.324,
-   "voz": "l5"
-  },
-  {
-   "texto": "días.",
-   "inicio": 33.324,
-   "fin": 33.535,
-   "voz": "l5",
-   "finFrase": true
-  },
-  {
-   "texto": "Y",
-   "inicio": 33.894,
-   "fin": 34.046,
-   "voz": "l5"
-  },
-  {
-   "texto": "el",
-   "inicio": 34.046,
-   "fin": 34.198,
-   "voz": "l5"
-  },
-  {
-   "texto": "telégrafo",
-   "inicio": 34.198,
-   "fin": 34.635,
-   "voz": "l5"
-  },
-  {
-   "texto": "era",
-   "inicio": 34.635,
-   "fin": 34.882,
-   "voz": "l5"
-  },
-  {
-   "texto": "solo",
-   "inicio": 34.882,
-   "fin": 35.129,
-   "voz": "l5"
-  },
-  {
-   "texto": "para",
-   "inicio": 35.129,
-   "fin": 35.376,
-   "voz": "l5"
-  },
-  {
-   "texto": "el",
-   "inicio": 35.376,
-   "fin": 35.529,
-   "voz": "l5"
-  },
-  {
-   "texto": "gobierno.",
-   "inicio": 35.529,
-   "fin": 35.871,
-   "voz": "l5",
-   "finFrase": true
-  },
-  {
-   "texto": "Entonces",
-   "inicio": 36.541,
-   "fin": 36.915,
-   "voz": "l6"
-  },
-  {
-   "texto": "le",
-   "inicio": 36.915,
-   "fin": 37.082,
-   "voz": "l6"
-  },
-  {
-   "texto": "pagaron",
-   "inicio": 37.082,
-   "fin": 37.456,
-   "voz": "l6"
-  },
-  {
-   "texto": "al",
-   "inicio": 37.456,
-   "fin": 37.623,
-   "voz": "l6"
-  },
-  {
-   "texto": "hombre",
-   "inicio": 37.623,
-   "fin": 37.893,
-   "voz": "l6"
-  },
-  {
-   "texto": "de",
-   "inicio": 37.893,
-   "fin": 38.06,
-   "voz": "l6"
-  },
-  {
-   "texto": "la",
-   "inicio": 38.06,
-   "fin": 38.226,
-   "voz": "l6"
-  },
-  {
-   "texto": "torre",
-   "inicio": 38.226,
-   "fin": 38.497,
-   "voz": "l6"
-  },
-  {
-   "texto": "de",
-   "inicio": 38.497,
-   "fin": 38.663,
-   "voz": "l6"
-  },
-  {
-   "texto": "Tours.",
-   "inicio": 38.663,
-   "fin": 38.83,
-   "voz": "l6",
-   "finFrase": true
-  },
-  {
-   "texto": "Cuando",
-   "inicio": 39.258,
-   "fin": 39.536,
-   "voz": "l6"
-  },
-  {
-   "texto": "la",
-   "inicio": 39.536,
-   "fin": 39.708,
-   "voz": "l6"
-  },
-  {
-   "texto": "Bolsa",
-   "inicio": 39.708,
-   "fin": 39.986,
-   "voz": "l6"
-  },
-  {
-   "texto": "subía",
-   "inicio": 39.986,
-   "fin": 40.264,
-   "voz": "l6"
-  },
-  {
-   "texto": "o",
-   "inicio": 40.264,
-   "fin": 40.435,
-   "voz": "l6"
-  },
-  {
-   "texto": "bajaba,",
-   "inicio": 40.435,
-   "fin": 40.82,
-   "voz": "l6",
-   "finFrase": true
-  },
-  {
-   "texto": "él",
-   "inicio": 40.96,
-   "fin": 41.13,
-   "voz": "l6"
-  },
-  {
-   "texto": "metía",
-   "inicio": 41.13,
-   "fin": 41.405,
-   "voz": "l6"
-  },
-  {
-   "texto": "un",
-   "inicio": 41.405,
-   "fin": 41.575,
-   "voz": "l6"
-  },
-  {
-   "texto": "pequeño",
-   "inicio": 41.575,
-   "fin": 41.956,
-   "voz": "l6"
-  },
-  {
-   "texto": "error",
-   "inicio": 41.956,
-   "fin": 42.231,
-   "voz": "l6"
+   "texto": "cómplice",
+   "inicio": 27.527,
+   "fin": 27.936,
+   "voz": "l4"
   },
   {
    "texto": "en",
-   "inicio": 42.231,
-   "fin": 42.401,
-   "voz": "l6"
+   "inicio": 27.936,
+   "fin": 28.117,
+   "voz": "l4"
+  },
+  {
+   "texto": "París",
+   "inicio": 28.117,
+   "fin": 28.413,
+   "voz": "l4"
+  },
+  {
+   "texto": "mandaba",
+   "inicio": 28.413,
+   "fin": 28.822,
+   "voz": "l4"
   },
   {
    "texto": "un",
-   "inicio": 42.401,
-   "fin": 42.57,
-   "voz": "l6"
+   "inicio": 28.822,
+   "fin": 29.003,
+   "voz": "l4"
   },
   {
-   "texto": "mensaje",
-   "inicio": 42.57,
-   "fin": 42.951,
-   "voz": "l6"
-  },
-  {
-   "texto": "del",
-   "inicio": 42.951,
-   "fin": 43.121,
-   "voz": "l6"
-  },
-  {
-   "texto": "gobierno…",
-   "inicio": 43.121,
-   "fin": 43.502,
-   "voz": "l6",
+   "texto": "paquete,",
+   "inicio": 29.003,
+   "fin": 29.412,
+   "voz": "l4",
    "finFrase": true
   },
   {
-   "texto": "y",
-   "inicio": 43.845,
-   "fin": 44.024,
+   "texto": "en",
+   "inicio": 29.678,
+   "fin": 29.86,
+   "voz": "l4"
+  },
+  {
+   "texto": "el",
+   "inicio": 29.86,
+   "fin": 30.041,
+   "voz": "l4"
+  },
+  {
+   "texto": "carruaje",
+   "inicio": 30.041,
+   "fin": 30.448,
+   "voz": "l4"
+  },
+  {
+   "texto": "más",
+   "inicio": 30.448,
+   "fin": 30.629,
+   "voz": "l4"
+  },
+  {
+   "texto": "rápido,",
+   "inicio": 30.629,
+   "fin": 31.036,
+   "voz": "l4"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 31.036,
+   "fin": 31.33,
+   "voz": "l4"
+  },
+  {
+   "texto": "la",
+   "inicio": 31.33,
+   "fin": 31.511,
+   "voz": "l4"
+  },
+  {
+   "texto": "torre",
+   "inicio": 31.511,
+   "fin": 31.805,
+   "voz": "l4"
+  },
+  {
+   "texto": "de",
+   "inicio": 31.805,
+   "fin": 31.986,
+   "voz": "l4"
+  },
+  {
+   "texto": "Tours.",
+   "inicio": 31.986,
+   "fin": 32.167,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "Adentro",
+   "inicio": 32.837,
+   "fin": 33.306,
+   "voz": "l5"
+  },
+  {
+   "texto": "había",
+   "inicio": 33.306,
+   "fin": 33.645,
+   "voz": "l5"
+  },
+  {
+   "texto": "ropa.",
+   "inicio": 33.645,
+   "fin": 33.983,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 34.369,
+   "fin": 34.708,
+   "voz": "l5"
+  },
+  {
+   "texto": "qué",
+   "inicio": 34.708,
+   "fin": 34.916,
+   "voz": "l5"
+  },
+  {
+   "texto": "prenda",
+   "inicio": 34.916,
+   "fin": 35.255,
+   "voz": "l5"
+  },
+  {
+   "texto": "venía,",
+   "inicio": 35.255,
+   "fin": 35.594,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "el",
+   "inicio": 35.764,
+   "fin": 35.94,
+   "voz": "l5"
+  },
+  {
+   "texto": "hombre",
+   "inicio": 35.94,
+   "fin": 36.225,
+   "voz": "l5"
+  },
+  {
+   "texto": "de",
+   "inicio": 36.225,
+   "fin": 36.4,
+   "voz": "l5"
+  },
+  {
+   "texto": "la",
+   "inicio": 36.4,
+   "fin": 36.576,
+   "voz": "l5"
+  },
+  {
+   "texto": "torre",
+   "inicio": 36.576,
+   "fin": 36.861,
+   "voz": "l5"
+  },
+  {
+   "texto": "sabía",
+   "inicio": 36.861,
+   "fin": 37.146,
+   "voz": "l5"
+  },
+  {
+   "texto": "si",
+   "inicio": 37.146,
+   "fin": 37.321,
+   "voz": "l5"
+  },
+  {
+   "texto": "la",
+   "inicio": 37.321,
+   "fin": 37.497,
+   "voz": "l5"
+  },
+  {
+   "texto": "Bolsa",
+   "inicio": 37.497,
+   "fin": 37.782,
+   "voz": "l5"
+  },
+  {
+   "texto": "subió,",
+   "inicio": 37.782,
+   "fin": 38.067,
+   "voz": "l5"
+  },
+  {
+   "texto": "o",
+   "inicio": 38.067,
+   "fin": 38.242,
+   "voz": "l5"
+  },
+  {
+   "texto": "bajó.",
+   "inicio": 38.242,
+   "fin": 38.527,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 40.247,
+   "fin": 40.562,
    "voz": "l6"
   },
   {
-   "texto": "después",
-   "inicio": 44.024,
-   "fin": 44.315,
-   "voz": "l6"
-  },
-  {
-   "texto": "lo",
-   "inicio": 44.315,
-   "fin": 44.494,
-   "voz": "l6"
-  },
-  {
-   "texto": "corregía.",
-   "inicio": 44.494,
-   "fin": 44.897,
+   "texto": "dos.",
+   "inicio": 40.562,
+   "fin": 40.755,
    "voz": "l6",
    "finFrase": true
   },
   {
    "texto": "El",
-   "inicio": 45.367,
-   "fin": 45.571,
-   "voz": "l7"
+   "inicio": 40.755,
+   "fin": 40.949,
+   "voz": "l6"
   },
   {
-   "texto": "mensaje",
-   "inicio": 45.571,
-   "fin": 46.031,
-   "voz": "l7"
+   "texto": "hombre",
+   "inicio": 40.949,
+   "fin": 41.263,
+   "voz": "l6"
   },
   {
-   "texto": "llegaba",
-   "inicio": 46.031,
-   "fin": 46.49,
-   "voz": "l7"
+   "texto": "de",
+   "inicio": 41.263,
+   "fin": 41.456,
+   "voz": "l6"
   },
   {
-   "texto": "bien,",
-   "inicio": 46.49,
-   "fin": 46.694,
-   "voz": "l7"
+   "texto": "Tours",
+   "inicio": 41.456,
+   "fin": 41.65,
+   "voz": "l6"
   },
   {
-   "texto": "y",
-   "inicio": 46.694,
-   "fin": 46.898,
-   "voz": "l7"
+   "texto": "estaba",
+   "inicio": 41.65,
+   "fin": 42.085,
+   "voz": "l6"
   },
   {
-   "texto": "nadie",
-   "inicio": 46.898,
-   "fin": 47.23,
-   "voz": "l7"
-  },
-  {
-   "texto": "sospechaba.",
-   "inicio": 47.23,
-   "fin": 47.817,
-   "voz": "l7",
+   "texto": "sobornado.",
+   "inicio": 42.085,
+   "fin": 42.641,
+   "voz": "l6",
    "finFrase": true
   },
   {
-   "texto": "Pero",
-   "inicio": 48.151,
-   "fin": 48.439,
+   "texto": "Metía",
+   "inicio": 43.054,
+   "fin": 43.363,
+   "voz": "l6"
+  },
+  {
+   "texto": "un",
+   "inicio": 43.363,
+   "fin": 43.553,
+   "voz": "l6"
+  },
+  {
+   "texto": "error,",
+   "inicio": 43.553,
+   "fin": 43.862,
+   "voz": "l6"
+  },
+  {
+   "texto": "a",
+   "inicio": 43.862,
+   "fin": 44.052,
+   "voz": "l6"
+  },
+  {
+   "texto": "propósito,",
+   "inicio": 44.052,
+   "fin": 44.598,
+   "voz": "l6"
+  },
+  {
+   "texto": "en",
+   "inicio": 44.598,
+   "fin": 44.788,
+   "voz": "l6"
+  },
+  {
+   "texto": "un",
+   "inicio": 44.788,
+   "fin": 44.978,
+   "voz": "l6"
+  },
+  {
+   "texto": "mensaje",
+   "inicio": 44.978,
+   "fin": 45.405,
+   "voz": "l6"
+  },
+  {
+   "texto": "del",
+   "inicio": 45.405,
+   "fin": 45.595,
+   "voz": "l6"
+  },
+  {
+   "texto": "gobierno.",
+   "inicio": 45.595,
+   "fin": 46.023,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 46.693,
+   "fin": 46.869,
    "voz": "l7"
   },
   {
-   "texto": "cerca",
-   "inicio": 48.439,
-   "fin": 48.726,
+   "texto": "tipo",
+   "inicio": 46.869,
+   "fin": 47.154,
    "voz": "l7"
   },
   {
    "texto": "de",
-   "inicio": 48.726,
-   "fin": 48.903,
-   "voz": "l7"
-  },
-  {
-   "texto": "Burdeos,",
-   "inicio": 48.903,
-   "fin": 49.191,
-   "voz": "l7"
-  },
-  {
-   "texto": "un",
-   "inicio": 49.191,
-   "fin": 49.368,
-   "voz": "l7"
-  },
-  {
-   "texto": "cómplice",
-   "inicio": 49.368,
-   "fin": 49.766,
-   "voz": "l7"
-  },
-  {
-   "texto": "miraba",
-   "inicio": 49.766,
-   "fin": 50.164,
-   "voz": "l7"
-  },
-  {
-   "texto": "las",
-   "inicio": 50.164,
-   "fin": 50.341,
-   "voz": "l7"
-  },
-  {
-   "texto": "torres",
-   "inicio": 50.341,
-   "fin": 50.629,
-   "voz": "l7"
-  },
-  {
-   "texto": "con",
-   "inicio": 50.629,
-   "fin": 50.806,
-   "voz": "l7"
-  },
-  {
-   "texto": "un",
-   "inicio": 50.806,
-   "fin": 50.983,
-   "voz": "l7"
-  },
-  {
-   "texto": "catalejo.",
-   "inicio": 50.983,
-   "fin": 51.491,
-   "voz": "l7",
-   "finFrase": true
-  },
-  {
-   "texto": "Ese",
-   "inicio": 51.878,
-   "fin": 52.161,
+   "inicio": 47.154,
+   "fin": 47.33,
    "voz": "l7"
   },
   {
    "texto": "error",
-   "inicio": 52.161,
-   "fin": 52.443,
+   "inicio": 47.33,
+   "fin": 47.616,
    "voz": "l7"
   },
   {
-   "texto": "era",
-   "inicio": 52.443,
-   "fin": 52.726,
+   "texto": "quería",
+   "inicio": 47.616,
+   "fin": 47.902,
    "voz": "l7"
   },
   {
-   "texto": "la",
-   "inicio": 52.726,
-   "fin": 52.9,
-   "voz": "l7"
-  },
-  {
-   "texto": "señal",
-   "inicio": 52.9,
-   "fin": 53.183,
-   "voz": "l7"
-  },
-  {
-   "texto": "secreta.",
-   "inicio": 53.183,
-   "fin": 53.575,
+   "texto": "decir:",
+   "inicio": 47.902,
+   "fin": 48.187,
    "voz": "l7",
    "finFrase": true
   },
   {
-   "texto": "Así,",
-   "inicio": 54.295,
-   "fin": 54.619,
-   "voz": "l8"
-  },
-  {
-   "texto": "los",
-   "inicio": 54.619,
-   "fin": 54.818,
-   "voz": "l8"
-  },
-  {
-   "texto": "Blanc",
-   "inicio": 54.818,
-   "fin": 55.018,
-   "voz": "l8"
-  },
-  {
-   "texto": "sabían",
-   "inicio": 55.018,
-   "fin": 55.342,
-   "voz": "l8"
-  },
-  {
-   "texto": "lo",
-   "inicio": 55.342,
-   "fin": 55.542,
-   "voz": "l8"
-  },
-  {
-   "texto": "de",
-   "inicio": 55.542,
-   "fin": 55.741,
-   "voz": "l8"
-  },
-  {
-   "texto": "la",
-   "inicio": 55.741,
-   "fin": 55.941,
-   "voz": "l8"
-  },
-  {
-   "texto": "Bolsa",
-   "inicio": 55.941,
-   "fin": 56.265,
-   "voz": "l8"
-  },
-  {
-   "texto": "días",
-   "inicio": 56.265,
-   "fin": 56.464,
-   "voz": "l8"
-  },
-  {
-   "texto": "antes",
-   "inicio": 56.464,
-   "fin": 56.789,
-   "voz": "l8"
-  },
-  {
-   "texto": "que",
-   "inicio": 56.789,
-   "fin": 56.988,
-   "voz": "l8"
-  },
-  {
-   "texto": "todos.",
-   "inicio": 56.988,
-   "fin": 57.312,
-   "voz": "l8",
+   "texto": "subió.",
+   "inicio": 48.414,
+   "fin": 48.851,
+   "voz": "l7",
    "finFrase": true
   },
   {
-   "texto": "Lo",
-   "inicio": 57.672,
-   "fin": 57.858,
-   "voz": "l8"
+   "texto": "Otro",
+   "inicio": 49.056,
+   "fin": 49.346,
+   "voz": "l7"
   },
   {
-   "texto": "hicieron",
-   "inicio": 57.858,
-   "fin": 58.275,
-   "voz": "l8"
+   "texto": "tipo",
+   "inicio": 49.346,
+   "fin": 49.635,
+   "voz": "l7"
   },
   {
-   "texto": "durante",
-   "inicio": 58.275,
-   "fin": 58.693,
-   "voz": "l8"
+   "texto": "de",
+   "inicio": 49.635,
+   "fin": 49.813,
+   "voz": "l7"
   },
   {
-   "texto": "dos",
-   "inicio": 58.693,
-   "fin": 58.879,
-   "voz": "l8"
+   "texto": "error:",
+   "inicio": 49.813,
+   "fin": 50.102,
+   "voz": "l7",
+   "finFrase": true
   },
   {
-   "texto": "años,",
-   "inicio": 58.879,
-   "fin": 59.18,
-   "voz": "l8"
-  },
-  {
-   "texto": "hasta",
-   "inicio": 59.18,
-   "fin": 59.482,
-   "voz": "l8"
-  },
-  {
-   "texto": "que",
-   "inicio": 59.482,
-   "fin": 59.667,
-   "voz": "l8"
-  },
-  {
-   "texto": "los",
-   "inicio": 59.667,
-   "fin": 59.853,
-   "voz": "l8"
-  },
-  {
-   "texto": "descubrieron.",
-   "inicio": 59.853,
-   "fin": 60.386,
-   "voz": "l8",
+   "texto": "bajó.",
+   "inicio": 50.102,
+   "fin": 50.392,
+   "voz": "l7",
    "finFrase": true
   },
   {
    "texto": "Y",
-   "inicio": 60.78,
-   "fin": 60.962,
+   "inicio": 50.761,
+   "fin": 50.94,
+   "voz": "l7"
+  },
+  {
+   "texto": "enseguida",
+   "inicio": 50.94,
+   "fin": 51.454,
+   "voz": "l7"
+  },
+  {
+   "texto": "mandaba",
+   "inicio": 51.454,
+   "fin": 51.856,
+   "voz": "l7"
+  },
+  {
+   "texto": "la",
+   "inicio": 51.856,
+   "fin": 52.035,
+   "voz": "l7"
+  },
+  {
+   "texto": "señal",
+   "inicio": 52.035,
+   "fin": 52.325,
+   "voz": "l7"
+  },
+  {
+   "texto": "de",
+   "inicio": 52.325,
+   "fin": 52.504,
+   "voz": "l7"
+  },
+  {
+   "texto": "corrección,",
+   "inicio": 52.504,
+   "fin": 52.906,
+   "voz": "l7"
+  },
+  {
+   "texto": "que",
+   "inicio": 52.906,
+   "fin": 53.085,
+   "voz": "l7"
+  },
+  {
+   "texto": "significa:",
+   "inicio": 53.085,
+   "fin": 53.599,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "borrar",
+   "inicio": 53.722,
+   "fin": 54.022,
+   "voz": "l7"
+  },
+  {
+   "texto": "lo",
+   "inicio": 54.022,
+   "fin": 54.207,
+   "voz": "l7"
+  },
+  {
+   "texto": "anterior.",
+   "inicio": 54.207,
+   "fin": 54.623,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 56.543,
+   "fin": 56.91,
    "voz": "l8"
   },
   {
-   "texto": "quedaron",
-   "inicio": 60.962,
-   "fin": 61.373,
-   "voz": "l8"
-  },
-  {
-   "texto": "libres:",
-   "inicio": 61.373,
-   "fin": 61.669,
-   "voz": "l8"
-  },
-  {
-   "texto": "no",
-   "inicio": 61.669,
-   "fin": 61.852,
-   "voz": "l8"
-  },
-  {
-   "texto": "había",
-   "inicio": 61.852,
-   "fin": 62.148,
-   "voz": "l8"
-  },
-  {
-   "texto": "ninguna",
-   "inicio": 62.148,
-   "fin": 62.559,
-   "voz": "l8"
-  },
-  {
-   "texto": "ley",
-   "inicio": 62.559,
-   "fin": 62.741,
-   "voz": "l8"
-  },
-  {
-   "texto": "contra",
-   "inicio": 62.741,
-   "fin": 63.038,
-   "voz": "l8"
-  },
-  {
-   "texto": "eso.",
-   "inicio": 63.038,
-   "fin": 63.334,
+   "texto": "tres.",
+   "inicio": 56.91,
+   "fin": 57.136,
    "voz": "l8",
    "finFrase": true
   },
   {
-   "texto": "Cambió",
-   "inicio": 63.804,
-   "fin": 64.119,
-   "voz": "l9"
+   "texto": "Las",
+   "inicio": 57.136,
+   "fin": 57.363,
+   "voz": "l8"
   },
   {
-   "texto": "la",
-   "inicio": 64.119,
-   "fin": 64.313,
-   "voz": "l9"
+   "texto": "torres",
+   "inicio": 57.363,
+   "fin": 57.73,
+   "voz": "l8"
   },
   {
-   "texto": "tecnología,",
-   "inicio": 64.313,
-   "fin": 64.87,
-   "voz": "l9",
+   "texto": "siguientes",
+   "inicio": 57.73,
+   "fin": 58.239,
+   "voz": "l8"
+  },
+  {
+   "texto": "copiaban",
+   "inicio": 58.239,
+   "fin": 58.748,
+   "voz": "l8"
+  },
+  {
+   "texto": "todo:",
+   "inicio": 58.748,
+   "fin": 59.116,
+   "voz": "l8",
    "finFrase": true
   },
   {
-   "texto": "pero",
-   "inicio": 65.106,
-   "fin": 65.389,
-   "voz": "l9"
+   "texto": "el",
+   "inicio": 59.32,
+   "fin": 59.52,
+   "voz": "l8"
+  },
+  {
+   "texto": "error,",
+   "inicio": 59.52,
+   "fin": 59.843,
+   "voz": "l8"
+  },
+  {
+   "texto": "y",
+   "inicio": 59.843,
+   "fin": 60.042,
+   "voz": "l8"
+  },
+  {
+   "texto": "también",
+   "inicio": 60.042,
+   "fin": 60.366,
+   "voz": "l8"
   },
   {
    "texto": "la",
-   "inicio": 65.389,
-   "fin": 65.564,
+   "inicio": 60.366,
+   "fin": 60.565,
+   "voz": "l8"
+  },
+  {
+   "texto": "corrección.",
+   "inicio": 60.565,
+   "fin": 61.013,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "Nadie",
+   "inicio": 61.458,
+   "fin": 61.799,
+   "voz": "l8"
+  },
+  {
+   "texto": "sospechaba,",
+   "inicio": 61.799,
+   "fin": 62.402,
+   "voz": "l8"
+  },
+  {
+   "texto": "porque",
+   "inicio": 62.402,
+   "fin": 62.743,
+   "voz": "l8"
+  },
+  {
+   "texto": "los",
+   "inicio": 62.743,
+   "fin": 62.953,
+   "voz": "l8"
+  },
+  {
+   "texto": "errores",
+   "inicio": 62.953,
+   "fin": 63.425,
+   "voz": "l8"
+  },
+  {
+   "texto": "eran",
+   "inicio": 63.425,
+   "fin": 63.766,
+   "voz": "l8"
+  },
+  {
+   "texto": "normales.",
+   "inicio": 63.766,
+   "fin": 64.238,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 64.908,
+   "fin": 65.108,
    "voz": "l9"
   },
   {
-   "texto": "carrera",
-   "inicio": 65.564,
-   "fin": 65.956,
+   "texto": "llegar",
+   "inicio": 65.108,
+   "fin": 65.433,
    "voz": "l9"
   },
   {
-   "texto": "por",
-   "inicio": 65.956,
-   "fin": 66.131,
+   "texto": "a",
+   "inicio": 65.433,
+   "fin": 65.633,
    "voz": "l9"
   },
   {
-   "texto": "tener",
-   "inicio": 66.131,
-   "fin": 66.414,
+   "texto": "Burdeos,",
+   "inicio": 65.633,
+   "fin": 65.958,
    "voz": "l9"
   },
   {
    "texto": "el",
-   "inicio": 66.414,
-   "fin": 66.589,
+   "inicio": 65.958,
+   "fin": 66.158,
    "voz": "l9"
   },
   {
-   "texto": "dato",
-   "inicio": 66.589,
-   "fin": 66.873,
+   "texto": "error",
+   "inicio": 66.158,
+   "fin": 66.483,
    "voz": "l9"
   },
   {
-   "texto": "antes,",
-   "inicio": 66.873,
-   "fin": 67.156,
+   "texto": "se",
+   "inicio": 66.483,
+   "fin": 66.683,
    "voz": "l9"
   },
   {
-   "texto": "sigue",
-   "inicio": 67.156,
-   "fin": 67.44,
-   "voz": "l9"
-  },
-  {
-   "texto": "igual.",
-   "inicio": 67.44,
-   "fin": 67.723,
+   "texto": "descartaba.",
+   "inicio": 66.683,
+   "fin": 67.258,
    "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 67.636,
+   "fin": 67.828,
+   "voz": "l9"
+  },
+  {
+   "texto": "el",
+   "inicio": 67.828,
+   "fin": 68.02,
+   "voz": "l9"
+  },
+  {
+   "texto": "mensaje",
+   "inicio": 68.02,
+   "fin": 68.453,
+   "voz": "l9"
+  },
+  {
+   "texto": "oficial",
+   "inicio": 68.453,
+   "fin": 68.885,
+   "voz": "l9"
+  },
+  {
+   "texto": "llegaba",
+   "inicio": 68.885,
+   "fin": 69.318,
+   "voz": "l9"
+  },
+  {
+   "texto": "bien.",
+   "inicio": 69.318,
+   "fin": 69.51,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 71.43,
+   "fin": 71.778,
+   "voz": "l10"
+  },
+  {
+   "texto": "cuatro.",
+   "inicio": 71.778,
+   "fin": 72.126,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "Cerca",
+   "inicio": 72.126,
+   "fin": 72.474,
+   "voz": "l10"
+  },
+  {
+   "texto": "de",
+   "inicio": 72.474,
+   "fin": 72.688,
+   "voz": "l10"
+  },
+  {
+   "texto": "Burdeos,",
+   "inicio": 72.688,
+   "fin": 73.036,
+   "voz": "l10"
+  },
+  {
+   "texto": "un",
+   "inicio": 73.036,
+   "fin": 73.25,
+   "voz": "l10"
+  },
+  {
+   "texto": "cómplice",
+   "inicio": 73.25,
+   "fin": 73.732,
+   "voz": "l10"
+  },
+  {
+   "texto": "miraba",
+   "inicio": 73.732,
+   "fin": 74.213,
+   "voz": "l10"
+  },
+  {
+   "texto": "una",
+   "inicio": 74.213,
+   "fin": 74.561,
+   "voz": "l10"
+  },
+  {
+   "texto": "de",
+   "inicio": 74.561,
+   "fin": 74.775,
+   "voz": "l10"
+  },
+  {
+   "texto": "las",
+   "inicio": 74.775,
+   "fin": 74.99,
+   "voz": "l10"
+  },
+  {
+   "texto": "últimas",
+   "inicio": 74.99,
+   "fin": 75.471,
+   "voz": "l10"
+  },
+  {
+   "texto": "torres.",
+   "inicio": 75.471,
+   "fin": 75.819,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "No",
+   "inicio": 76.223,
+   "fin": 76.398,
+   "voz": "l10"
+  },
+  {
+   "texto": "le",
+   "inicio": 76.398,
+   "fin": 76.574,
+   "voz": "l10"
+  },
+  {
+   "texto": "importaba",
+   "inicio": 76.574,
+   "fin": 77.078,
+   "voz": "l10"
+  },
+  {
+   "texto": "el",
+   "inicio": 77.078,
+   "fin": 77.253,
+   "voz": "l10"
+  },
+  {
+   "texto": "mensaje.",
+   "inicio": 77.253,
+   "fin": 77.648,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 78.005,
+   "fin": 78.312,
+   "voz": "l10"
+  },
+  {
+   "texto": "miraba",
+   "inicio": 78.312,
+   "fin": 78.738,
+   "voz": "l10"
+  },
+  {
+   "texto": "si",
+   "inicio": 78.738,
+   "fin": 78.927,
+   "voz": "l10"
+  },
+  {
+   "texto": "aparecía",
+   "inicio": 78.927,
+   "fin": 79.471,
+   "voz": "l10"
+  },
+  {
+   "texto": "el",
+   "inicio": 79.471,
+   "fin": 79.66,
+   "voz": "l10"
+  },
+  {
+   "texto": "error,",
+   "inicio": 79.66,
+   "fin": 79.967,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 80.088,
+   "fin": 80.211,
+   "voz": "l10"
+  },
+  {
+   "texto": "cuál",
+   "inicio": 80.211,
+   "fin": 80.334,
+   "voz": "l10"
+  },
+  {
+   "texto": "era.",
+   "inicio": 80.334,
+   "fin": 80.533,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 82.453,
+   "fin": 82.799,
+   "voz": "l11"
+  },
+  {
+   "texto": "cinco.",
+   "inicio": 82.799,
+   "fin": 83.144,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 83.316,
+   "fin": 83.517,
+   "voz": "l11"
+  },
+  {
+   "texto": "eso,",
+   "inicio": 83.517,
+   "fin": 83.845,
+   "voz": "l11"
+  },
+  {
+   "texto": "los",
+   "inicio": 83.845,
+   "fin": 84.046,
+   "voz": "l11"
+  },
+  {
+   "texto": "Blanc",
+   "inicio": 84.046,
+   "fin": 84.247,
+   "voz": "l11"
+  },
+  {
+   "texto": "sabían",
+   "inicio": 84.247,
+   "fin": 84.575,
+   "voz": "l11"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 84.575,
+   "fin": 84.902,
+   "voz": "l11"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 84.902,
+   "fin": 85.229,
+   "voz": "l11"
+  },
+  {
+   "texto": "iba",
+   "inicio": 85.229,
+   "fin": 85.557,
+   "voz": "l11"
+  },
+  {
+   "texto": "la",
+   "inicio": 85.557,
+   "fin": 85.758,
+   "voz": "l11"
+  },
+  {
+   "texto": "Bolsa,",
+   "inicio": 85.758,
+   "fin": 86.085,
+   "voz": "l11"
+  },
+  {
+   "texto": "días",
+   "inicio": 86.085,
+   "fin": 86.287,
+   "voz": "l11"
+  },
+  {
+   "texto": "antes",
+   "inicio": 86.287,
+   "fin": 86.614,
+   "voz": "l11"
+  },
+  {
+   "texto": "que",
+   "inicio": 86.614,
+   "fin": 86.815,
+   "voz": "l11"
+  },
+  {
+   "texto": "todos.",
+   "inicio": 86.815,
+   "fin": 87.143,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 87.605,
+   "fin": 87.835,
+   "voz": "l11"
+  },
+  {
+   "texto": "subía,",
+   "inicio": 87.835,
+   "fin": 88.209,
+   "voz": "l11"
+  },
+  {
+   "texto": "compraban.",
+   "inicio": 88.209,
+   "fin": 88.727,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 88.727,
+   "fin": 88.957,
+   "voz": "l11"
+  },
+  {
+   "texto": "bajaba,",
+   "inicio": 88.957,
+   "fin": 89.475,
+   "voz": "l11"
+  },
+  {
+   "texto": "vendían.",
+   "inicio": 89.475,
+   "fin": 89.849,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 89.849,
+   "fin": 90.079,
+   "voz": "l11"
+  },
+  {
+   "texto": "ganaban.",
+   "inicio": 90.079,
+   "fin": 90.597,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 92.417,
+   "fin": 92.621,
+   "voz": "l12"
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 92.621,
+   "fin": 93.082,
+   "voz": "l12"
+  },
+  {
+   "texto": "dos",
+   "inicio": 93.082,
+   "fin": 93.286,
+   "voz": "l12"
+  },
+  {
+   "texto": "años,",
+   "inicio": 93.286,
+   "fin": 93.619,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "hasta",
+   "inicio": 93.756,
+   "fin": 94.135,
+   "voz": "l12"
+  },
+  {
+   "texto": "que",
+   "inicio": 94.135,
+   "fin": 94.369,
+   "voz": "l12"
+  },
+  {
+   "texto": "los",
+   "inicio": 94.369,
+   "fin": 94.603,
+   "voz": "l12"
+  },
+  {
+   "texto": "descubrieron,",
+   "inicio": 94.603,
+   "fin": 95.274,
+   "voz": "l12"
+  },
+  {
+   "texto": "en",
+   "inicio": 95.274,
+   "fin": 95.508,
+   "voz": "l12"
+  },
+  {
+   "texto": "1836.",
+   "inicio": 95.508,
+   "fin": 96.91,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 97.429,
+   "fin": 97.726,
+   "voz": "l12"
+  },
+  {
+   "texto": "no",
+   "inicio": 97.726,
+   "fin": 97.909,
+   "voz": "l12"
+  },
+  {
+   "texto": "había",
+   "inicio": 97.909,
+   "fin": 98.205,
+   "voz": "l12"
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 98.205,
+   "fin": 98.616,
+   "voz": "l12"
+  },
+  {
+   "texto": "ley",
+   "inicio": 98.616,
+   "fin": 98.799,
+   "voz": "l12"
+  },
+  {
+   "texto": "contra",
+   "inicio": 98.799,
+   "fin": 99.096,
+   "voz": "l12"
+  },
+  {
+   "texto": "eso,",
+   "inicio": 99.096,
+   "fin": 99.392,
+   "voz": "l12"
+  },
+  {
+   "texto": "y",
+   "inicio": 99.392,
+   "fin": 99.575,
+   "voz": "l12"
+  },
+  {
+   "texto": "quedaron",
+   "inicio": 99.575,
+   "fin": 99.986,
+   "voz": "l12"
+  },
+  {
+   "texto": "libres.",
+   "inicio": 99.986,
+   "fin": 100.283,
+   "voz": "l12",
    "finFrase": true
   }
  ],
  "marcas": {
-  "internet": 0.599,
-  "torres": 3.214,
-  "y1834": 4.436,
-  "trampa": 6.602,
-  "brazos": 8.97,
-  "ponian": 11.435,
-  "letra": 12.839,
-  "palabra": 13.634,
-  "hombre": 14.678,
-  "catalejo1": 16.537,
-  "copiaba": 17.341,
-  "asi": 19.101,
-  "minutos": 21.927,
-  "burdeos": 23.335,
-  "blanc": 25.733,
-  "nadie": 27.085,
-  "bolsa": 28.547,
-  "subia1": 28.822,
-  "bajaba1": 29.266,
-  "correo": 31.615,
-  "dias1": 33.324,
-  "telegrafo": 34.198,
-  "gobierno1": 35.529,
-  "pagaron": 37.082,
-  "tours": 38.663,
-  "cuando": 39.258,
-  "subia": 39.986,
-  "bajaba": 40.435,
-  "error": 41.956,
-  "gobierno": 43.121,
-  "corregia": 44.494,
-  "llegaba": 46.031,
-  "sospechaba": 47.23,
-  "complice": 49.368,
-  "catalejo": 50.983,
-  "senal": 52.9,
-  "sabian": 55.018,
-  "dias": 56.265,
-  "descubrieron": 59.853,
-  "ley": 62.559,
-  "tecnologia": 64.313,
-  "dato": 66.589,
-  "igual": 67.44
+  "trampa": 3.867,
+  "paso": 7.382,
+  "torres": 11.086,
+  "copiaba": 12.557,
+  "burdeos0": 17.68,
+  "blanc": 19.618,
+  "antes": 21.66,
+  "subido0": 24.233,
+  "paquete": 29.003,
+  "carruaje": 30.041,
+  "tours0": 31.986,
+  "ropa": 33.645,
+  "prenda": 34.916,
+  "subio5": 37.782,
+  "bajo5": 38.242,
+  "sobornado": 42.085,
+  "error6": 43.553,
+  "gobierno6": 45.595,
+  "tipo": 46.869,
+  "subio": 48.414,
+  "otro": 49.056,
+  "bajo": 50.102,
+  "correccion": 52.504,
+  "borrar": 53.722,
+  "copiaban": 58.239,
+  "error8": 59.52,
+  "tambien": 60.042,
+  "sospechaba": 61.799,
+  "normales": 63.766,
+  "descartaba": 66.683,
+  "oficial": 68.453,
+  "complice": 73.25,
+  "ultimas": 74.99,
+  "importaba": 76.574,
+  "error10": 79.66,
+  "cual": 80.211,
+  "dias": 86.085,
+  "compraban": 88.209,
+  "vendian": 89.475,
+  "ganaban": 90.079,
+  "descubrieron": 94.603,
+  "ley": 98.616,
+  "libres": 99.986
  },
  "golpes": [
-  4.436,
-  6.602,
-  21.927,
-  37.082,
-  41.956,
-  52.9,
-  56.265,
-  62.559
+  3.867,
+  29.003,
+  42.085,
+  52.504,
+  66.683,
+  80.211,
+  90.079,
+  98.616
  ]
 }

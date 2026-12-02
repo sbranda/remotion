@@ -1,9 +1,12 @@
-l1|Antes de internet, en Francia las noticias viajaban por torres. Y en mil ochocientos treinta y cuatro, alguien hizo trampa con ellas.
-l2|Cada torre tenía brazos de madera arriba. Según cómo se ponían los brazos, era una letra o una palabra.
-l3|Un hombre miraba la torre de al lado con un catalejo, y copiaba la misma posición. Así, torre por torre, el mensaje cruzaba el país en minutos.
-l4|En Burdeos, dos hermanos banqueros, los Blan, querían saber algo antes que nadie: si en París la Bolsa subía o bajaba.
-l5|Esas noticias llegaban por correo a caballo, y tardaban días. Y el telégrafo era solo para el gobierno.
-l6|Entonces le pagaron al hombre de la torre de Tur. Cuando la Bolsa subía o bajaba, él metía un pequeño error en un mensaje del gobierno... y después lo corregía.
-l7|El mensaje llegaba bien, y nadie sospechaba. Pero cerca de Burdeos, un cómplice miraba las torres con un catalejo. Ese error era la señal secreta.
-l8|Así, los Blan sabían lo de la Bolsa días antes que todos. Lo hicieron durante dos años, hasta que los descubrieron. Y quedaron libres: no había ninguna ley contra eso.
-l9|Cambió la tecnología, pero la carrera por tener el dato antes, sigue igual.
+l1|En mil ochocientos treinta y cuatro, dos hermanos banqueros hicieron trampa con el telégrafo de Francia. Te explico la trampa, paso a paso.
+l2|Primero, lo básico. El telégrafo eran torres en fila. Cada torre copiaba los brazos de la anterior. Así, un mensaje del gobierno iba de París a Burdeos.
+l3|Los hermanos Blan vivían en Burdeos. Querían saber, antes que nadie, si la Bolsa de París había subido o bajado.
+l4|Paso uno. Un cómplice en París mandaba un paquete, en el carruaje más rápido, hasta la torre de Tur.
+l5|Adentro había ropa. Según qué prenda venía, el hombre de la torre sabía si la Bolsa subió, o bajó.
+l6|Paso dos. El hombre de Tur estaba sobornado. Metía un error, a propósito, en un mensaje del gobierno.
+l7|Un tipo de error quería decir: subió. Otro tipo de error: bajó. Y enseguida mandaba la señal de corrección, que significa: borrar lo anterior.
+l8|Paso tres. Las torres siguientes copiaban todo: el error, y también la corrección. Nadie sospechaba, porque los errores eran normales.
+l9|Al llegar a Burdeos, el error se descartaba. Y el mensaje oficial llegaba bien.
+l10|Paso cuatro. Cerca de Burdeos, un cómplice miraba una de las últimas torres. No le importaba el mensaje. Solo miraba si aparecía el error, y cuál era.
+l11|Paso cinco. Con eso, los Blan sabían hacia dónde iba la Bolsa, días antes que todos. Si subía, compraban. Si bajaba, vendían. Y ganaban.
+l12|Lo hicieron dos años, hasta que los descubrieron, en mil ochocientos treinta y seis. Pero no había ninguna ley contra eso, y quedaron libres.
