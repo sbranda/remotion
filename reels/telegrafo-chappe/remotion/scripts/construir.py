@@ -21,21 +21,25 @@ FPS = 30
 
 # id, texto en pantalla, partes separadas por "|" (una por pausa de la voz)
 LOCUCIONES = [
-    ("l1", "Antes de internet,|las noticias cruzaban Francia en torres con brazos de madera.|Y en 1834, alguien las hackeó."),
-    ("l2", "Cada torre copiaba, con catalejo, la señal de la anterior.|De París a Lille, en nueve minutos.|Pero solo de día…|y sin niebla."),
-    ("l3", "Los hermanos Blanc,|banqueros de Burdeos, sobornaron al operador de la torre de Tours."),
-    ("l4", "Cuando la renta subía o bajaba en la Bolsa de París,|él metía un error falso en los mensajes del gobierno…|y enseguida lo corregía."),
-    ("l5", "Cerca de Burdeos, un cómplice con catalejo leía ese error.|Y ellos sabían el precio días antes que el correo."),
-    ("l6", "Los descubrieron dos años después, pero no había ley que lo prohibiera.|Cambió la tecnología.|La carrera por tener el dato antes, sigue igual."),
+    ("l1", "Antes de internet,|en Francia las noticias viajaban por torres.|Y en 1834,|alguien hizo trampa con ellas."),
+    ("l2", "Cada torre tenía brazos de madera arriba.|Según cómo se ponían los brazos, era una letra o una palabra."),
+    ("l3", "Un hombre miraba la torre de al lado con un catalejo,|y copiaba la misma posición.|Así, torre por torre, el mensaje cruzaba el país en minutos."),
+    ("l4", "En Burdeos, dos hermanos banqueros,|los Blanc, querían saber algo antes que nadie:|si en París la Bolsa subía o bajaba."),
+    ("l5", "Esas noticias llegaban por correo a caballo, y tardaban días.|Y el telégrafo era solo para el gobierno."),
+    ("l6", "Entonces le pagaron al hombre de la torre de Tours.|Cuando la Bolsa subía o bajaba,|él metía un pequeño error en un mensaje del gobierno…|y después lo corregía."),
+    ("l7", "El mensaje llegaba bien, y nadie sospechaba.|Pero cerca de Burdeos, un cómplice miraba las torres con un catalejo.|Ese error era la señal secreta."),
+    ("l8", "Así, los Blanc sabían lo de la Bolsa días antes que todos.|Lo hicieron durante dos años, hasta que los descubrieron.|Y quedaron libres: no había ninguna ley contra eso."),
+    ("l9", "Cambió la tecnología,|pero la carrera por tener el dato antes, sigue igual."),
 ]
 # escena, locuciones, silencio antes de la primera voz
 ESCENAS = [
     ("torre", ["l1"], 0.15),
-    ("mecanismo", ["l2"], 0.35),
-    ("mapa", ["l3", "l4", "l5"], 0.35),
-    ("horizonte", ["l6"], 0.4),
+    ("mecanismo", ["l2", "l3"], 0.35),
+    ("mapa", ["l4", "l5"], 0.35),
+    ("tours", ["l6", "l7"], 0.35),
+    ("horizonte", ["l8", "l9"], 0.4),
 ]
-PAUSA = 0.3
+PAUSA = 0.4
 COLA_FINAL = 2.6
 SILABAS_ESPECIALES = {"1834": 9}
 
@@ -103,38 +107,18 @@ def marca(texto, voz):
 
 # momentos clave (para golpes, sellos, tarjetas y efectos)
 M = {
-    "internet": marca("internet", "l1"),
-    "torres": marca("torres", "l1"),
-    "brazos": marca("brazos", "l1"),
-    "y1834": marca("1834", "l1"),
-    "hackeo": marca("hackeó", "l1"),
-    "copiaba": marca("copiaba", "l2"),
-    "paris": marca("parís", "l2"),
-    "nueve": marca("nueve", "l2"),
-    "dia": marca("día", "l2"),
-    "niebla": marca("niebla", "l2"),
-    "blanc": marca("blanc", "l3"),
-    "burdeos": marca("burdeos", "l3"),
-    "sobornaron": marca("sobornaron", "l3"),
-    "tours": marca("tours", "l3"),
-    "renta": marca("renta", "l4"),
-    "subia": marca("subía", "l4"),
-    "bajaba": marca("bajaba", "l4"),
-    "error": marca("error", "l4"),
-    "gobierno": marca("gobierno", "l4"),
-    "corregia": marca("corregía", "l4"),
-    "complice": marca("cómplice", "l5"),
-    "leia": marca("leía", "l5"),
-    "sabian": marca("sabían", "l5"),
-    "dias": marca("días", "l5"),
-    "correo": marca("correo", "l5"),
-    "descubrieron": marca("descubrieron", "l6"),
-    "ley": marca("ley", "l6"),
-    "tecnologia": marca("tecnología", "l6"),
-    "dato": marca("dato", "l6"),
-    "igual": marca("igual", "l6"),
+    "internet": marca("internet", "l1"), "torres": marca("torres", "l1"), "y1834": marca("1834", "l1"), "trampa": marca("trampa", "l1"),
+    "brazos": marca("brazos", "l2"), "ponian": marca("ponían", "l2"), "letra": marca("letra", "l2"), "palabra": marca("palabra", "l2"),
+    "hombre": marca("hombre", "l3"), "catalejo1": marca("catalejo", "l3"), "copiaba": marca("copiaba", "l3"), "asi": marca("así", "l3"), "minutos": marca("minutos", "l3"),
+    "burdeos": marca("burdeos", "l4"), "blanc": marca("blanc", "l4"), "nadie": marca("nadie", "l4"), "bolsa": marca("bolsa", "l4"), "subia1": marca("subía", "l4"), "bajaba1": marca("bajaba", "l4"),
+    "correo": marca("correo", "l5"), "dias1": marca("días", "l5"), "telegrafo": marca("telégrafo", "l5"), "gobierno1": marca("gobierno", "l5"),
+    "pagaron": marca("pagaron", "l6"), "tours": marca("tours", "l6"), "cuando": marca("cuando", "l6"), "subia": marca("subía", "l6"), "bajaba": marca("bajaba", "l6"),
+    "error": marca("error", "l6"), "gobierno": marca("gobierno", "l6"), "corregia": marca("corregía", "l6"),
+    "llegaba": marca("llegaba", "l7"), "sospechaba": marca("sospechaba", "l7"), "complice": marca("cómplice", "l7"), "catalejo": marca("catalejo", "l7"), "senal": marca("señal", "l7"),
+    "sabian": marca("sabían", "l8"), "dias": marca("días", "l8"), "descubrieron": marca("descubrieron", "l8"), "ley": marca("ley", "l8"),
+    "tecnologia": marca("tecnología", "l9"), "dato": marca("dato", "l9"), "igual": marca("igual", "l9"),
 }
-golpes = [M[k] for k in ("y1834", "hackeo", "nueve", "sobornaron", "error", "dias", "ley")]
+golpes = [M[k] for k in ("y1834", "trampa", "minutos", "pagaron", "error", "senal", "dias", "ley")]
 
 lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
@@ -168,14 +152,14 @@ marron = np.cumsum(rng.standard_normal(n))
 marron -= np.convolve(marron, np.ones(SR // 4) / (SR // 4), mode="same")
 marron /= np.abs(marron).max()
 rafaga = 0.5 + 0.5 * np.sin(2 * np.pi * tt / 6.3) ** 2
-nivel_viento = 0.22 - 0.12 * env(escenas[2]["inicio"], escenas[3]["inicio"], 0.6, 0.6)
+nivel_viento = 0.22 - 0.12 * env(escenas[2]["inicio"], escenas[4]["inicio"], 0.6, 0.6)
 out[:, 0] += nivel_viento * marron * rafaga
 out[:, 1] += nivel_viento * np.roll(marron, 1200) * rafaga
 
 # colchón de suspenso: re menor con un pulso grave, sube en la conspiración
 ACORDES = [(0, [73.4, 110, 146.8, 174.6]), (escenas[1]["inicio"], [65.4, 98, 130.8, 155.6]),
-           (escenas[2]["inicio"], [58.3, 87.3, 116.5, 138.6]), (marca("cuando", "l4"), [55, 82.4, 110, 130.8]),
-           (escenas[3]["inicio"], [73.4, 110, 146.8, 185])]
+           (escenas[2]["inicio"], [58.3, 87.3, 116.5, 138.6]), (escenas[3]["inicio"], [55, 82.4, 110, 130.8]),
+           (M["senal"], [61.7, 92.5, 123.5, 146.8]), (escenas[4]["inicio"], [73.4, 110, 146.8, 185])]
 colchon = np.zeros(n)
 for k, (t0, notas) in enumerate(ACORDES):
     t1 = ACORDES[k + 1][0] if k + 1 < len(ACORDES) else duracion + 1
@@ -185,7 +169,7 @@ for k, (t0, notas) in enumerate(ACORDES):
             fase = rng.uniform(0, 2 * np.pi)
             colchon += e * (np.sin(2 * np.pi * (f + det) * tt + fase) + 0.25 * np.sin(2 * np.pi * 2 * (f + det) * tt + fase))
 colchon /= np.abs(colchon).max()
-nivel = 0.12 + 0.06 * env(escenas[2]["inicio"], escenas[3]["inicio"], 1, 1) + 0.22 * env(fin_voz - 0.3, duracion + 2, 1.0, 0.01)
+nivel = 0.12 + 0.06 * env(escenas[2]["inicio"], escenas[4]["inicio"], 1, 1) + 0.22 * env(fin_voz - 0.3, duracion + 2, 1.0, 0.01)
 nivel *= np.clip((duracion - tt) / 1.4, 0, 1)
 out += (colchon * nivel)[:, None]
 
@@ -193,9 +177,9 @@ out += (colchon * nivel)[:, None]
 d_tic = int(0.03 * SR)
 tic = rng.standard_normal(d_tic) * np.exp(-np.arange(d_tic) / SR * 220)
 tic = np.convolve(tic, [1, -0.9], mode="same")
-x = marca("blanc", "l3") - 0.4
+x = M["blanc"] - 0.4
 k = 0
-while x < escenas[3]["inicio"]:
+while x < escenas[4]["inicio"]:
     mezclar(x, tic * (1.0 if k % 2 else 0.7), 0.16, -0.3 if k % 2 else 0.3)
     x += 0.5
     k += 1
@@ -258,18 +242,20 @@ def campanita(t0, vol=0.25):
 
 
 # brazos que se mueven (escena 1 y 2, y la cadena del horizonte)
-for t0 in (M["torres"], M["brazos"], M["copiaba"], M["copiaba"] + 0.6, M["paris"], M["paris"] + 0.45, M["nueve"]):
+for t0 in (M["torres"], M["brazos"], M["ponian"], M["letra"], M["palabra"], M["copiaba"], M["asi"], M["asi"] + 0.5, M["asi"] + 1.0, M["minutos"]):
     clac(t0, 0.32)
     cuerda(t0 - 0.3)
 for i in range(7):
-    clac(escenas[3]["inicio"] + 0.4 + i * 0.55, 0.22 * (1 - i / 9))
+    clac(escenas[4]["inicio"] + 0.4 + i * 0.55, 0.22 * (1 - i / 9))
 boom(0.0, 0.9)
 for g in golpes:
     boom(g, 0.55)
 glitch(M["error"], 0.5, 0.32)
 glitch(M["corregia"] - 0.05, 0.2, 0.18)
-campanita(M["subia"], 0.18)
-campanita(M["bajaba"], 0.14)
+campanita(M["subia1"], 0.18)
+campanita(M["bajaba1"], 0.14)
+campanita(M["subia"], 0.14)
+campanita(M["bajaba"], 0.12)
 for e in escenas[1:]:
     whoosh(e["inicio"] + 0.15, 0.9, 0.42)
 boom(fin_voz + 0.3, 0.9)

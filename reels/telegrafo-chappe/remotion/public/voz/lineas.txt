@@ -1,6 +1,9 @@
-l1|Antes de internet, las noticias cruzaban Francia en torres con brazos de madera. Y en mil ochocientos treinta y cuatro, alguien las jaqueó.
-l2|Cada torre copiaba, con catalejo, la señal de la anterior. De París a Lil, en nueve minutos. Pero solo de día... y sin niebla.
-l3|Los hermanos Blan, banqueros de Burdeos, sobornaron al operador de la torre de Tur.
-l4|Cuando la renta subía o bajaba en la Bolsa de París, él metía un error falso en los mensajes del gobierno... y enseguida lo corregía.
-l5|Cerca de Burdeos, un cómplice con catalejo leía ese error. Y ellos sabían el precio días antes que el correo.
-l6|Los descubrieron dos años después, pero no había ley que lo prohibiera. Cambió la tecnología. La carrera por tener el dato antes, sigue igual.
+l1|Antes de internet, en Francia las noticias viajaban por torres. Y en mil ochocientos treinta y cuatro, alguien hizo trampa con ellas.
+l2|Cada torre tenía brazos de madera arriba. Según cómo se ponían los brazos, era una letra o una palabra.
+l3|Un hombre miraba la torre de al lado con un catalejo, y copiaba la misma posición. Así, torre por torre, el mensaje cruzaba el país en minutos.
+l4|En Burdeos, dos hermanos banqueros, los Blan, querían saber algo antes que nadie: si en París la Bolsa subía o bajaba.
+l5|Esas noticias llegaban por correo a caballo, y tardaban días. Y el telégrafo era solo para el gobierno.
+l6|Entonces le pagaron al hombre de la torre de Tur. Cuando la Bolsa subía o bajaba, él metía un pequeño error en un mensaje del gobierno... y después lo corregía.
+l7|El mensaje llegaba bien, y nadie sospechaba. Pero cerca de Burdeos, un cómplice miraba las torres con un catalejo. Ese error era la señal secreta.
+l8|Así, los Blan sabían lo de la Bolsa días antes que todos. Lo hicieron durante dos años, hasta que los descubrieron. Y quedaron libres: no había ninguna ley contra eso.
+l9|Cambió la tecnología, pero la carrera por tener el dato antes, sigue igual.
