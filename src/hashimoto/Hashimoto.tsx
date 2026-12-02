@@ -287,6 +287,7 @@ export const Hashimoto: React.FC = () => (
   <ReelPop
     paginas={PAGINAS}
     fps={FPS}
+    categoria="Salud"
     // Música original: scripts/musica_reel.py --paginas 7,10,12,12,9,11,12,9,8 --bpm 100 --transponer 3 --estilo energico --menor
     musica={staticFile("audio/hashimoto-musica.mp3")}
   />

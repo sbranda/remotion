@@ -322,7 +322,14 @@ const Firma: React.FC = () => {
 export type PaginaPop = { id: string; seg: number; Escena: React.FC };
 
 /** Reel completo: fondo, páginas con transición y destello, progreso, firma y música */
-export const ReelPop: React.FC<{ paginas: PaginaPop[]; fps: number; musica?: string }> = ({ paginas, fps, musica }) => {
+/** Etiqueta resaltada arriba a la izquierda (por ejemplo, "Salud") */
+const Categoria: React.FC<{ texto: string; color: string }> = ({ texto, color }) => (
+  <div style={{ position: "absolute", top: 96, left: 60, background: color, color: "#071630", fontFamily: SANS, fontWeight: 800, fontSize: 34, letterSpacing: 5, padding: "8px 22px 6px", borderRadius: 10, boxShadow: `0 0 24px ${color}99` }}>
+    {texto.toUpperCase()}
+  </div>
+);
+
+export const ReelPop: React.FC<{ paginas: PaginaPop[]; fps: number; musica?: string; categoria?: string; colorCategoria?: string }> = ({ paginas, fps, musica, categoria, colorCategoria = P.cian }) => {
   let desde = 0;
   const inicios: number[] = [];
   const secuencias = paginas.map((p, i) => {
@@ -344,6 +351,7 @@ export const ReelPop: React.FC<{ paginas: PaginaPop[]; fps: number; musica?: str
       {secuencias}
       <Destello inicios={inicios} />
       <Progreso total={desde} />
+      {categoria && <Categoria texto={categoria} color={colorCategoria} />}
       <Firma />
       {musica && <Html5Audio src={musica} volume={0.9} />}
     </AbsoluteFill>
