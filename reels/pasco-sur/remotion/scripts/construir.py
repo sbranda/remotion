@@ -24,7 +24,7 @@ FPS = 30
 _TTS = dict(l.split("|", 1) for l in (VOZ / "lineas.txt").read_text().strip().splitlines())
 _NUMEROS = [
     ("mil novecientos cincuenta y uno", "1951"), ("mil novecientos cincuenta y tres", "1953"),
-    ("mil novecientos trece", "1913"), ("setenta", "70"), ("quince", "15"),
+    ("mil novecientos trece", "1913"), ("setenta", "70"), ("quince", "15"), ("doscientos", "200"),
 ]
 
 
@@ -38,20 +38,22 @@ LOCUCIONES = [(k, en_pantalla(v)) for k, v in _TTS.items()]
 # escena, locuciones, silencio antes de la primera voz
 ESCENAS = [
     ("gancho", ["l1", "l2", "l3"], 0.2),
-    ("mapa", ["l4", "l5"], 0.5),
-    ("cierre", ["l6", "l7"], 0.5),
-    ("teoria", ["l8"], 0.5),
-    ("fuego", ["l9"], 0.5),
-    ("adentro", ["l10"], 0.5),
-    ("leyendas", ["l11", "l12"], 0.6),
-    ("cruz", ["l13", "l14"], 0.5),
-    ("ventanilla", ["l15"], 0.5),
-    ("final", ["l16"], 0.5),
+    ("inicio", ["l4"], 0.6),
+    ("esquema", ["l5", "l6", "l7", "l8", "l9", "l10"], 0.6),
+    ("cerradas", ["l11"], 0.6),
+    ("cierre", ["l12"], 0.6),
+    ("teoria", ["l13"], 0.6),
+    ("fuego", ["l14", "l15"], 0.6),
+    ("adentro", ["l16"], 0.6),
+    ("leyendas", ["l17", "l18"], 0.7),
+    ("cruz", ["l19", "l20"], 0.6),
+    ("ventanilla", ["l21"], 0.6),
+    ("final", ["l22", "l23"], 0.6),
 ]
-PAUSA = 0.5
-EXTRA = {"mapa": 0.5, "cierre": 0.4, "fuego": 0.5, "leyendas": 0.6}
+PAUSA = 0.85
+EXTRA = {"inicio": 0.6, "esquema": 1.2, "cerradas": 1.0, "cierre": 0.8, "teoria": 1.0, "fuego": 0.8, "adentro": 0.8, "leyendas": 0.6, "cruz": 0.4}
 COLA_FINAL = 2.8
-SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3, "15": 2}
+SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3, "15": 2, "200": 3}
 
 
 def dur(wav):
@@ -146,22 +148,26 @@ def marca(texto, voz, n=1):
 # momentos clave (para golpes, sellos, tarjetas y efectos)
 CLAVES = {
     "l1": ["70"], "l2": ["luces", "nadie", "parece"], "l3": ["pasco", "historia", "fantasma"],
-    "l4": ["1913", "primer"], "l5": ["angosta", "enfrentados", "separadas", "sentido", "sur"],
-    "l6": ["cierra", "alberti", "oficial"], "l7": ["fecha", "1951", "1953"],
-    "l8": ["probable", "frenaba", "cerrándolas", "rápido"],
-    "l9": ["inquietante", "15", "casa", "ardió", "meses", "apagó"],
-    "l10": ["intacta", "azulejos", "boleterías", "molinetes", "carteles", "escaleras", "tapiadas"],
-    "l11": ["leyendas"], "l12": ["novia", "plantada", "desesperada", "vías"],
-    "l13": ["cruz", "túnel"], "l14": ["ojo", "prueba", "real", "podés"],
-    "l15": ["primera", "ventanilla", "segundos", "aparece"],
-    "l16": ["monumento", "museo", "oscuras", "esperando", "próxima", "bien"],
+    "l4": ["1913", "primer"], "l5": ["entender", "cómo"],
+    "l6": ["casi", "enfrentados", "lado"], "l7": ["angosta", "lugar", "frente"],
+    "l8": ["separaron", "primero", "plaza"], "l9": ["adelante", "otro", "primera", "sur"],
+    "l10": ["partida", "sentido", "alberti"],
+    "l11": ["cierran", "pasco", "alberti"],
+    "l12": ["oficial", "fecha", "1951", "1953"],
+    "l13": ["probable", "cerca", "200", "frenaba", "cerrando", "rápido"],
+    "l14": ["inquietante", "15", "casa", "ardió"], "l15": ["1953", "apagó", "casualidad", "sabe"],
+    "l16": ["intacta", "azulejos", "boleterías", "molinetes", "carteles", "escaleras", "tapiadas"],
+    "l17": ["leyendas"], "l18": ["novia", "plantada", "desesperada", "vías"],
+    "l19": ["cruz", "túnel"], "l20": ["ojo", "prueba", "real", "podés"],
+    "l21": ["primera", "ventanilla", "segundos", "aparece"],
+    "l22": ["monumento", "museo", "oscuras", "esperando"], "l23": ["próxima", "bien"],
 }
 M = {}
 for voz, claves in CLAVES.items():
     for c in claves:
         k = c if c not in M else f"{c}_{voz}"
         M[k] = marca(c, voz)
-golpes = [M[k] for k in ("70", "parece", "fantasma", "oficial", "ardió", "apagó", "tapiadas", "vías", "cruz", "prueba", "aparece", "bien")]
+golpes = [M[k] for k in ("70", "parece", "fantasma", "cierran", "oficial", "ardió", "casualidad", "tapiadas", "vías", "cruz", "prueba", "aparece", "bien")]
 
 lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
@@ -300,7 +306,7 @@ def zumbido(t0, t1, vol=0.05):
 
 
 # colchón de terror: drones graves con segundas menores (disonancia)
-BASES = [[55, 58.3, 82.4], [49, 73.4, 77.8], [46.2, 49, 69.3], [55, 82.4, 87.3], [43.7, 46.2, 65.4],
+BASES = [[55, 58.3, 82.4], [65.4, 98, 130.8], [61.7, 92.5, 123.5], [49, 73.4, 77.8], [46.2, 49, 69.3], [55, 82.4, 87.3], [43.7, 46.2, 65.4],
          [49, 51.9, 73.4], [41.2, 43.7, 61.7], [41.2, 43.7, 61.7, 65.4], [55, 58.3, 82.4], [41.2, 43.7, 61.7]]
 ACORDES = [(e["inicio"], BASES[i]) for i, e in enumerate(escenas)]
 colchon = np.zeros(n)
@@ -317,9 +323,11 @@ nivel *= np.clip((duracion - tt) / 1.4, 0, 1)
 out += (colchon * nivel)[:, None]
 
 tren(0.0, 6.0, 0.4, chirrido=True)
-tren(M["primera"] - 0.6, 7.0, 0.42, chirrido=True)
+tren(M["primera_l21"] - 0.6, 7.0, 0.42, chirrido=True)
+tren(M["plaza"] - 0.2, 3.0, 0.2)
+tren(M["primera"] - 0.2, 3.0, 0.2)
 tren(M["frenaba"] - 0.4, 4.0, 0.2)
-zumbido(0.0, E["mapa"]["inicio"], 0.035)
+zumbido(0.0, E["inicio"]["inicio"], 0.035)
 zumbido(E["final"]["inicio"], M["oscuras"], 0.035)
 # fuego de la Casa del Pueblo
 fuego = pasabajos(rng.standard_normal(n), 25)

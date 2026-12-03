@@ -315,73 +315,248 @@ const Gancho: React.FC = () => {
   );
 };
 
-// ---------------------------------------------------------------- 2. el mapa: 1913 y las dos estaciones
-/** Anillo que late, para señalar algo en la imagen. */
-const Anillo: React.FC<{ x: number; y: number; rx: number; ry: number; en: number; hasta?: number; color?: string }> = ({ x, y, rx, ry, en, hasta, color = MAGENTA }) => {
+// ---------------------------------------------------------------- el cierre: sin explicación, sin fecha
+const Cierre: React.FC = () => (
+  <AbsoluteFill>
+    <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.cierre.inicio} escala={[1.12, 1.35]} origen="55% 45%" filtro={`${FRIO} brightness(.85)`} />
+    <Sello en={M.oficial} hasta={M.fecha - 0.2} texto={<>SIN EXPLICACIÓN<br />OFICIAL</>} x={540} y={650} rot={-5} tam={96} />
+    <Ficha en={M.fecha - 0.05} x={170} y={480} ancho={740} rot={-2} tam={64} lineas={["FECHA DE CIERRE", "¿1951?   ¿1953?"]} />
+    <Fundido entrada={10} />
+  </AbsoluteFill>
+);
+
+
+// ---------------------------------------------------------------- el esquema animado de los andenes
+const VIA_ARR = 700;
+const VIA_ABA = 840;
+const ALTO_AND = 95;
+type AndenE = { id: string; nombre: string; x: number; w: number; arriba: boolean; o: number; color?: string; cerrado?: number; resalte?: boolean };
+
+const Tren: React.FC<{ x: number; y: number; frena?: boolean; etiqueta?: string }> = ({ x, y, frena, etiqueta }) => (
+  <g transform={`translate(${x}, ${y})`}>
+    <rect x={-95} y={-26} width={190} height={52} rx={16} fill="#3fc3e8" stroke="#fff" strokeWidth={4} />
+    {[-60, -20, 20, 60].map((wx) => <rect key={wx} x={wx - 14} y={-14} width={28} height={18} rx={4} fill="#0b2a36" />)}
+    {frena && <text x={0} y={-42} textAnchor="middle" fontFamily="Reel Anton" fontSize={40} fill={ROJO} style={{ paintOrder: "stroke" }} stroke="#000" strokeWidth={6}>{etiqueta ?? "FRENA"}</text>}
+  </g>
+);
+
+/** Recorrido con paradas: devuelve x y si está frenado. paradas = x donde para (en orden de viaje). */
+const viaje = (abs: number, t0: number, t1: number, x0: number, x1: number, paradas: number[]) => {
+  const pts = [x0, ...paradas, x1];
+  const tramos = pts.length - 1;
+  const p = interpolate(abs, [s(t0), s(t1)], [0, tramos], clamp);
+  const i = Math.min(tramos - 1, Math.floor(p));
+  const u = p - i;
+  const paraAlFinal = i < tramos - 1;
+  const mov = paraAlFinal ? Math.min(1, u / 0.6) : u;
+  const e = Easing.inOut(Easing.cubic)(mov);
+  return { x: lerp(pts[i], pts[i + 1], e), parado: paraAlFinal && u >= 0.6 && abs > s(t0) && abs < s(t1) };
+};
+
+const Esquema: React.FC<{ modo: "explica" | "cerradas" | "teoria" }> = ({ modo }) => {
   const f = useCurrentFrame();
-  const p = useEntrada(en);
   const abs = useAbs();
-  if (p === 0 || (hasta !== undefined && abs > s(hasta))) return null;
-  const k = 1 + 0.05 * Math.sin(f / 4);
+  const at = (m: number, d = 0.5) => interpolate(abs, [s(m), s(m + d)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const aparece = at(modo === "explica" ? M.casi - 0.2 : ESC[modo].inicio, 0.5);
+
+  // fases de la explicación
+  const enfr = modo === "explica" ? at(M.enfrentados - 0.2) : 0;
+  const muros = modo === "explica" ? at(M.angosta - 0.1) * (1 - at(M.separaron - 0.1, 0.4)) : 0;
+  const aprieta = modo === "explica" ? at(M.lugar - 0.2, 0.8) : 0;
+  const separa = modo === "explica" ? at(M.separaron - 0.1, 0.8) : 1;
+  const sur = modo === "explica" ? at(M.adelante - 0.2, 0.7) : 1;
+  const abre = modo === "explica" ? at(M.alberti - 0.2, 1.0) : 1;
+
+  const P_ARR = { x: lerp(lerp(390, 110, separa), 540, abre), w: lerp(300, 230, abre) };
+  const P_ABA_x = enfr > 0 && separa < 1 && modo === "explica" && abs < s(M.adelante - 0.2) ? 390 : lerp(650, 800, abre);
+  const P_ABA = { x: P_ABA_x, w: abs < s(M.adelante - 0.2) && modo === "explica" ? 300 : lerp(300, 230, abre) };
+  const crushed = aprieta > 0.5 && modo === "explica" && abs < s(M.separaron);
+  const cierraPS = modo === "cerradas" ? at(M.pasco_l11, 0.4) : modo === "teoria" ? at(M.cerrando, 0.4) : 0;
+  const cierraAN = modo === "cerradas" ? at(M.alberti_l11, 0.4) : modo === "teoria" ? at(M.cerrando + 0.2, 0.4) : 0;
+
+  const andenes: AndenE[] = [];
+  if (modo === "explica" && abs < s(M.separaron + 0.4)) {
+    andenes.push({ id: "a", nombre: abs >= s(M.lado - 0.2) ? "ANDÉN →" : "ANDÉN", x: P_ARR.x, w: P_ARR.w, arriba: true, o: enfr });
+    andenes.push({ id: "b", nombre: crushed ? "✗ NO ENTRA" : abs >= s(M.lado - 0.2) ? "← ANDÉN" : "ANDÉN", x: 390, w: 300, arriba: false, o: enfr * (1 - separa), color: crushed ? ROJO : undefined });
+  } else {
+    andenes.push({ id: "p", nombre: "PASCO", x: P_ARR.x, w: P_ARR.w, arriba: true, o: 1, resalte: modo === "explica" && abs >= s(M.primero) && abs < s(M.adelante) });
+  }
+  if (modo !== "explica" || abs >= s(M.adelante - 0.2)) {
+    andenes.push({ id: "ps", nombre: "PASCO SUR", x: P_ABA.x, w: P_ABA.w, arriba: false, o: sur, resalte: (modo === "explica" && abs >= s(M.sur - 0.2) && abs < s(M.partida)) || (modo === "teoria" && abs < s(M.cerrando)), cerrado: cierraPS });
+  }
+  if (abre > 0) {
+    andenes.push({ id: "an", nombre: "ALBERTI NORTE", x: lerp(-260, 30, abre), w: 230, arriba: true, o: abre, cerrado: cierraAN });
+    andenes.push({ id: "al", nombre: "ALBERTI", x: lerp(-30, 280, abre), w: 230, arriba: false, o: abre });
+  }
+
+  // trenes
+  const trenes: React.ReactNode[] = [];
+  if (modo === "explica" && abs >= s(M.plaza - 0.3) && abs < s(M.adelante + 0.5)) {
+    const v = viaje(abs, M.plaza - 0.3, M.adelante + 0.5, -150, 1250, [P_ARR.x + P_ARR.w / 2]);
+    trenes.push(<Tren key="t1" x={v.x} y={VIA_ARR} frena={v.parado} etiqueta="PARA" />);
+  }
+  if (modo === "explica" && abs >= s(M.primera - 0.3) && abs < s(M.partida + 0.6)) {
+    const v = viaje(abs, M.primera - 0.3, M.partida + 0.6, 1250, -150, [P_ABA.x + P_ABA.w / 2]);
+    trenes.push(<Tren key="t2" x={v.x} y={VIA_ABA} frena={v.parado} etiqueta="PARA" />);
+  }
+  if (modo === "teoria" && abs >= s(M.frenaba - 0.4) && abs < s(M.cerrando - 0.1)) {
+    const v = viaje(abs, M.frenaba - 0.4, M.cerrando - 0.1, 1250, -150, [915, 395]);
+    trenes.push(<Tren key="t3" x={v.x} y={VIA_ABA} frena={v.parado} />);
+  }
+  if (modo === "teoria" && abs >= s(M.cerrando + 0.5)) {
+    const v = viaje(abs, M.cerrando + 0.5, M.rápido + 1.2, 1250, -150, [395]);
+    trenes.push(<Tren key="t4" x={v.x} y={VIA_ABA} frena={v.parado} etiqueta="PARA" />);
+  }
+
+  const muroArr = lerp(540, 572, aprieta);
+  const muroAba = lerp(1000, 900, aprieta);
+  const tembl = crushed ? (random(`cr${f}`) - 0.5) * 8 : 0;
   return (
-    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-      <ellipse cx={x} cy={y} rx={rx * k * p} ry={ry * k * p} fill="none" stroke={color} strokeWidth={10} style={{ filter: `drop-shadow(0 0 14px ${color})` }} />
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, opacity: aparece }}>
+      <defs>
+        <pattern id="rayas" width={18} height={18} patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width={18} height={18} fill="#3a1d22" />
+          <rect width={7} height={18} fill="#7a2a36" />
+        </pattern>
+      </defs>
+      <rect x={20} y={420} width={1040} height={760} rx={30} fill="rgba(8,10,16,.9)" stroke="rgba(63,195,232,.4)" strokeWidth={3} />
+      {/* la avenida angosta: paredes del túnel que aprietan */}
+      {muros > 0 && (
+        <g opacity={muros}>
+          <rect x={20} y={muroArr - 60} width={1040} height={60} fill="#4a4540" />
+          <rect x={20} y={muroAba} width={1040} height={60} fill="#4a4540" />
+          <text x={540} y={muroArr - 18} textAnchor="middle" fontFamily="Reel Anton" fontSize={34} fill="#e8e2d0" letterSpacing={3}>▼ AV. RIVADAVIA, MUY ANGOSTA ▼</text>
+          <text x={540} y={muroAba + 42} textAnchor="middle" fontFamily="Reel Anton" fontSize={34} fill="#e8e2d0" letterSpacing={3}>▲ NO HAY MÁS ESPACIO ▲</text>
+        </g>
+      )}
+      {/* vías */}
+      {[VIA_ARR, VIA_ABA].map((y) => (
+        <g key={y}>
+          <rect x={20} y={y - 26} width={1040} height={52} fill="#14161b" />
+          <line x1={20} y1={y - 14} x2={1060} y2={y - 14} stroke="#8a8a8a" strokeWidth={5} />
+          <line x1={20} y1={y + 14} x2={1060} y2={y + 14} stroke="#8a8a8a" strokeWidth={5} />
+        </g>
+      ))}
+      {/* sentidos */}
+      {(modo !== "explica" || abs >= s(M.plaza - 0.2)) && <text x={1040} y={505} textAnchor="end" fontFamily="Reel Anton" fontSize={36} fill="#3fc3e8">HACIA PLAZA DE MAYO →</text>}
+      {(modo !== "explica" || abs >= s(M.primera - 0.2)) && <text x={40} y={1140} textAnchor="start" fontFamily="Reel Anton" fontSize={36} fill="#3fc3e8">← HACIA PRIMERA JUNTA</text>}
+      {/* andenes */}
+      {andenes.map((a) => {
+        if (a.o <= 0) return null;
+        const y = a.arriba ? VIA_ARR - 30 - ALTO_AND : VIA_ABA + 30;
+        const c = a.cerrado ?? 0;
+        const dx = a.color === ROJO ? tembl : 0;
+        return (
+          <g key={a.id} opacity={a.o} transform={`translate(${dx}, 0)`}>
+            <rect x={a.x} y={y} width={a.w} height={ALTO_AND} rx={10} fill={c > 0.5 ? "url(#rayas)" : a.color ?? "#e6dfcc"} stroke={a.resalte ? ORO : c > 0.5 ? ROJO : "#fff"} strokeWidth={a.resalte ? 9 : 4} style={a.resalte ? { filter: "drop-shadow(0 0 16px #ffc857)" } : undefined} />
+            <text x={a.x + a.w / 2} y={y + ALTO_AND / 2 + 15} textAnchor="middle" fontFamily="Reel Anton" fontSize={a.w < 250 ? (a.nombre.length > 10 ? 33 : 40) : 46} fill={c > 0.5 || a.color === ROJO ? "#fff" : "#1d1610"} letterSpacing={1}>
+              {c > 0.5 ? "CERRADA" : a.nombre}
+            </text>
+            {c > 0.5 && <text x={a.x + a.w / 2} y={a.arriba ? y - 14 : y + ALTO_AND + 38} textAnchor="middle" fontFamily="Reel Anton" fontSize={32} fill={ROJO}>{a.nombre}</text>}
+          </g>
+        );
+      })}
+      {/* flechas "enfrentados" */}
+      {modo === "explica" && abs >= s(M.lado - 0.2) && abs < s(M.angosta - 0.1) && (
+        <text x={540} y={VIA_ARR + 88} textAnchor="middle" fontFamily="Reel Anton" fontSize={56} fill={ORO}>⇅ ENFRENTADOS</text>
+      )}
+      {/* corridos: guía punteada entre los dos andenes de Pasco */}
+      {modo === "explica" && abs >= s(M.adelante + 0.3) && abs < s(M.alberti - 0.2) && (
+        <g opacity={at(M.adelante + 0.3)}>
+          <line x1={P_ARR.x + P_ARR.w} y1={VIA_ARR - 30 - ALTO_AND} x2={P_ARR.x + P_ARR.w} y2={VIA_ABA + 30 + ALTO_AND} stroke={ORO} strokeWidth={4} strokeDasharray="10 10" />
+          <line x1={P_ABA.x} y1={VIA_ARR - 30 - ALTO_AND} x2={P_ABA.x} y2={VIA_ABA + 30 + ALTO_AND} stroke={ORO} strokeWidth={4} strokeDasharray="10 10" />
+          <text x={(P_ARR.x + P_ARR.w + P_ABA.x) / 2} y={VIA_ARR + 82} textAnchor="middle" fontFamily="Reel Anton" fontSize={36} fill={ORO}>CORRIDOS</text>
+        </g>
+      )}
+      {/* distancia: menos de 200 m */}
+      {modo === "teoria" && abs >= s(M["200"] - 0.2) && (
+        <g opacity={at(M["200"] - 0.2)}>
+          <line x1={395} y1={VIA_ABA + 185} x2={915} y2={VIA_ABA + 185} stroke={ORO} strokeWidth={5} />
+          <line x1={395} y1={VIA_ABA + 165} x2={395} y2={VIA_ABA + 205} stroke={ORO} strokeWidth={5} />
+          <line x1={915} y1={VIA_ABA + 165} x2={915} y2={VIA_ABA + 205} stroke={ORO} strokeWidth={5} />
+          <text x={655} y={VIA_ABA + 245} textAnchor="middle" fontFamily="Reel Anton" fontSize={44} fill={ORO}>MENOS DE 200 M</text>
+        </g>
+      )}
+      {trenes}
     </svg>
   );
 };
 
-const Mapa: React.FC = () => {
+/** Texto del paso actual, arriba del esquema. */
+const PASOS_ESQ: [string, () => number, string][] = [
+  ["1", () => M.casi - 0.2, "EN CASI TODAS: ANDENES ENFRENTADOS"],
+  ["2", () => M.angosta - 0.2, "EN PASCO NO HABÍA LUGAR"],
+  ["3", () => M.separaron - 0.2, "UN ANDÉN HACIA PLAZA DE MAYO"],
+  ["4", () => M.adelante - 0.2, "MÁS ADELANTE, EL OTRO: PASCO SUR"],
+  ["5", () => M.partida - 0.2, "DOS ESTACIONES, UNA POR SENTIDO"],
+];
+const PasoEsquema: React.FC = () => {
+  const abs = useAbs();
+  let i = -1;
+  PASOS_ESQ.forEach(([, t], k) => { if (abs >= s(t())) i = k; });
+  const intro = abs < s(M.casi - 0.2);
+  const desde = i >= 0 ? s(PASOS_ESQ[i][1]()) : s(ESC.esquema.inicio);
+  const { fps } = useVideoConfig();
+  const p = spring({ frame: abs - desde, fps, config: { damping: 13, stiffness: 200 } });
+  if (intro) {
+    return (
+      <div style={{ position: "absolute", left: 0, top: 640, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 110, lineHeight: 1.1, color: "white", textShadow: contorno(6), transform: `scale(${0.8 + 0.2 * p})`, opacity: Math.min(1, p * 1.5) }}>
+        ¿CÓMO ERA<br /><span style={{ background: MAGENTA, borderRadius: 14, padding: "0 18px" }}>LA ESTACIÓN?</span>
+      </div>
+    );
+  }
+  const [n, , texto] = PASOS_ESQ[i];
+  return (
+    <div style={{ position: "absolute", left: 0, top: 300, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", gap: 10, transform: `scale(${0.85 + 0.15 * p})`, opacity: Math.min(1, p * 1.5) }}>
+      <div style={{ display: "flex", gap: 12 }}>
+        {PASOS_ESQ.map(([k], j) => <div key={k} style={{ width: 60, height: 12, borderRadius: 6, background: j <= i ? ORO : "rgba(255,255,255,.3)" }} />)}
+      </div>
+      <div style={{ fontFamily: TITULO, fontSize: 52, color: "#111", background: ORO, borderRadius: 14, padding: "8px 24px 4px", boxShadow: "0 0 0 4px #000", whiteSpace: "nowrap" }}>
+        PASO {n} · {texto}
+      </div>
+    </div>
+  );
+};
+
+const EsquemaEsc: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #16202a, #030405)" }}>
+    <Esquema modo="explica" />
+    <PasoEsquema />
+    <Fundido entrada={10} />
+  </AbsoluteFill>
+);
+
+const Cerradas: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #2a1218, #030405)" }}>
+    <Esquema modo="cerradas" />
+    <Chip en={M.cierran - 0.1} x={540} y={320} fondo={ROJO} tam={60}>AÑOS 50: CIERRAN DOS ANDENES</Chip>
+    <Fundido entrada={10} />
+  </AbsoluteFill>
+);
+
+const Teoria: React.FC = () => {
+  const abs = useAbs();
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #16202a, #030405)" }}>
+      <Esquema modo="teoria" />
+      <Chip en={M.probable - 0.1} hasta={M.cerrando - 0.2} x={540} y={320} fondo="rgba(10,12,18,.92)" tam={54}>EL TREN <span style={{ color: ROJO }}>FRENA</span> Y <span style={{ color: VERDE }}>ARRANCA</span> TODO EL TIEMPO</Chip>
+      {abs >= s(M.cerrando - 0.2) && <Chip en={M.rápido - 0.1} x={540} y={320} fondo={ORO} tam={64}><span style={{ color: "#111" }}>⚡ CERRANDO DOS: VIAJE MÁS RÁPIDO</span></Chip>}
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+const Inicio: React.FC = () => {
   const abs = useAbs();
   const n = useEntrada(M["1913"] - 0.1, { damping: 11, stiffness: 200 });
-  const sale1913 = interpolate(abs, [s(M.primer + 1.4), s(M.primer + 1.8)], [1, 0], clamp);
-  // el mapa no se mueve mucho para poder señalar sobre él
+  void abs;
   return (
     <AbsoluteFill>
-      <Foto src="imagenes/3-mapa.jpg" inicio={ESC.mapa.inicio} escala={[1.0, 1.0]} origen="50% 50%" y={[40, 40]} filtro={abs < s(M.angosta - 0.3) ? "brightness(.45) blur(3px)" : "brightness(.9)"} />
-      {n > 0 && sale1913 > 0 && (
-        <div style={{ position: "absolute", left: 0, top: 560, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 320, color: "#f6e7c4", letterSpacing: 10, transform: `scale(${1.6 - 0.6 * n})`, opacity: Math.min(1, n) * sale1913, textShadow: "0 14px 50px rgba(0,0,0,.8)" }}>1913</div>
+      <Foto src="imagenes/3-mapa.jpg" inicio={ESC.inicio.inicio} escala={[1.15, 1.0]} origen="50% 50%" y={[40, 40]} filtro="brightness(.4) blur(4px) sepia(.4)" />
+      {n > 0 && (
+        <div style={{ position: "absolute", left: 0, top: 560, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 320, color: "#f6e7c4", letterSpacing: 10, transform: `scale(${1.6 - 0.6 * n})`, opacity: Math.min(1, n), textShadow: "0 14px 50px rgba(0,0,0,.8)" }}>1913</div>
       )}
-      <Chip en={M.primer - 0.1} hasta={M.primer + 1.6} x={540} y={960} fondo={ORO} tam={54}><span style={{ color: "#111" }}>🚇 EL PRIMER SUBTE DE LATINOAMÉRICA</span></Chip>
-      <Chip en={M.angosta - 0.1} hasta={M.enfrentados - 0.2} x={540} y={560} fondo="rgba(10,12,18,.92)" tam={52}>AV. RIVADAVIA: <span style={{ color: ROJO }}>MUY ANGOSTA</span></Chip>
-      <Chip en={M.enfrentados - 0.05} hasta={M.separadas - 0.2} x={540} y={560} fondo={ROJO} tam={52}>✗ NO ENTRAN DOS ANDENES ENFRENTADOS</Chip>
-      <Chip en={M.separadas - 0.05} x={540} y={560} fondo={MAGENTA} tam={56}>⇄ UNA ESTACIÓN POR SENTIDO</Chip>
-      <Anillo en={M.sur - 0.1} x={310} y={980} rx={175} ry={115} />
-      <Fundido entrada={10} />
-    </AbsoluteFill>
-  );
-};
-
-// ---------------------------------------------------------------- 3. el cierre
-const Cierre: React.FC = () => {
-  return (
-    <AbsoluteFill>
-      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.cierre.inicio} escala={[1.12, 1.35]} origen="55% 45%" filtro={`${FRIO} brightness(.85)`} />
-      <Sello en={M.cierra} hasta={M.alberti - 0.1} texto="CERRADA" x={540} y={620} rot={-8} tam={170} />
-      <Chip en={M.alberti - 0.05} hasta={M.oficial - 0.2} x={540} y={600} fondo="rgba(10,12,18,.92)" tam={56}>Y TAMBIÉN <span style={{ color: ROJO }}>ALBERTI NORTE</span></Chip>
-      <Sello en={M.oficial} hasta={M.fecha - 0.2} texto={<>SIN EXPLICACIÓN<br />OFICIAL</>} x={540} y={650} rot={-5} tam={96} />
-      <Ficha en={M.fecha - 0.05} x={170} y={480} ancho={740} rot={-2} tam={60} lineas={["FECHA DE CIERRE", "¿1951?   ¿1953?"]} />
-      <Fundido entrada={10} />
-    </AbsoluteFill>
-  );
-};
-
-// ---------------------------------------------------------------- 4. teoría: los frenos
-const Teoria: React.FC = () => {
-  const f = useCurrentFrame();
-  const abs = useAbs();
-  const frena = abs >= s(M.frenaba - 0.1) && abs < s(M.cerrándolas - 0.1);
-  const palabra = ["FRENA", "ARRANCA"][Math.floor((abs - s(M.frenaba)) / 12) % 2];
-  return (
-    <AbsoluteFill>
-      <Foto src="imagenes/3-mapa.jpg" inicio={ESC.teoria.inicio} escala={[1.05, 1.35]} origen="27% 55%" y={[40, 0]} filtro="brightness(.75)" />
-      <Chip en={M.probable - 0.1} x={540} y={560} fondo="rgba(10,12,18,.92)" tam={54}>MENOS DE <span style={{ color: ORO }}>200 METROS</span> ENTRE ESTACIONES</Chip>
-      {frena && (
-        <div style={{ position: "absolute", left: 0, top: 640, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 130, color: palabra === "FRENA" ? ROJO : VERDE, textShadow: contorno(6), transform: `scale(${1 + 0.06 * Math.sin(f / 2)})` }}>
-          {palabra}
-        </div>
-      )}
-      <Sello en={M.cerrándolas} hasta={M.rápido - 0.15} texto="✗ ✗ CERRADAS" x={540} y={700} rot={-6} tam={120} />
-      <Chip en={M.rápido - 0.1} x={540} y={680} fondo={ORO} tam={68}><span style={{ color: "#111" }}>⚡ VIAJE MÁS RÁPIDO</span></Chip>
+      <Chip en={M.primer - 0.1} x={540} y={960} fondo={ORO} tam={54}><span style={{ color: "#111" }}>🚇 EL PRIMER SUBTE DE LATINOAMÉRICA</span></Chip>
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
@@ -400,11 +575,12 @@ const Fuego: React.FC = () => {
       <AbsoluteFill style={{ background: "#ff5a1a", mixBlendMode: "color", opacity: 0.35 * fuego }} />
       <Brasas intensidad={fuego} />
       <Chip en={M["15"] - 0.1} hasta={M.casa - 0.2} x={540} y={330} fondo={ROJO} tam={58}>🔥 15 DE ABRIL DE 1953</Chip>
-      <Chip en={M.casa - 0.1} hasta={M.meses - 0.2} x={540} y={330} fondo="rgba(10,12,18,.92)" tam={52}>↑ ARRIBA: LA CASA DEL PUEBLO</Chip>
-      <Sello en={M.ardió} hasta={M.meses - 0.2} texto="EN LLAMAS" x={540} y={680} rot={-7} tam={150} color={ORO} />
-      <Chip en={M.meses - 0.05} hasta={M.apagó - 0.1} x={540} y={680} fondo="rgba(10,12,18,.92)" tam={58}>POCOS MESES DESPUÉS…</Chip>
+      <Chip en={M.casa - 0.1} hasta={M["1953_l15"] - 0.4} x={540} y={330} fondo="rgba(10,12,18,.92)" tam={52}>↑ ARRIBA: LA CASA DEL PUEBLO</Chip>
+      <Sello en={M.ardió} hasta={M["1953_l15"] - 0.4} texto="EN LLAMAS" x={540} y={680} rot={-7} tam={150} color={ORO} />
+      <Chip en={M["1953_l15"] - 0.3} hasta={M.apagó - 0.1} x={540} y={680} fondo="rgba(10,12,18,.92)" tam={56}>SI CERRÓ EN 1953: MESES DESPUÉS</Chip>
       <Apagon en={M.apagó} cuadros={12} queda={0.82} />
-      <Sello en={M.apagó + 0.3} texto={<>SE APAGÓ<br />PARA SIEMPRE</>} x={540} y={720} rot={-5} tam={110} />
+      <Sello en={M.apagó + 0.3} hasta={M.casualidad - 0.15} texto={<>SE APAGÓ</>} x={540} y={720} rot={-5} tam={130} />
+      <Sello en={M.casualidad} texto={<>¿CASUALIDAD?</>} x={540} y={720} rot={-5} tam={140} color={ORO} />
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
@@ -486,8 +662,8 @@ const Ventanilla: React.FC = () => {
   return (
     <AbsoluteFill style={{ transform: `translateY(${vaiven}px)` }}>
       <Foto src="imagenes/5-ventanilla.jpg" inicio={ESC.ventanilla.inicio} escala={[1.25, 1.1]} origen="50% 40%" x={[90, -60]} filtro={FRIO} />
-      <Chip en={M.primera - 0.1} x={540} y={330} fondo="#3fc3e8" tam={56}>🚇 HACIA PRIMERA JUNTA</Chip>
-      <Chip en={M.primera + 0.9} x={540} y={1110} fondo="rgba(10,12,18,.92)" tam={52}>ENTRE CONGRESO Y ALBERTI</Chip>
+      <Chip en={M.primera_l21 - 0.1} x={540} y={330} fondo="#3fc3e8" tam={56}>🚇 HACIA PRIMERA JUNTA</Chip>
+      <Chip en={M.primera_l21 + 0.9} x={540} y={1110} fondo="rgba(10,12,18,.92)" tam={52}>ENTRE CONGRESO Y ALBERTI</Chip>
       <Sello en={M.aparece} texto="👀 PASCO SUR" x={540} y={640} rot={-6} tam={120} color={ORO} />
       <Glitch en={M.aparece} src="imagenes/5-ventanilla.jpg" dur={8} />
       <Fundido entrada={10} />
@@ -605,16 +781,17 @@ const Outro: React.FC = () => {
 
 // ---------------------------------------------------------------- marco fijo
 const CAPITULOS: Record<string, string> = {
-  gancho: "LÍNEA A · BUENOS AIRES", mapa: "1913 · DOS ESTACIONES EN UNA", cierre: "EL CIERRE", teoria: "LA EXPLICACIÓN SIMPLE",
-  fuego: "EL DATO INQUIETANTE", adentro: "LO QUE QUEDÓ ADENTRO", leyendas: "LA LEYENDA DE LA NOVIA", cruz: "LA CRUZ BLANCA",
-  ventanilla: "CÓMO VERLA", final: "HOY",
+  gancho: "LÍNEA A · BUENOS AIRES", inicio: "1913", esquema: "CÓMO ERA LA ESTACIÓN", cerradas: "EL CIERRE", cierre: "EL CIERRE",
+  teoria: "LA EXPLICACIÓN SIMPLE", fuego: "EL DATO INQUIETANTE", adentro: "LO QUE QUEDÓ ADENTRO", leyendas: "LA LEYENDA DE LA NOVIA",
+  cruz: "LA CRUZ BLANCA", ventanilla: "CÓMO VERLA", final: "HOY",
 };
 /** Qué tan seguro es lo que se cuenta en cada escena. */
+const OK: [string, string, string] = ["✓ COMPROBADO", VERDE, "#06210f"];
+const LEY: [string, string, string] = ["👻 LEYENDA · SIN PRUEBAS", VIOLETA, "white"];
 const CERTEZA: Record<string, [string, string, string] | undefined> = {
-  mapa: ["✓ COMPROBADO", VERDE, "#06210f"], cierre: ["✓ COMPROBADO · LA CAUSA NO", VERDE, "#06210f"],
+  inicio: OK, esquema: OK, cerradas: OK, cierre: ["✓ COMPROBADO · LA CAUSA NO", VERDE, "#06210f"],
   teoria: ["? TEORÍA · LA MÁS PROBABLE", ORO, "#111"], fuego: ["✓ EL INCENDIO ES REAL · ¿LA RELACIÓN? NO PROBADA", ORO, "#111"],
-  adentro: ["✓ COMPROBADO", VERDE, "#06210f"], leyendas: ["👻 LEYENDA · SIN PRUEBAS", VIOLETA, "white"], cruz: ["👻 LEYENDA · SIN PRUEBAS", VIOLETA, "white"],
-  ventanilla: ["✓ COMPROBADO", VERDE, "#06210f"], final: ["✓ COMPROBADO", VERDE, "#06210f"],
+  adentro: OK, leyendas: LEY, cruz: LEY, ventanilla: OK, final: OK,
 };
 const Etiqueta: React.FC = () => {
   const f = useCurrentFrame();
@@ -675,7 +852,7 @@ const Destellos: React.FC = () => {
   return <AbsoluteFill style={{ background: "#fff", opacity: o, mixBlendMode: "screen" }} />;
 };
 
-const ESCENAS: Record<string, React.FC> = { gancho: Gancho, mapa: Mapa, cierre: Cierre, teoria: Teoria, fuego: Fuego, adentro: Adentro, leyendas: Leyendas, cruz: CruzBlanca, ventanilla: Ventanilla, final: Final };
+const ESCENAS: Record<string, React.FC> = { gancho: Gancho, inicio: Inicio, esquema: EsquemaEsc, cerradas: Cerradas, cierre: Cierre, teoria: Teoria, fuego: Fuego, adentro: Adentro, leyendas: Leyendas, cruz: CruzBlanca, ventanilla: Ventanilla, final: Final };
 
 export const Reel: React.FC = () => {
   useFuentes();

@@ -1,16 +1,23 @@
 l1|En el subte de Buenos Aires hay una estación donde ningún tren para hace más de setenta años.
 l2|Las luces, a veces, están prendidas. Pero no hay nadie. O eso parece.
 l3|Se llama Pasco Sur. Esta es su historia. Y la de su fantasma.
-l4|Mil novecientos trece. Se inaugura la línea A, el primer subte de Latinoamérica.
-l5|En Pasco, la avenida Rivadavia es tan angosta que no entran dos andenes enfrentados. Entonces hacen dos estaciones separadas, una para cada sentido. Una de ellas es Pasco Sur.
-l6|A comienzos de los años cincuenta, Pasco Sur se cierra. Y también Alberti Norte, la de al lado. Nadie da una explicación oficial.
-l7|Ni siquiera la fecha es segura. Algunos registros dicen mil novecientos cincuenta y uno. Otros, mil novecientos cincuenta y tres.
-l8|Lo más probable es algo simple. Las estaciones estaban tan cerca, que el tren frenaba todo el tiempo. Cerrándolas, el viaje era más rápido.
-l9|Pero hay un dato inquietante. La noche del quince de abril de mil novecientos cincuenta y tres, el edificio de arriba, la Casa del Pueblo, ardió en llamas. Pocos meses después, la estación se apagó para siempre.
-l10|Desde entonces, quedó casi intacta. Siguen ahí los azulejos, las boleterías, los molinetes y los carteles de mil novecientos trece. Y las escaleras a la calle, tapiadas.
-l11|En un lugar así, nacieron las leyendas.
-l12|La más famosa es la de una novia. Dicen que la dejaron plantada, y que, desesperada, se tiró a las vías, en Pasco.
-l13|También hablan de una misteriosa cruz blanca, en el túnel, cerca de la estación.
-l14|Ojo: son leyendas. No hay ninguna prueba. Pero la estación es real. Y la podés ver.
-l15|Si viajás hacia Primera Junta, entre Congreso y Alberti, mirá por la ventanilla. Por unos segundos, aparece Pasco Sur.
-l16|Hoy es Monumento Histórico Nacional, y hay un proyecto para convertirla en museo. Pero por ahora, sigue ahí. A oscuras. Esperando. La próxima vez que pases, mirá bien.
+l4|Mil novecientos trece. Se inaugura la línea A. Es el primer subte de Latinoamérica.
+l5|Para entender el misterio, primero hay que ver cómo era la estación.
+l6|En casi todas las estaciones, los dos andenes están enfrentados. Uno de cada lado de las vías.
+l7|Pero en Pasco, la avenida Rivadavia es muy angosta. No había lugar para poner los dos andenes, uno frente al otro.
+l8|Entonces los separaron. Primero, un andén para los trenes que van hacia Plaza de Mayo.
+l9|Y un poco más adelante, el otro andén, para los trenes que van hacia Primera Junta. Ese andén es Pasco Sur.
+l10|Así, Pasco quedó partida en dos estaciones, una para cada sentido. En Alberti, la estación de al lado, hicieron lo mismo.
+l11|A comienzos de los años cincuenta, cierran dos de esos andenes. Pasco Sur, y Alberti Norte.
+l12|Nadie da una explicación oficial. Ni siquiera la fecha es segura. Algunos registros dicen mil novecientos cincuenta y uno. Otros, mil novecientos cincuenta y tres.
+l13|La explicación más probable es simple. Las estaciones estaban muy cerca, a menos de doscientos metros. El tren frenaba y arrancaba todo el tiempo. Cerrando dos andenes, el viaje era más rápido.
+l14|Pero hay un dato inquietante. La noche del quince de abril de mil novecientos cincuenta y tres, el edificio de arriba, la Casa del Pueblo, ardió en llamas.
+l15|Si el cierre fue en mil novecientos cincuenta y tres, la estación se apagó pocos meses después. ¿Casualidad? Nadie lo sabe.
+l16|Desde entonces, Pasco Sur quedó casi intacta. Siguen ahí los azulejos, las boleterías, los molinetes, y los carteles de mil novecientos trece. Las escaleras a la calle están tapiadas.
+l17|Y en un lugar así, nacieron las leyendas.
+l18|La más famosa es la de una novia. Dicen que la dejaron plantada. Y que, desesperada, se tiró a las vías, en Pasco.
+l19|También hablan de una misteriosa cruz blanca, en el túnel, cerca de la estación.
+l20|Ojo: son leyendas. No hay ninguna prueba. Pero la estación es real. Y la podés ver.
+l21|Si viajás hacia Primera Junta, entre Congreso y Alberti, mirá por la ventanilla. Por unos segundos, aparece Pasco Sur.
+l22|Hoy es Monumento Histórico Nacional, y hay un proyecto para convertirla en museo. Pero por ahora, sigue ahí. A oscuras. Esperando.
+l23|La próxima vez que pases, mirá bien.
