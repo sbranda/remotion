@@ -348,7 +348,7 @@ const Insignia: React.FC<{ tam?: number }> = ({ tam = 110 }) => (
 // ---------------------------------------------------------------- 1. gancho: la estación que pasa por la ventanilla
 const Gancho: React.FC = () => {
   const abs = useAbs();
-  const x = pasoEstacion(abs, 0.3, 6.3);
+  const x = pasoEstacion(abs, 0.2, 11.8);
   const titulo = useEntrada(M.pasco2 - 0.1, { damping: 11, stiffness: 200 });
   return (
     <AbsoluteFill>
