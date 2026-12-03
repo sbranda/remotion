@@ -608,25 +608,153 @@ const Adentro: React.FC = () => {
   );
 };
 
-// ---------------------------------------------------------------- 7. la leyenda de la novia
-const Leyendas: React.FC = () => {
+// ---------------------------------------------------------------- 7. las leyendas urbanas
+const OSCURO_AZUL = <AbsoluteFill style={{ background: "#2a3a7a", mixBlendMode: "color", opacity: 0.35 }} />;
+const useParpadeo = () => {
+  const f = useCurrentFrame();
+  return random(`lp${Math.floor(f / 3)}`) > 0.88 ? 0.3 : 1;
+};
+
+const LeyendasIntro: React.FC = () => {
+  const parp = useParpadeo();
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.leyendas.inicio} escala={[1.1, 1.25]} origen="55% 50%" filtro={`${FRIO} brightness(${0.5 * parp})`} />
+      {OSCURO_AZUL}
+      <Sello en={M.leyendas} texto={<>👻 LEYENDAS<br />URBANAS</>} x={540} y={620} rot={-6} tam={130} color={VIOLETA} />
+      <Chip en={M.cuatro - 0.05} x={540} y={900} fondo="rgba(30,20,50,.92)" tam={60}>LAS 4 MÁS CONOCIDAS</Chip>
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+/** Obrero sentado en el borde del andén, de espaldas, con gorra. */
+const Obrero: React.FC<{ x: number; y: number; alto: number; opacidad: number; semilla: string }> = ({ x, y, alto, opacidad, semilla }) => {
+  const f = useCurrentFrame();
+  if (opacidad <= 0) return null;
+  const k = alto / 200;
+  const temb = (random(`${semilla}${Math.floor(f / 2)}`) - 0.5) * 4;
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+      <defs>
+        <filter id={`ob${semilla}`}><feGaussianBlur stdDeviation={Math.max(1.5, 2 * k)} /></filter>
+        <radialGradient id={`oa${semilla}`}><stop offset="0" stopColor="#cfd8ff" stopOpacity="0.4" /><stop offset="1" stopColor="#cfd8ff" stopOpacity="0" /></radialGradient>
+      </defs>
+      <g transform={`translate(${x + temb}, ${y}) scale(${k})`} opacity={opacidad}>
+        <ellipse cx={0} cy={-40} rx={110} ry={140} fill={`url(#oa${semilla})`} />
+        <g filter={`url(#ob${semilla})`} fill="#e3e8f8">
+          <path d="M-34 -150 Q 0 -175 34 -150 L 40 -138 L -40 -138 Z" />
+          <ellipse cx={0} cy={-128} rx={24} ry={26} />
+          <path d="M-46 -98 C -20 -110 20 -110 46 -98 L 52 -10 L -52 -10 Z" />
+          <path d="M-50 -12 L 50 -12 L 44 6 L -44 6 Z" />
+          <rect x={-40} y={4} width={22} height={70} rx={8} />
+          <rect x={18} y={4} width={22} height={70} rx={8} />
+        </g>
+      </g>
+    </svg>
+  );
+};
+
+const Obreros: React.FC = () => {
   const f = useCurrentFrame();
   const abs = useAbs();
   const { durationInFrames } = useVideoConfig();
-  const esc = escalaFoto(f, durationInFrames, [1.25, 1.55]);
-  // aparece frente a la reja y se va hacia las vías
-  const avance = interpolate(abs, [s(M.desesperada), s(M.vías)], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
-  const pos = enPantalla(lerp(0.5, 0.8, avance), 0.6, esc, 0.55, 0.5);
-  const op = interpolate(abs, [s(M.novia), s(M.novia + 0.9)], [0, 0.55], clamp) * interpolate(abs, [s(M.vías), s(M.vías) + 6], [1, 0], clamp);
-  const parp = random(`lp${Math.floor(f / 3)}`) > 0.88 ? 0.3 : 1;
+  const parp = useParpadeo();
+  const esc = escalaFoto(f, durationInFrames, [1.2, 1.35]);
+  const op = interpolate(abs, [s(M.sentados), s(M.sentados + 1.0)], [0, 0.6], clamp);
+  const a = enPantalla(0.6, 0.63, esc, 0.65, 0.6);
+  const b = enPantalla(0.72, 0.6, esc, 0.65, 0.6);
+  const apagado = abs >= s(M.apagan);
   return (
     <AbsoluteFill>
-      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.leyendas.inicio} escala={[1.25, 1.55]} origen="55% 50%" filtro={`${FRIO} brightness(${0.55 * parp}) hue-rotate(-15deg)`} />
-      <AbsoluteFill style={{ background: "#2a3a7a", mixBlendMode: "color", opacity: 0.35 }} />
-      <Novia x={pos.x} y={pos.y} alto={300 * esc} opacidad={op * parp} />
+      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.obreros.inicio} escala={[1.2, 1.35]} origen="65% 60%" filtro={`${FRIO} brightness(${(apagado ? 0.32 : 0.6) * parp}) sepia(.25)`} />
+      {OSCURO_AZUL}
+      <Apagon en={M.apagan} cuadros={10} queda={0} />
+      <Obrero x={a.x} y={a.y} alto={190 * esc} opacidad={op * parp} semilla="o1" />
+      <Obrero x={b.x} y={b.y} alto={175 * esc} opacidad={op * 0.85 * parp} semilla="o2" />
+      <Glitch en={M.sentados} src="imagenes/2-anden-reja.jpg" dur={10} />
+      <Sello en={M.uno - 0.1} hasta={M.derrumbe - 0.2} texto={<>LEYENDA 1<br />LOS OBREROS</>} x={540} y={640} rot={-6} tam={120} color={VIOLETA} />
+      <Chip en={M.derrumbe - 0.1} hasta={M.giuseppe - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={54}>“MURIERON EN UN DERRUMBE”</Chip>
+      <Chip en={M.giuseppe - 0.1} hasta={M.último - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={62}>GIUSEPPE Y LEONARDO</Chip>
+      <Chip en={M.último - 0.1} hasta={M.sentados - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={54}>🚇 DESPUÉS DEL ÚLTIMO TREN…</Chip>
+      <Chip en={M.sentados - 0.05} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={50}>“SENTADOS EN EL BORDE DEL ANDÉN”</Chip>
+      <Chip en={M.oscuridad} x={540} y={1110} fondo="rgba(0,0,0,.6)" tam={34}>SEGÚN EL LIBRO «BUENOS AIRES ES LEYENDA»</Chip>
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+const NoviaEsc: React.FC = () => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const { durationInFrames } = useVideoConfig();
+  const parp = useParpadeo();
+  const esc = escalaFoto(f, durationInFrames, [1.25, 1.55]);
+  // 1) aparece frente a la reja y se va hacia las vías; 2) vuelve, caminando por el túnel, y se pierde
+  const avance = interpolate(abs, [s(M.desesperada), s(M.vías)], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
+  const camina = interpolate(abs, [s(M.camina), s(M.evita)], [0, 1], clamp);
+  const segunda = abs >= s(M.camina - 0.3);
+  const pos = segunda ? enPantalla(lerp(0.7, 0.76, camina), lerp(0.66, 0.55, camina), esc, 0.55, 0.5) : enPantalla(lerp(0.5, 0.8, avance), 0.6, esc, 0.55, 0.5);
+  const alto = segunda ? lerp(260, 110, camina) * esc : 300 * esc;
+  const op = segunda
+    ? interpolate(abs, [s(M.camina - 0.3), s(M.camina + 0.8)], [0, 0.5], clamp) * interpolate(abs, [s(M.evita), s(M.evita + 0.8)], [1, 0], clamp)
+    : interpolate(abs, [s(M.novia), s(M.novia + 0.9)], [0, 0.55], clamp) * interpolate(abs, [s(M.vías), s(M.vías) + 6], [1, 0], clamp);
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.novia.inicio} escala={[1.25, 1.55]} origen="55% 50%" filtro={`${FRIO} brightness(${0.55 * parp}) hue-rotate(-15deg)`} />
+      {OSCURO_AZUL}
+      <Novia x={pos.x} y={pos.y} alto={alto} opacidad={op * parp} />
       <Glitch en={M.vías} src="imagenes/2-anden-reja.jpg" dur={14} />
-      <Sello en={M.leyendas} hasta={M.novia - 0.2} texto="👻 LEYENDAS" x={540} y={620} rot={-6} tam={140} color={VIOLETA} />
-      <Chip en={M.novia - 0.05} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={56}>“UNA NOVIA, PLANTADA…”</Chip>
+      <Sello en={M.dos - 0.1} hasta={M.altar - 0.4} texto={<>LEYENDA 2<br />LA NOVIA</>} x={540} y={640} rot={-6} tam={120} color={VIOLETA} />
+      <Chip en={M.altar - 0.1} hasta={M.camina - 0.3} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={50}>“PLANTADA EN EL ALTAR” · BALVANERA</Chip>
+      <Chip en={M.miserere - 0.2} hasta={M.trabajador - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={48}>TÚNEL: PLAZA MISERERE → ALBERTI NORTE</Chip>
+      <Chip en={M.trabajador - 0.1} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={52}>UN TRABAJADOR EVITA ESE TRAMO</Chip>
+      <Fundido entrada={10} />
+    </AbsoluteFill>
+  );
+};
+
+/** Hombre alto y pelado, de espaldas, caminando por las vías. */
+const HombreAlto: React.FC<{ x: number; y: number; alto: number; opacidad: number }> = ({ x, y, alto, opacidad }) => {
+  const f = useCurrentFrame();
+  if (opacidad <= 0) return null;
+  const k = alto / 320;
+  const paso = Math.sin(f / 5) * 14;
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+      <defs><filter id="hm"><feGaussianBlur stdDeviation={Math.max(1.2, 2 * k)} /></filter></defs>
+      <g transform={`translate(${x}, ${y}) scale(${k})`} opacity={opacidad} filter="url(#hm)" fill="#d9deec">
+        <ellipse cx={0} cy={-292} rx={22} ry={27} />
+        <rect x={-7} y={-268} width={14} height={14} />
+        <path d="M-34 -255 C -12 -262 12 -262 34 -255 L 30 -120 L -30 -120 Z" />
+        <path d="M-34 -250 L -44 -140" stroke="#d9deec" strokeWidth={13} strokeLinecap="round" transform={`rotate(${-paso * 0.4} -34 -250)`} />
+        <path d="M34 -250 L 44 -140" stroke="#d9deec" strokeWidth={13} strokeLinecap="round" transform={`rotate(${paso * 0.4} 34 -250)`} />
+        <path d="M-16 -122 L -20 0" stroke="#d9deec" strokeWidth={17} strokeLinecap="round" transform={`rotate(${paso * 0.5} -16 -122)`} />
+        <path d="M16 -122 L 20 0" stroke="#d9deec" strokeWidth={17} strokeLinecap="round" transform={`rotate(${-paso * 0.5} 16 -122)`} />
+      </g>
+    </svg>
+  );
+};
+
+const Hombre: React.FC = () => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const { durationInFrames } = useVideoConfig();
+  const parp = useParpadeo();
+  const esc = escalaFoto(f, durationInFrames, [1.9, 2.1]);
+  const camina = interpolate(abs, [s(M.hombre), s(M.desapareció)], [0, 1], clamp);
+  const pos = enPantalla(lerp(0.89, 0.875, camina), lerp(0.72, 0.56, camina), esc, 0.88, 0.58);
+  const op = interpolate(abs, [s(M.hombre - 0.2), s(M.hombre + 0.8)], [0, 0.55], clamp) * (abs >= s(M.desapareció) ? 0 : 1);
+  return (
+    <AbsoluteFill>
+      <Foto src="imagenes/2-anden-reja.jpg" inicio={ESC.hombre.inicio} escala={[1.9, 2.1]} origen="88% 58%" filtro={`${FRIO} brightness(${0.6 * parp})`} />
+      {OSCURO_AZUL}
+      <HombreAlto x={pos.x} y={pos.y} alto={lerp(380, 140, camina) * esc / 1.9} opacidad={op * parp} />
+      <Glitch en={M.desapareció} src="imagenes/2-anden-reja.jpg" dur={14} />
+      <Sello en={M.tres - 0.1} hasta={M.alto - 0.3} texto={<>LEYENDA 3<br />EL HOMBRE DE LAS VÍAS</>} x={540} y={640} rot={-6} tam={104} color={VIOLETA} />
+      <Chip en={M.alto - 0.1} hasta={M.siguió - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={54}>ALTO Y PELADO · ENTRE MISERERE Y CONGRESO</Chip>
+      <Chip en={M.siguió - 0.1} hasta={M.desapareció - 0.1} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={56}>UN EMPLEADO LO SIGUIÓ…</Chip>
+      <Sello en={M.desapareció} texto="DESAPARECIÓ" x={540} y={640} rot={-6} tam={130} color={VIOLETA} />
       <Fundido entrada={10} />
     </AbsoluteFill>
   );
@@ -646,8 +774,9 @@ const CruzBlanca: React.FC = () => {
       <Foto src="imagenes/4-cartel.jpg" inicio={ESC.cruz.inicio} escala={[1.7, 1.95]} origen="86% 52%" filtro={`${FRIO} brightness(${real ? 0.8 : 0.5})`} />
       <AbsoluteFill style={{ background: "#2a3a7a", mixBlendMode: "color", opacity: real ? 0.1 : 0.35 }} />
       <Cruz x={pos.x} y={pos.y} tam={360} opacidad={op} />
+      <Sello en={M.cuatro_l23 - 0.1} hasta={M.cruz - 0.3} texto={<>LEYENDA 4<br />LA CRUZ BLANCA</>} x={540} y={640} rot={-6} tam={116} color={VIOLETA} />
       <Chip en={M.cruz - 0.05} hasta={M.ojo - 0.2} x={540} y={330} fondo="rgba(30,20,50,.92)" tam={54}>“UNA CRUZ BLANCA EN EL TÚNEL”</Chip>
-      <Sello en={M.ojo} hasta={M.prueba - 0.15} texto="👻 SON LEYENDAS" x={540} y={640} rot={-6} tam={116} color={VIOLETA} />
+      <Sello en={M.ojo} hasta={M.prueba - 0.15} texto={<>👻 SON TODAS<br />LEYENDAS</>} x={540} y={640} rot={-6} tam={110} color={VIOLETA} />
       <Sello en={M.prueba} hasta={M.real - 0.15} texto={<>SIN NINGUNA<br />PRUEBA</>} x={540} y={640} rot={5} tam={116} color={VIOLETA} />
       <Chip en={M.real - 0.05} x={540} y={640} fondo={VERDE} tam={62}><span style={{ color: "#06210f" }}>✓ PERO LA ESTACIÓN ES REAL</span></Chip>
       <Fundido entrada={10} />
@@ -662,8 +791,8 @@ const Ventanilla: React.FC = () => {
   return (
     <AbsoluteFill style={{ transform: `translateY(${vaiven}px)` }}>
       <Foto src="imagenes/5-ventanilla.jpg" inicio={ESC.ventanilla.inicio} escala={[1.25, 1.1]} origen="50% 40%" x={[90, -60]} filtro={FRIO} />
-      <Chip en={M.primera_l21 - 0.1} x={540} y={330} fondo="#3fc3e8" tam={56}>🚇 HACIA PRIMERA JUNTA</Chip>
-      <Chip en={M.primera_l21 + 0.9} x={540} y={1110} fondo="rgba(10,12,18,.92)" tam={52}>ENTRE CONGRESO Y ALBERTI</Chip>
+      <Chip en={M.primera_l25 - 0.1} x={540} y={330} fondo="#3fc3e8" tam={56}>🚇 HACIA PRIMERA JUNTA</Chip>
+      <Chip en={M.primera_l25 + 0.9} x={540} y={1110} fondo="rgba(10,12,18,.92)" tam={52}>ENTRE CONGRESO Y ALBERTI</Chip>
       <Sello en={M.aparece} texto="👀 PASCO SUR" x={540} y={640} rot={-6} tam={120} color={ORO} />
       <Glitch en={M.aparece} src="imagenes/5-ventanilla.jpg" dur={8} />
       <Fundido entrada={10} />
@@ -782,8 +911,8 @@ const Outro: React.FC = () => {
 // ---------------------------------------------------------------- marco fijo
 const CAPITULOS: Record<string, string> = {
   gancho: "LÍNEA A · BUENOS AIRES", inicio: "1913", esquema: "CÓMO ERA LA ESTACIÓN", cerradas: "EL CIERRE", cierre: "EL CIERRE",
-  teoria: "LA EXPLICACIÓN SIMPLE", fuego: "EL DATO INQUIETANTE", adentro: "LO QUE QUEDÓ ADENTRO", leyendas: "LA LEYENDA DE LA NOVIA",
-  cruz: "LA CRUZ BLANCA", ventanilla: "CÓMO VERLA", final: "HOY",
+  teoria: "LA EXPLICACIÓN SIMPLE", fuego: "EL DATO INQUIETANTE", adentro: "LO QUE QUEDÓ ADENTRO", leyendas: "LEYENDAS URBANAS", obreros: "LEYENDA 1 · LOS OBREROS", novia: "LEYENDA 2 · LA NOVIA", hombre: "LEYENDA 3 · EL HOMBRE DE LAS VÍAS",
+  cruz: "LEYENDA 4 · LA CRUZ BLANCA", ventanilla: "CÓMO VERLA", final: "HOY",
 };
 /** Qué tan seguro es lo que se cuenta en cada escena. */
 const OK: [string, string, string] = ["✓ COMPROBADO", VERDE, "#06210f"];
@@ -791,7 +920,7 @@ const LEY: [string, string, string] = ["👻 LEYENDA · SIN PRUEBAS", VIOLETA, "
 const CERTEZA: Record<string, [string, string, string] | undefined> = {
   inicio: OK, esquema: OK, cerradas: OK, cierre: ["✓ COMPROBADO · LA CAUSA NO", VERDE, "#06210f"],
   teoria: ["? TEORÍA · LA MÁS PROBABLE", ORO, "#111"], fuego: ["✓ EL INCENDIO ES REAL · ¿LA RELACIÓN? NO PROBADA", ORO, "#111"],
-  adentro: OK, leyendas: LEY, cruz: LEY, ventanilla: OK, final: OK,
+  adentro: OK, leyendas: LEY, obreros: LEY, novia: LEY, hombre: LEY, cruz: LEY, ventanilla: OK, final: OK,
 };
 const Etiqueta: React.FC = () => {
   const f = useCurrentFrame();
@@ -852,7 +981,7 @@ const Destellos: React.FC = () => {
   return <AbsoluteFill style={{ background: "#fff", opacity: o, mixBlendMode: "screen" }} />;
 };
 
-const ESCENAS: Record<string, React.FC> = { gancho: Gancho, inicio: Inicio, esquema: EsquemaEsc, cerradas: Cerradas, cierre: Cierre, teoria: Teoria, fuego: Fuego, adentro: Adentro, leyendas: Leyendas, cruz: CruzBlanca, ventanilla: Ventanilla, final: Final };
+const ESCENAS: Record<string, React.FC> = { gancho: Gancho, inicio: Inicio, esquema: EsquemaEsc, cerradas: Cerradas, cierre: Cierre, teoria: Teoria, fuego: Fuego, adentro: Adentro, leyendas: LeyendasIntro, obreros: Obreros, novia: NoviaEsc, hombre: Hombre, cruz: CruzBlanca, ventanilla: Ventanilla, final: Final };
 
 export const Reel: React.FC = () => {
   useFuentes();

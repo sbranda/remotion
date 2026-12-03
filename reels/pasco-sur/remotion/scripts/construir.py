@@ -24,7 +24,7 @@ FPS = 30
 _TTS = dict(l.split("|", 1) for l in (VOZ / "lineas.txt").read_text().strip().splitlines())
 _NUMEROS = [
     ("mil novecientos cincuenta y uno", "1951"), ("mil novecientos cincuenta y tres", "1953"),
-    ("mil novecientos trece", "1913"), ("setenta", "70"), ("quince", "15"), ("doscientos", "200"),
+    ("mil novecientos trece", "1913"), ("setenta", "70"), ("quince", "15"), ("doscientos", "200"), ("Yusepe", "Giuseppe"),
 ]
 
 
@@ -45,15 +45,18 @@ ESCENAS = [
     ("teoria", ["l13"], 0.6),
     ("fuego", ["l14", "l15"], 0.6),
     ("adentro", ["l16"], 0.6),
-    ("leyendas", ["l17", "l18"], 0.7),
-    ("cruz", ["l19", "l20"], 0.6),
-    ("ventanilla", ["l21"], 0.6),
-    ("final", ["l22", "l23"], 0.6),
+    ("leyendas", ["l17"], 0.7),
+    ("obreros", ["l18", "l19"], 0.6),
+    ("novia", ["l20", "l21"], 0.6),
+    ("hombre", ["l22"], 0.6),
+    ("cruz", ["l23", "l24"], 0.6),
+    ("ventanilla", ["l25"], 0.6),
+    ("final", ["l26", "l27"], 0.6),
 ]
 PAUSA = 0.85
-EXTRA = {"inicio": 0.6, "esquema": 1.2, "cerradas": 1.0, "cierre": 0.8, "teoria": 1.0, "fuego": 0.8, "adentro": 0.8, "leyendas": 0.6, "cruz": 0.4}
+EXTRA = {"inicio": 0.6, "esquema": 1.2, "cerradas": 1.0, "cierre": 0.8, "teoria": 1.0, "fuego": 0.8, "adentro": 0.8, "leyendas": 0.4, "obreros": 0.8, "novia": 0.8, "hombre": 0.8, "cruz": 0.4}
 COLA_FINAL = 2.8
-SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3, "15": 2, "200": 3}
+SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3, "15": 2, "200": 3, "giuseppe": 3}
 
 
 def dur(wav):
@@ -157,17 +160,21 @@ CLAVES = {
     "l13": ["probable", "cerca", "200", "frenaba", "cerrando", "rápido"],
     "l14": ["inquietante", "15", "casa", "ardió"], "l15": ["1953", "apagó", "casualidad", "sabe"],
     "l16": ["intacta", "azulejos", "boleterías", "molinetes", "carteles", "escaleras", "tapiadas"],
-    "l17": ["leyendas"], "l18": ["novia", "plantada", "desesperada", "vías"],
-    "l19": ["cruz", "túnel"], "l20": ["ojo", "prueba", "real", "podés"],
-    "l21": ["primera", "ventanilla", "segundos", "aparece"],
-    "l22": ["monumento", "museo", "oscuras", "esperando"], "l23": ["próxima", "bien"],
+    "l17": ["leyendas", "cuatro"],
+    "l18": ["uno", "obreros", "derrumbe", "giuseppe"], "l19": ["último", "apagan", "sentados", "oscuridad"],
+    "l20": ["dos", "novia", "altar", "balvanera", "desesperada", "vías"],
+    "l21": ["camina", "túnel", "miserere", "trabajador", "evita"],
+    "l22": ["tres", "hombre", "alto", "siguió", "curva", "desapareció"],
+    "l23": ["cuatro", "cruz"], "l24": ["ojo", "prueba", "real", "podés"],
+    "l25": ["primera", "ventanilla", "segundos", "aparece"],
+    "l26": ["monumento", "museo", "oscuras", "esperando"], "l27": ["próxima", "bien"],
 }
 M = {}
 for voz, claves in CLAVES.items():
     for c in claves:
         k = c if c not in M else f"{c}_{voz}"
         M[k] = marca(c, voz)
-golpes = [M[k] for k in ("70", "parece", "fantasma", "cierran", "oficial", "ardió", "casualidad", "tapiadas", "vías", "cruz", "prueba", "aparece", "bien")]
+golpes = [M[k] for k in ("70", "parece", "fantasma", "cierran", "oficial", "ardió", "casualidad", "tapiadas", "apagan", "vías", "desapareció", "cruz", "prueba", "aparece", "bien")]
 
 lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
@@ -306,7 +313,7 @@ def zumbido(t0, t1, vol=0.05):
 
 
 # colchón de terror: drones graves con segundas menores (disonancia)
-BASES = [[55, 58.3, 82.4], [65.4, 98, 130.8], [61.7, 92.5, 123.5], [49, 73.4, 77.8], [46.2, 49, 69.3], [55, 82.4, 87.3], [43.7, 46.2, 65.4],
+BASES = [[55, 58.3, 82.4], [65.4, 98, 130.8], [41.2, 43.7, 61.7], [46.2, 49, 69.3], [43.7, 46.2, 65.4], [61.7, 92.5, 123.5], [49, 73.4, 77.8], [46.2, 49, 69.3], [55, 82.4, 87.3], [43.7, 46.2, 65.4],
          [49, 51.9, 73.4], [41.2, 43.7, 61.7], [41.2, 43.7, 61.7, 65.4], [55, 58.3, 82.4], [41.2, 43.7, 61.7]]
 ACORDES = [(e["inicio"], BASES[i]) for i, e in enumerate(escenas)]
 colchon = np.zeros(n)
@@ -323,7 +330,7 @@ nivel *= np.clip((duracion - tt) / 1.4, 0, 1)
 out += (colchon * nivel)[:, None]
 
 tren(0.0, 6.0, 0.4, chirrido=True)
-tren(M["primera_l21"] - 0.6, 7.0, 0.42, chirrido=True)
+tren(M["primera_l25"] - 0.6, 7.0, 0.42, chirrido=True)
 tren(M["plaza"] - 0.2, 3.0, 0.2)
 tren(M["primera"] - 0.2, 3.0, 0.2)
 tren(M["frenaba"] - 0.4, 4.0, 0.2)
@@ -350,12 +357,12 @@ x = E["adentro"]["inicio"] + 0.3
 while x < duracion - 1:
     gota(x, 0.12 + 0.08 * rng.random())
     x += 1.0 + rng.random() * 1.8
-for k, dd, v in (("nadie", 2.6, 0.12), ("fantasma", 2.4, 0.14), ("novia", 3.0, 0.13), ("desesperada", 2.2, 0.12), ("cruz", 2.4, 0.12), ("bien", 2.6, 0.14)):
+for k, dd, v in (("nadie", 2.6, 0.12), ("fantasma", 2.4, 0.14), ("sentados", 2.6, 0.12), ("novia", 3.0, 0.13), ("camina", 2.6, 0.12), ("alto", 2.4, 0.12), ("cruz", 2.4, 0.12), ("bien", 2.6, 0.14)):
     susurro(M[k] - 0.3, dd, v)
 boom(0.0, 0.8)
 for g in golpes:
     boom(g, 0.5)
-for k in ("parece", "fantasma", "vías", "cruz", "aparece", "bien"):
+for k in ("parece", "fantasma", "apagan", "vías", "desapareció", "cruz", "aparece", "bien"):
     estocada(M[k], 0.2)
 for e in escenas[1:]:
     whoosh(e["inicio"] + 0.15, 0.9, 0.38)
