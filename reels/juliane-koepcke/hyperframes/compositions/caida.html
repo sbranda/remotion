@@ -1,0 +1,56 @@
+<template>
+  <style>
+
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #000; color: #fff; font-family: "Reel Fredoka", sans-serif; }
+.foto { position: absolute; left: -60px; top: -100px; width: 1200px; height: 2120px; }
+.foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.velo-sup { position: absolute; left: 0; top: 0; width: 1080px; height: 864px; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%); }
+.velo-inf { position: absolute; left: 0; bottom: 0; width: 1080px; height: 1000px; background: linear-gradient(0deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.45) 50%, rgba(0,0,0,0) 100%); }
+.negro { position: absolute; inset: 0; background: #000; }
+.tarjeta { position: absolute; left: 60px; top: 230px; width: 960px; background: rgba(14,20,30,.72); border-radius: 30px; border-left: 12px solid var(--c); padding: 30px 38px; box-shadow: 0 16px 40px rgba(0,0,0,.35); color: #fff; }
+.tag { display: inline-block; background: var(--c); font-size: 28px; font-weight: 700; letter-spacing: 2px; padding: 6px 16px; border-radius: 10px; line-height: 1.2; }
+.titulo { font-size: 54px; font-weight: 700; margin: 16px 0 8px; line-height: 1.1; }
+.cuerpo { font-size: 40px; font-weight: 500; line-height: 1.3; opacity: .95; }
+.cifra { font-size: 110px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+
+  </style>
+  <div id="root" data-composition-id="caida" data-width="1080" data-height="1920">
+    <div id="caida-foto" class="foto" style="opacity:1"><img id="caida-img" src="assets/imagenes/01-caida.jpg" alt="" /></div>
+    <div class="velo-sup"></div>
+    <div class="velo-inf"></div>
+    <div id="caida-intro" style="position:absolute; left:70px; top:560px; width:940px; text-align:center;">
+      <div style="font-size:34px; font-weight:700; letter-spacing:6px; color:#ffc857;">PERÚ · 24 DE DICIEMBRE DE 1971</div>
+      <div id="caida-intro-t" style="font-size:112px; font-weight:700; line-height:1.02; margin-top:24px; text-shadow:0 6px 30px rgba(0,0,0,.6);">La chica que cayó del cielo</div>
+    </div>
+    <div id="caida-alt" class="tarjeta" style="--c:#457b9d; ">
+      <span class="tag">ALTITUD</span>
+      <div class="titulo"><span id="caida-num" class="cifra">3.000</span> <span style="font-size:60px; color:#ffc857;">m</span></div>
+      <div class="cuerpo">Vuelo LANSA 508, de Lima a Pucallpa. 92 personas a bordo.</div>
+    </div>
+    <div id="caida-negro" class="negro" style="opacity:0"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 8.489;
+    tl.fromTo("#caida-foto", { scale: 1.18, x: 0, y: -60 }, { scale: 1.04, x: 0, y: 40, duration: D, ease: "power1.out" }, 0);
+    tl.fromTo("#caida-img", { rotation: -1.2 }, { rotation: 1.0, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#caida-intro", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0);
+    tl.fromTo("#caida-intro-t", { scale: 0.6 }, { scale: 1, duration: 0.7, ease: "back.out(1.6)" }, 0.1);
+    tl.to("#caida-intro", { opacity: 0, y: 40, duration: 0.35, ease: "power1.in" }, 2.9499999999999997);
+    tl.fromTo("#caida-alt", { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.55, ease: "back.out(1.4)" }, 3.300);
+    const alt = { v: 3000 };
+    const fmt = (n) => Math.round(n).toLocaleString("es-AR");
+    tl.fromTo(alt, { v: 3000 }, { v: 0, duration: D - 3.3 - 0.6, ease: "power2.in", onUpdate: () => {
+      document.querySelector("#caida-num").textContent = fmt(Math.max(0, Math.round(alt.v / 10) * 10));
+    } }, 3.3);
+    tl.to("#caida-num", { color: "#e63946", duration: 0.3 }, D - 1.6);
+    tl.to("#caida-negro", { opacity: 1, duration: 0.3, ease: "power2.in" }, D - 0.32);
+
+    window.__timelines["caida"] = tl;
+  </script>
+</template>
