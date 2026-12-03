@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "remotion studio",
-    "render": "remotion render PascoSur out/pasco-sur.mp4 --crf=18",
+    "render": "remotion render PascoSur out/pasco-sur-miedo.mp4 --crf=18",
     "construir": "python3 scripts/construir.py",
     "typecheck": "tsc"
   },

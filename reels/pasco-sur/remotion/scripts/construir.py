@@ -24,33 +24,34 @@ FPS = 30
 _TTS = dict(l.split("|", 1) for l in (VOZ / "lineas.txt").read_text().strip().splitlines())
 _NUMEROS = [
     ("mil novecientos cincuenta y uno", "1951"), ("mil novecientos cincuenta y tres", "1953"),
-    ("mil novecientos trece", "1913"), ("setenta", "70"),
+    ("mil novecientos trece", "1913"), ("setenta", "70"), ("quince", "15"),
 ]
 
 
 def en_pantalla(t):
     for palabras, num in _NUMEROS:
-        t = t.replace(palabras, num)
+        t = re.sub(palabras, num, t, flags=re.I)
     return t
 
 
 LOCUCIONES = [(k, en_pantalla(v)) for k, v in _TTS.items()]
 # escena, locuciones, silencio antes de la primera voz
 ESCENAS = [
-    ("gancho", ["l1", "l2"], 0.2),
-    ("inicio", ["l3"], 0.5),
-    ("andenes", ["l4", "l5"], 0.5),
+    ("gancho", ["l1", "l2", "l3"], 0.2),
+    ("mapa", ["l4", "l5"], 0.5),
     ("cierre", ["l6", "l7"], 0.5),
-    ("teoria1", ["l8"], 0.6),
-    ("teoria2", ["l9", "l10"], 0.6),
-    ("adentro", ["l11", "l12"], 0.6),
-    ("leyendas", ["l13"], 0.6),
-    ("final", ["l14"], 0.5),
+    ("teoria", ["l8"], 0.5),
+    ("fuego", ["l9"], 0.5),
+    ("adentro", ["l10"], 0.5),
+    ("leyendas", ["l11", "l12"], 0.6),
+    ("cruz", ["l13", "l14"], 0.5),
+    ("ventanilla", ["l15"], 0.5),
+    ("final", ["l16"], 0.5),
 ]
 PAUSA = 0.5
-EXTRA = {"andenes": 0.8, "cierre": 0.6, "teoria1": 0.6, "teoria2": 0.6, "adentro": 0.4}
+EXTRA = {"mapa": 0.5, "cierre": 0.4, "fuego": 0.5, "leyendas": 0.6}
 COLA_FINAL = 2.8
-SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3}
+SILABAS_ESPECIALES = {"1913": 7, "1951": 11, "1953": 10, "70": 3, "15": 2}
 
 
 def dur(wav):
@@ -143,26 +144,24 @@ def marca(texto, voz, n=1):
 
 
 # momentos clave (para golpes, sellos, tarjetas y efectos)
-M = {
-    "estacion": marca("estación", "l1"), "setenta": marca("70", "l1"),
-    "pasco2": marca("pasco", "l2"), "paso": marca("paso", "l2"), "verdad": marca("verdad", "l2"), "leyenda2": marca("leyenda", "l2"),
-    "1913": marca("1913", "l3"), "primer": marca("primer", "l3"),
-    "rivadavia": marca("rivadavia", "l4"), "enfrentados": marca("enfrentados", "l4"), "separadas": marca("separadas", "l4"), "sentido": marca("sentido", "l4"),
-    "plaza": marca("plaza", "l5"), "sur5": marca("sur", "l5"), "otro": marca("otro", "l5"), "alberti5": marca("alberti", "l5"),
-    "comprobado": marca("comprobado", "l6"), "misterio": marca("misterio", "l6"),
-    "cerraron": marca("cerraron", "l7"), "alberti7": marca("alberti", "l7"), "oficial": marca("oficial", "l7"),
-    "fecha": marca("fecha", "l7"), "1951": marca("1951", "l7"), "1953": marca("1953", "l7"),
-    "probable": marca("probable", "l8"), "frenaba": marca("frenaba", "l8"), "cerrando": marca("cerrando", "l8"), "rapido": marca("rápido", "l8"),
-    "teoria": marca("teoría", "l9"), "arriba": marca("arriba", "l9"), "casa": marca("casa", "l9"), "abril": marca("abril", "l9"),
-    "incendiaron": marca("incendiaron", "l9"), "meses": marca("meses", "l9"),
-    "problema": marca("problema", "l10"), "alberti10": marca("alberti", "l10"),
-    "adentro": marca("adentro", "l11"), "azulejos": marca("azulejos", "l11"), "molinetes": marca("molinetes", "l11"),
-    "boleterias": marca("boleterías", "l11"), "carteles": marca("carteles", "l11"), "escondido": marca("escondido", "l11"), "pared": marca("pared", "l11"),
-    "primera": marca("primera", "l12"), "ventanilla": marca("ventanilla", "l12"), "segundos": marca("segundos", "l12"), "ve": marca("ve", "l12", 2),
-    "leyendas": marca("leyendas", "l13"), "novia": marca("novia", "l13"), "cruz": marca("cruz", "l13"), "eso": marca("eso", "l13"), "prueba": marca("prueba", "l13"),
-    "monumento": marca("monumento", "l14"), "museo": marca("museo", "l14"), "ahora": marca("ahora", "l14"), "oscuras": marca("oscuras", "l14"), "esperando": marca("esperando", "l14"),
+CLAVES = {
+    "l1": ["70"], "l2": ["luces", "nadie", "parece"], "l3": ["pasco", "historia", "fantasma"],
+    "l4": ["1913", "primer"], "l5": ["angosta", "enfrentados", "separadas", "sentido", "sur"],
+    "l6": ["cierra", "alberti", "oficial"], "l7": ["fecha", "1951", "1953"],
+    "l8": ["probable", "frenaba", "cerrándolas", "rápido"],
+    "l9": ["inquietante", "15", "casa", "ardió", "meses", "apagó"],
+    "l10": ["intacta", "azulejos", "boleterías", "molinetes", "carteles", "escaleras", "tapiadas"],
+    "l11": ["leyendas"], "l12": ["novia", "plantada", "desesperada", "vías"],
+    "l13": ["cruz", "túnel"], "l14": ["ojo", "prueba", "real", "podés"],
+    "l15": ["primera", "ventanilla", "segundos", "aparece"],
+    "l16": ["monumento", "museo", "oscuras", "esperando", "próxima", "bien"],
 }
-golpes = [M[k] for k in ("setenta", "misterio", "oficial", "incendiaron", "problema", "pared", "prueba", "esperando")]
+M = {}
+for voz, claves in CLAVES.items():
+    for c in claves:
+        k = c if c not in M else f"{c}_{voz}"
+        M[k] = marca(c, voz)
+golpes = [M[k] for k in ("70", "parece", "fantasma", "oficial", "ardió", "apagó", "tapiadas", "vías", "cruz", "prueba", "aparece", "bien")]
 
 lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
@@ -200,12 +199,12 @@ def pasabajos(x, k):
 marron = np.cumsum(rng.standard_normal(n))
 marron -= pasabajos(marron, SR // 4)
 marron /= np.abs(marron).max()
-nivel_tunel = 0.16 + 0.06 * env(E["leyendas"]["inicio"], duracion + 1, 1.0, 0.1)
+nivel_tunel = 0.18 + 0.08 * env(E["leyendas"]["inicio"], E["ventanilla"]["inicio"], 1.0, 1.0)
 out[:, 0] += nivel_tunel * marron
 out[:, 1] += nivel_tunel * np.roll(marron, 900)
 
 
-def tren(t0, dur=4.0, vol=0.5):
+def tren(t0, dur=4.0, vol=0.5, chirrido=False):
     """Un tren que pasa: rumor que crece y se va, con el traqueteo de las ruedas en las juntas."""
     d = int(dur * SR)
     a = np.arange(d) / SR
@@ -213,13 +212,15 @@ def tren(t0, dur=4.0, vol=0.5):
     r = pasabajos(rng.standard_normal(d), 30)
     r /= np.abs(r).max()
     s = r * forma
-    # traqueteo: pares de golpes cada ~0.55 s
     for k in np.arange(0.1, dur, 0.55):
         for dd in (0.0, 0.12):
             i = int((k + dd) * SR)
             m = int(0.06 * SR)
             if i + m < d:
                 s[i:i + m] += rng.standard_normal(m) * np.exp(-np.arange(m) / SR * 70) * 1.6 * forma[i]
+    if chirrido:  # frenada metálica
+        f = 2400 + 300 * np.sin(2 * np.pi * 3 * a)
+        s += 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.clip((a - dur * 0.35) / 0.3, 0, 1) * np.clip((dur * 0.8 - a) / 0.4, 0, 1)
     pan = np.linspace(-0.8, 0.8, d)
     i0 = int(t0 * SR)
     fin = min(n, i0 + d)
@@ -236,11 +237,20 @@ def chispa(t0, vol=0.25):
 
 
 def boom(t0, vol=1.0):
-    d = int(1.6 * SR)
+    d = int(2.2 * SR)
     a = np.arange(d) / SR
-    f = 40 + 55 * np.exp(-a * 9)
-    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-a * 3) + rng.standard_normal(d) * np.exp(-a * 18) * 0.3
+    f = 36 + 60 * np.exp(-a * 8)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-a * 2.2) + rng.standard_normal(d) * np.exp(-a * 16) * 0.35
     mezclar(t0, s, vol)
+
+
+def estocada(t0, vol=0.25):
+    """Golpe de terror: cluster agudo disonante que se corta."""
+    d = int(1.4 * SR)
+    a = np.arange(d) / SR
+    s = sum(np.sin(2 * np.pi * f * a + rng.uniform(0, 6)) for f in (1180, 1250, 1323, 1405)) / 4
+    s *= np.exp(-a * 3) * (1 + 0.6 * np.sin(2 * np.pi * 13 * a))
+    mezclar(t0, s, vol, rng.uniform(-0.3, 0.3))
 
 
 def whoosh(t_pico, dur=0.7, vol=0.4):
@@ -256,19 +266,12 @@ def whoosh(t_pico, dur=0.7, vol=0.4):
     out[i0:fin, 1] += (s * (1 + pan) / 2)[: fin - i0]
 
 
-def ladrillo(t0, vol=0.3):
-    d = int(0.22 * SR)
-    a = np.arange(d) / SR
-    s = (np.sin(2 * np.pi * 140 * a) * 0.7 + rng.standard_normal(d) * 0.5) * np.exp(-a * 30)
-    mezclar(t0, pasabajos(s, 8), vol, rng.uniform(-0.3, 0.3))
-
-
-def clic(t0, vol=0.25):
-    """Molinete de metal: clic y giro."""
-    d = int(0.35 * SR)
-    a = np.arange(d) / SR
-    s = np.sin(2 * np.pi * 1800 * a) * np.exp(-a * 60) + 0.5 * np.sin(2 * np.pi * 900 * a) * np.exp(-a * 25) * (a > 0.12)
-    mezclar(t0, s, vol)
+def latido(t0, vol=0.5):
+    for dd, v in ((0, 1.0), (0.22, 0.7)):
+        d = int(0.25 * SR)
+        a = np.arange(d) / SR
+        s = np.sin(2 * np.pi * (55 + 30 * np.exp(-a * 30)) * a) * np.exp(-a * 18)
+        mezclar(t0 + dd, s, vol * v)
 
 
 def gota(t0, vol=0.2):
@@ -287,56 +290,67 @@ def susurro(t0, dur=2.5, vol=0.12):
     mezclar(t0, s / np.abs(s).max(), vol, rng.uniform(-0.8, 0.8))
 
 
-# colchón de suspenso: acordes menores graves por escena
-BASES = [[55, 82.4, 110, 130.8], [65.4, 98, 130.8, 164.8], [61.7, 92.5, 123.5, 146.8], [55, 82.4, 110, 130.8],
-         [58.3, 87.3, 116.5, 138.6], [51.9, 77.8, 103.8, 123.5], [65.4, 98, 130.8, 155.6], [49, 73.4, 98, 116.5], [55, 82.4, 110, 130.8]]
+def zumbido(t0, t1, vol=0.05):
+    """Tubo fluorescente que zumba y titila."""
+    e = env(t0, t1, 0.3, 0.3)
+    s = (np.sin(2 * np.pi * 100 * tt) + 0.4 * np.sin(2 * np.pi * 200 * tt)) * e
+    corte = (pasabajos(rng.random(n), 2000) > 0.47).astype(float)
+    out[:, 0] += s * vol * (0.4 + 0.6 * corte)
+    out[:, 1] += s * vol * (0.4 + 0.6 * corte)
+
+
+# colchón de terror: drones graves con segundas menores (disonancia)
+BASES = [[55, 58.3, 82.4], [49, 73.4, 77.8], [46.2, 49, 69.3], [55, 82.4, 87.3], [43.7, 46.2, 65.4],
+         [49, 51.9, 73.4], [41.2, 43.7, 61.7], [41.2, 43.7, 61.7, 65.4], [55, 58.3, 82.4], [41.2, 43.7, 61.7]]
 ACORDES = [(e["inicio"], BASES[i]) for i, e in enumerate(escenas)]
 colchon = np.zeros(n)
 for k, (t0, notas) in enumerate(ACORDES):
     t1 = ACORDES[k + 1][0] if k + 1 < len(ACORDES) else duracion + 1
     e = env(t0 - 0.4, t1 + 0.4, 0.8, 0.8)
     for f in notas:
-        for det in (-0.35, 0.35):
+        for det in (-0.3, 0.3):
             fase = rng.uniform(0, 2 * np.pi)
-            colchon += e * (np.sin(2 * np.pi * (f + det) * tt + fase) + 0.25 * np.sin(2 * np.pi * 2 * (f + det) * tt + fase))
+            colchon += e * (np.sin(2 * np.pi * (f + det) * tt + fase) + 0.35 * np.sin(2 * np.pi * 2 * (f + det) * tt + fase) + 0.15 * np.sin(2 * np.pi * 3 * (f + det) * tt + fase))
 colchon /= np.abs(colchon).max()
-nivel = 0.11 + 0.05 * env(E["cierre"]["inicio"], E["adentro"]["inicio"], 1, 1) + 0.22 * env(fin_voz - 0.3, duracion + 2, 1.0, 0.01)
+nivel = 0.14 + 0.06 * env(E["leyendas"]["inicio"], E["ventanilla"]["inicio"], 1, 1) + 0.2 * env(fin_voz - 0.3, duracion + 2, 1.0, 0.01)
 nivel *= np.clip((duracion - tt) / 1.4, 0, 1)
 out += (colchon * nivel)[:, None]
 
-# trenes: el del gancho (pasa frente a la estación cerrada) y el de la ventanilla
-tren(0.0, 5.5, 0.45)
-tren(M["primera"] - 0.8, 6.0, 0.45)
-tren(E["inicio"]["inicio"] + 1.0, 3.5, 0.18)
-tren(M["frenaba"] - 0.3, 4.5, 0.22)
+tren(0.0, 6.0, 0.4, chirrido=True)
+tren(M["primera"] - 0.6, 7.0, 0.42, chirrido=True)
+tren(M["frenaba"] - 0.4, 4.0, 0.2)
+zumbido(0.0, E["mapa"]["inicio"], 0.035)
+zumbido(E["final"]["inicio"], M["oscuras"], 0.035)
 # fuego de la Casa del Pueblo
 fuego = pasabajos(rng.standard_normal(n), 25)
 fuego = fuego / np.abs(fuego).max() * (0.6 + 0.4 * pasabajos(rng.random(n), SR // 6))
-nivel_fuego = 0.22 * env(M["incendiaron"] - 0.3, M["problema"] - 0.3, 0.4, 1.0)
+nivel_fuego = 0.24 * env(M["ardió"] - 0.3, M["apagó"], 0.4, 0.3)
 out[:, 0] += fuego * nivel_fuego
 out[:, 1] += np.roll(fuego, 700) * nivel_fuego
-x = M["incendiaron"] - 0.2
-while x < M["problema"] - 0.5:
+x = M["ardió"] - 0.2
+while x < M["apagó"] - 0.2:
     chispa(x, 0.2 + 0.15 * rng.random())
     x += 0.08 + rng.random() * 0.25
-# molinetes, ladrillos
-for k in ("molinetes",):
-    clic(M[k], 0.28)
-    clic(M[k] + 0.4, 0.2)
-for i in range(8):
-    ladrillo(M["pared"] - 0.5 + i * 0.13, 0.32)
-# gotas y susurros en las leyendas y el final
+# latidos en las leyendas, cada vez más rápidos
 x = E["leyendas"]["inicio"] + 0.3
+while x < M["ojo"] - 0.3:
+    p = (x - E["leyendas"]["inicio"]) / (M["ojo"] - E["leyendas"]["inicio"])
+    latido(x, 0.45)
+    x += 1.05 - 0.4 * p
+# gotas, susurros
+x = E["adentro"]["inicio"] + 0.3
 while x < duracion - 1:
-    gota(x, 0.14 + 0.08 * rng.random())
-    x += 0.9 + rng.random() * 1.6
-susurro(M["novia"] - 0.3, 2.8, 0.1)
-susurro(M["cruz"] - 0.2, 2.2, 0.08)
+    gota(x, 0.12 + 0.08 * rng.random())
+    x += 1.0 + rng.random() * 1.8
+for k, dd, v in (("nadie", 2.6, 0.12), ("fantasma", 2.4, 0.14), ("novia", 3.0, 0.13), ("desesperada", 2.2, 0.12), ("cruz", 2.4, 0.12), ("bien", 2.6, 0.14)):
+    susurro(M[k] - 0.3, dd, v)
 boom(0.0, 0.8)
 for g in golpes:
-    boom(g, 0.45)
+    boom(g, 0.5)
+for k in ("parece", "fantasma", "vías", "cruz", "aparece", "bien"):
+    estocada(M[k], 0.2)
 for e in escenas[1:]:
-    whoosh(e["inicio"] + 0.15, 0.9, 0.4)
+    whoosh(e["inicio"] + 0.15, 0.9, 0.38)
 boom(fin_voz + 0.3, 0.9)
 
 out = np.tanh(out * 1.1) * 0.85

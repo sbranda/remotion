@@ -1,14 +1,16 @@
-l1|Si viajás en la línea A del subte de Buenos Aires, pasás por una estación que está cerrada hace más de setenta años.
-l2|Se llama Pasco Sur. Te cuento su historia, paso a paso. Qué es verdad, y qué es leyenda.
-l3|Primero, lo básico. En mil novecientos trece se inauguró la línea A. Fue el primer subte de Latinoamérica.
-l4|En la avenida Rivadavia, a la altura de Pasco, no había lugar para dos andenes enfrentados. Entonces hicieron dos estaciones separadas, una para cada sentido.
-l5|Pasco, para los trenes que iban hacia Plaza de Mayo. Y Pasco Sur, para los que iban hacia el otro lado. Muy cerca, en la estación Alberti, hicieron lo mismo.
-l6|Hasta acá, todo comprobado. Ahora viene el misterio.
-l7|A comienzos de los años cincuenta, cerraron Pasco Sur, y también Alberti Norte. Nunca hubo una explicación oficial. Ni siquiera se sabe bien la fecha. Unos registros dicen mil novecientos cincuenta y uno. Otros, mil novecientos cincuenta y tres.
-l8|La explicación más probable es simple. Las estaciones estaban tan cerca, que el tren frenaba y arrancaba todo el tiempo. Cerrando dos, el viaje era más rápido.
-l9|Pero hay otra teoría. Justo arriba de la estación estaba la Casa del Pueblo, del Partido Socialista. En abril de mil novecientos cincuenta y tres, la incendiaron. Meses después, la estación cerró.
-l10|El problema es que el incendio no explica por qué cerraron también Alberti Norte.
-l11|¿Y qué quedó adentro? Casi todo, como en mil novecientos trece. Los azulejos, los molinetes, las boleterías, y los carteles originales. Todo escondido detrás de una pared de ladrillos.
-l12|Si vas hacia Primera Junta, entre Congreso y Alberti, mirá por la ventanilla. A veces, por unos segundos, se ve.
-l13|Y como toda estación fantasma, tiene leyendas. Dicen que una novia abandonada se tiró a las vías. Y hablan de una misteriosa cruz blanca en el túnel. Pero son eso, leyendas. No hay ninguna prueba.
-l14|Hoy Pasco Sur es Monumento Histórico Nacional. Hay un proyecto para convertirla en museo. Pero por ahora, sigue ahí, a oscuras, esperando.
+l1|En el subte de Buenos Aires hay una estación donde ningún tren para hace más de setenta años.
+l2|Las luces, a veces, están prendidas. Pero no hay nadie. O eso parece.
+l3|Se llama Pasco Sur. Esta es su historia. Y la de su fantasma.
+l4|Mil novecientos trece. Se inaugura la línea A, el primer subte de Latinoamérica.
+l5|En Pasco, la avenida Rivadavia es tan angosta que no entran dos andenes enfrentados. Entonces hacen dos estaciones separadas, una para cada sentido. Una de ellas es Pasco Sur.
+l6|A comienzos de los años cincuenta, Pasco Sur se cierra. Y también Alberti Norte, la de al lado. Nadie da una explicación oficial.
+l7|Ni siquiera la fecha es segura. Algunos registros dicen mil novecientos cincuenta y uno. Otros, mil novecientos cincuenta y tres.
+l8|Lo más probable es algo simple. Las estaciones estaban tan cerca, que el tren frenaba todo el tiempo. Cerrándolas, el viaje era más rápido.
+l9|Pero hay un dato inquietante. La noche del quince de abril de mil novecientos cincuenta y tres, el edificio de arriba, la Casa del Pueblo, ardió en llamas. Pocos meses después, la estación se apagó para siempre.
+l10|Desde entonces, quedó casi intacta. Siguen ahí los azulejos, las boleterías, los molinetes y los carteles de mil novecientos trece. Y las escaleras a la calle, tapiadas.
+l11|En un lugar así, nacieron las leyendas.
+l12|La más famosa es la de una novia. Dicen que la dejaron plantada, y que, desesperada, se tiró a las vías, en Pasco.
+l13|También hablan de una misteriosa cruz blanca, en el túnel, cerca de la estación.
+l14|Ojo: son leyendas. No hay ninguna prueba. Pero la estación es real. Y la podés ver.
+l15|Si viajás hacia Primera Junta, entre Congreso y Alberti, mirá por la ventanilla. Por unos segundos, aparece Pasco Sur.
+l16|Hoy es Monumento Histórico Nacional, y hay un proyecto para convertirla en museo. Pero por ahora, sigue ahí. A oscuras. Esperando. La próxima vez que pases, mirá bien.
