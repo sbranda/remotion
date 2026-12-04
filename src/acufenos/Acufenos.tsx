@@ -72,21 +72,33 @@ const Perilla: React.FC<{ valor: number; color?: string }> = ({ valor, color = P
 // ─── 1. Gancho ──────────────────────────────────────────────────────────────
 const Gancho: React.FC = () => {
   const frame = useCurrentFrame();
+  const late = 1 + 0.12 * Math.max(0, Math.sin(frame / 4));
+  const giro = interpolate(frame, [120, 210], [0, 1440], clamp);
   return (
-    <Pagina gap={40} centro>
+    <Pagina gap={30} centro>
       <Golpe desde={0}>
-        <Grande size={96}>Silencio total…</Grande>
+        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+          <Grande size={92}>Subí el volumen</Grande>
+          <div style={{ transform: `scale(${frame < 60 ? late : 1})` }}>
+            <Emoji e="🔊" size={110} />
+          </div>
+        </div>
       </Golpe>
-      <Onda pitido={interpolate(frame, [15, 30, 100, 125], [0, 1, 1, 0.35], clamp)} />
-      <Golpe desde={45} giro={-4}>
-        <Grande size={80}>
-          ¿y aun así <Marcador desde={55} color={P.cian}>escuchás un pitido</Marcador>?
+      <Onda pitido={interpolate(frame, [15, 30, 110, 135], [0, 1, 1, 0.4], clamp)} />
+      <Golpe desde={35} giro={-4}>
+        <Grande size={86}>
+          ¿<Marcador desde={45} color={P.cian}>Lo escuchás</Marcador>?
         </Grande>
       </Golpe>
-      <Golpe desde={100}>
-        <Chico size={32} color={P.texto2}>
-          🎧 Sí, el sonido que acabás de oír es parte del video.
-        </Chico>
+      <Golpe desde={115}>
+        <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
+          <div style={{ transform: `rotate(${giro}deg)` }}>
+            <Emoji e="🕐" size={100} />
+          </div>
+          <Grande size={66}>
+            Ahora imaginá oírlo <span style={{ color: P.amarillo, textShadow: `0 0 20px ${P.amarillo}` }}>las 24 horas</span>.
+          </Grande>
+        </div>
       </Golpe>
     </Pagina>
   );
@@ -272,40 +284,61 @@ const Ayuda: React.FC = () => (
 );
 
 // ─── 8. Cierre ──────────────────────────────────────────────────────────────
-const Cierre: React.FC = () => (
-  <Pagina gap={26} centro>
-    <Golpe desde={0}>
-      <Chico size={44} color={P.texto2}>
-        <s>“No hay nada que hacer”</s>
-      </Chico>
-    </Golpe>
-    <Golpe desde={30}>
-      <Grande size={78}>
-        Quizás no desaparezca, pero tu cerebro <Marcador desde={45} color={P.verde}>puede aprender a ignorarlo</Marcador> 🧠
-      </Grande>
-    </Golpe>
-    <div style={{ display: "flex", gap: 24 }}>
-      <Boton desde={110} emoji="🔖" texto="Guardalo" color={P.verde} />
-      <Boton desde={125} emoji="📲" texto="Compartilo" color={P.cian} />
-    </div>
-    <Golpe desde={145}>
-      <Chico size={28} color={P.texto2}>
-        Esto no reemplaza la consulta con tu médico.
-      </Chico>
-    </Golpe>
-  </Pagina>
-);
+const Cierre: React.FC = () => {
+  const frame = useCurrentFrame();
+  const opciones = [
+    { e: "📢", t: "Pitido", c: P.cian },
+    { e: "🐝", t: "Zumbido", c: P.amarillo },
+    { e: "🦗", t: "Chicharra", c: P.verde },
+  ];
+  return (
+    <Pagina gap={26} centro>
+      <Golpe desde={0}>
+        <Chico size={40} color={P.texto2}>
+          Tu cerebro <b style={{ color: P.verde }}>puede aprender a ignorarlo</b> 🧠
+        </Chico>
+      </Golpe>
+      <Golpe desde={35}>
+        <Grande size={82}>¿El tuyo es…</Grande>
+      </Golpe>
+      <div style={{ display: "flex", gap: 18 }}>
+        {opciones.map((o, i) => (
+          <Golpe key={o.t} desde={55 + i * 15} giro={i % 2 ? 6 : -6}>
+            <Vidrio color={o.c} style={{ width: 290, padding: "16px 10px", textAlign: "center", transform: `scale(${1 + 0.05 * Math.max(0, Math.sin((frame - i * 10) / 6))})` }}>
+              <Emoji e={o.e} size={80} />
+              <div style={{ fontFamily: SANS, fontSize: 44, fontWeight: 800, color: o.c, textShadow: `0 0 14px ${o.c}` }}>{o.t}</div>
+            </Vidrio>
+          </Golpe>
+        ))}
+      </div>
+      <Golpe desde={110} giro={-3}>
+        <Grande size={66}>
+          <Marcador desde={118} color={P.amarillo}>Contame en los comentarios 👇</Marcador>
+        </Grande>
+      </Golpe>
+      <div style={{ display: "flex", gap: 24 }}>
+        <Boton desde={170} emoji="🔖" texto="Guardalo" color={P.verde} />
+        <Boton desde={185} emoji="📲" texto="Compartilo" color={P.cian} />
+      </div>
+      <Golpe desde={200}>
+        <Chico size={28} color={P.texto2}>
+          Esto no reemplaza la consulta con tu médico.
+        </Chico>
+      </Golpe>
+    </Pagina>
+  );
+};
 
 // ─── Composición ────────────────────────────────────────────────────────────
 const PAGINAS = [
-  { id: "gancho", seg: 6, Escena: Gancho },
+  { id: "gancho", seg: 7, Escena: Gancho },
   { id: "queEs", seg: 10, Escena: QueEs },
   { id: "porQue", seg: 16, Escena: PorQue },
   { id: "causas", seg: 12, Escena: Causas },
   { id: "estres", seg: 10, Escena: Estres },
   { id: "alarma", seg: 10, Escena: Alarma },
   { id: "ayuda", seg: 14, Escena: Ayuda },
-  { id: "cierre", seg: 12, Escena: Cierre },
+  { id: "cierre", seg: 11, Escena: Cierre },
 ];
 
 export const DURACION_ACUFENOS = PAGINAS.reduce((a, p) => a + p.seg, 0) * FPS;
@@ -315,7 +348,7 @@ export const Acufenos: React.FC = () => (
     paginas={PAGINAS}
     fps={FPS}
     categoria="Salud"
-    // Música original: scripts/musica_reel.py --paginas 6,10,16,12,10,10,14,12 --bpm 96 --transponer 4 --estilo suave,
+    // Música original: scripts/musica_reel.py --paginas 7,10,16,12,10,10,14,11 --bpm 96 --transponer 4 --estilo suave,
     // con silencio en los primeros 4 s y un pitido suave de 6 kHz (ver README)
     musica={staticFile("audio/acufenos-musica.mp3")}
   />
