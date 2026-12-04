@@ -85,12 +85,12 @@ const Gancho: React.FC = () => {
       <Foto src="imagenes/1-hueso.jpg" escala={[1.0, 1.4]} origen="32% 36%" />
       <AbsoluteFill style={{ background: "rgba(20,0,4,.25)" }} />
       <Latido x={347} y={671} r={260} />
-      <Texto en={M.sangre - 0.05} hasta={M.distinto - 0.4} top={330}>
+      <Texto en={M.sangre - 0.05} hasta={M.distinto - 0.4} top={400}>
         SANGRE DE
         <br />
         <span style={{ color: "#ff3b52" }}>DINOSAURIO</span>
       </Texto>
-      <Chip en={M["115"] - 0.05} hasta={M.distinto - 0.4} x={540} y={300} fondo={ORO} color="#111" tam={60}>115 MILLONES DE AÑOS</Chip>
+      <Chip en={M["115"] - 0.05} hasta={M.distinto - 0.4} x={540} y={285} fondo={ORO} color="#111" tam={60}>115 MILLONES DE AÑOS</Chip>
       <Sello en={M.distinto} texto="¿QUÉ LO HACE DISTINTO?" x={540} y={560} rot={-5} tam={80} color="#ffffff" />
       {abs < s(0.5) && <AbsoluteFill style={{ background: "#000", opacity: 1 - abs / s(0.5) }} />}
     </AbsoluteFill>
