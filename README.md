@@ -1131,3 +1131,13 @@ Reel `Hashimoto` (`src/hashimoto/Hashimoto.tsx`), con "SALUD" arriba (nueva opci
 ```bash
 npm run hashimoto   # → out/hashimoto.mp4
 ```
+
+## Acúfenos (tinnitus): el pitido que no se va (90 s, Remotion, estilo neón)
+
+Reel `Acufenos` (`src/acufenos/Acufenos.tsx`), con "SALUD" arriba. Arranca en silencio con un pitido suave de 6 kHz (la música entra a los 4 s) mientras dice "Silencio total… ¿y aun así escuchás un pitido?". Sigue con qué es, de dónde sale (células ciliadas que se dañan con el ruido y el cerebro que "sube el volumen"), causas, el círculo del estrés, cuándo consultar pronto, qué ayuda y cierre.
+
+```bash
+python3 scripts/musica_reel.py --paginas 6,10,16,12,10,10,14,12 --bpm 96 --transponer 4 --estilo suave --salida m.wav
+ffmpeg -i m.wav -f lavfi -i "sine=frequency=6000:duration=4.2" -filter_complex "[0]afade=t=in:st=3.8:d=1.2,loudnorm=I=-18:TP=-2:LRA=11[m];[1]afade=t=in:d=0.4,afade=t=out:st=3.2:d=1,volume=0.25,adelay=500|500[t];[m][t]amix=inputs=2:duration=first:normalize=0" -b:a 160k public/audio/acufenos-musica.mp3
+npm run acufenos   # → out/acufenos.mp4
+```
