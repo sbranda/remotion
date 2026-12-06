@@ -1141,3 +1141,7 @@ python3 scripts/musica_reel.py --paginas 7,10,16,12,10,10,14,11 --bpm 96 --trans
 ffmpeg -i m.wav -f lavfi -i "sine=frequency=6000:duration=4.2" -filter_complex "[0]afade=t=in:st=3.8:d=1.2,loudnorm=I=-18:TP=-2:LRA=11[m];[1]afade=t=in:d=0.4,afade=t=out:st=3.2:d=1,volume=0.25,adelay=500|500[t];[m][t]amix=inputs=2:duration=first:normalize=0" -b:a 160k public/audio/acufenos-musica.mp3
 npm run acufenos   # → out/acufenos.mp4
 ```
+
+## Skill del proyecto: `reel-salud`
+
+En `.claude/skills/reel-salud/` está el procedimiento para armar reels nuevos como los anteriores (reglas de contenido, gancho y cierre, tabla de estilos, plantilla de código, registro, música, revisión con capturas, render, verificación y entrega) y `catalogo.md` con todos los temas hechos, para no repetirlos. Claude Code lo carga solo en las sesiones de este repo.
