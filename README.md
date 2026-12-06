@@ -1142,6 +1142,16 @@ ffmpeg -i m.wav -f lavfi -i "sine=frequency=6000:duration=4.2" -filter_complex "
 npm run acufenos   # → out/acufenos.mp4
 ```
 
+## Vértigo posicional: los cristalitos del oído (90 s, Remotion + three.js, oído interno en 3D)
+
+Reel `VertigoPosicional` (`src/vertigo/VertigoPosicional.tsx`), con "SALUD" arriba y el marco neón. El oído interno está modelado en three.js (`@remotion/three`): vestíbulo, cóclea en espiral, tres canales semicirculares con su ampolla y las otoconias. Gancho "Te das vuelta en la cama… ¡y TODO gira!" con una habitación 3D que da vueltas; después qué es el VPPB, anatomía con etiquetas que siguen al modelo, los cristales en el utrículo, cómo se sueltan y caen al canal posterior, por qué gira (cristales que arrastran el líquido y doblan la cúpula), síntomas, la maniobra de Epley con una persona 3D y cabeza transparente donde se ven los cristales volviendo a su lugar, señales de alarma (107 / 911) y cierre "¿Te pasó alguna vez?".
+
+```bash
+python3 scripts/musica_reel.py --paginas 7,8,11,9,9,10,8,11,6,6,5 --bpm 92 --transponer 5 --estilo suave --salida m.wav
+ffmpeg -i m.wav -af loudnorm=I=-18:TP=-2:LRA=11 -ar 44100 -codec:a libmp3lame -b:a 160k public/audio/vertigo-musica.mp3
+npm run vertigo   # → out/vertigo.mp4 (usa --gl=swangle)
+```
+
 ## Skill del proyecto: `reel-salud`
 
 En `.claude/skills/reel-salud/` está el procedimiento para armar reels nuevos como los anteriores (reglas de contenido, gancho y cierre, tabla de estilos, plantilla de código, registro, música, revisión con capturas, render, verificación y entrega) y `catalogo.md` con todos los temas hechos, para no repetirlos. Claude Code lo carga solo en las sesiones de este repo.

@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_VERTIGO, VertigoPosicional } from "./vertigo/VertigoPosicional";
 import { Acufenos, DURACION_ACUFENOS } from "./acufenos/Acufenos";
 import { DURACION_HASHIMOTO, Hashimoto } from "./hashimoto/Hashimoto";
 import { DURACION_MENOPAUSIA, Menopausia } from "./menopausia/Menopausia";
@@ -254,5 +255,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Hashimoto" component={Hashimoto} durationInFrames={DURACION_HASHIMOTO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: acúfenos (tinnitus), estilo neón */}
     <Composition id="Acufenos" component={Acufenos} durationInFrames={DURACION_ACUFENOS} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: vértigo posicional (VPPB), oído interno en 3D */}
+    <Composition id="VertigoPosicional" component={VertigoPosicional} durationInFrames={DURACION_VERTIGO} fps={30} width={1080} height={1920} />
   </>
 );
