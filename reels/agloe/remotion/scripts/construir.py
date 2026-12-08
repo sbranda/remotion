@@ -6,9 +6,10 @@ Voz: Kokoro (ef_dora) generada con
 acá se vuelven a escribir como se ven en pantalla). Cada locución se parte donde la voz hace pausa
 (silencedetect de ffmpeg) y, dentro de cada parte, las palabras se reparten según sus sílabas.
 
-Uso: python3 scripts/construir.py   (escribe src/linea-de-tiempo.json y public/audio/ambiente.wav)
+Uso: python3 scripts/construir.py [2]   (escribe src/linea-de-tiempo[-2].json y public/audio/ambiente[-2].wav)
 """
 import json
+import sys
 import re
 import subprocess
 import wave
@@ -17,7 +18,10 @@ from pathlib import Path
 import numpy as np
 
 RAIZ = Path(__file__).resolve().parent.parent
-VOZ = RAIZ / "public/voz"
+# "2" = versión con las imágenes de Gemini (gancho y cierre nuevos, voces en public/voz2)
+V2 = len(sys.argv) > 1 and sys.argv[1] == "2"
+CARPETA = "voz2" if V2 else "voz"
+VOZ = RAIZ / "public" / CARPETA
 FPS = 30
 
 _TTS = dict(l.split("|", 1) for l in (VOZ / "lineas.txt").read_text().strip().splitlines())
@@ -120,7 +124,7 @@ for esc, ids, antes in ESCENAS:
                 if re.search(r"[.:;?!…]$", ps[k]) or k == i1 - 1:
                     palabras[-1]["finFrase"] = True
                 acc += dd
-        voces.append({"id": vid, "src": f"voz/{vid}.wav", "inicio": round(t, 3), "duracion": round(d, 3)})
+        voces.append({"id": vid, "src": f"{CARPETA}/{vid}.wav", "inicio": round(t, 3), "duracion": round(d, 3)})
         t += d
     t += 0.25 + EXTRA.get(esc, 0)
     escenas.append({"id": esc, "inicio": round(inicio, 3), "duracion": round(t - inicio, 3)})
@@ -174,6 +178,11 @@ CLAVES = {
     "novela": ("novela", "l41"), "ciudades": ("ciudades", "l41"), "mapa42": ("mapa", "l42"), "agloe42": ("agloe", "l42"),
     "puntito43": ("puntito", "l43"), "buscar": ("buscar", "l43"), "real43": ("real", "l43"),
 }
+if V2:
+    CLAVES.update({
+        "nunca": ("mentira", "l1"), "dibujó": ("inventaron", "l2"), "apareció": ("verdad", "l3"), "copiones": ("copiones", "l2"), "puntito1": ("puntito", "l1"),
+        "mapa42": ("mapa", "l42"), "agloe42": ("puntitos", "l42"), "puntito43": ("trampa", "l43"), "buscar": ("agloe", "l43"), "real43": ("real", "l43"),
+    })
 M = {k: marca(*v) for k, v in CLAVES.items()}
 golpes = [M[k] for k in ("nunca", "apareció", "agloe", "gps", "problema", "demostrás", "trampa", "puntito", "agloe18", "prueba", "copió", "agloe25",
                          "agarramos", "existía29", "almacén33", "nunca36", "1930", "realidad", "2014", "real43")]
@@ -182,7 +191,7 @@ lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
     "escenas": escenas, "voces": voces, "palabras": palabras, "marcas": M, "golpes": golpes,
 }
-(RAIZ / "src/linea-de-tiempo.json").write_text(json.dumps(lt, ensure_ascii=False, indent=1))
+(RAIZ / ("src/linea-de-tiempo-2.json" if V2 else "src/linea-de-tiempo.json")).write_text(json.dumps(lt, ensure_ascii=False, indent=1))
 
 # ---------------------------------------------------------------- ambiente sonoro
 SR = 48000
@@ -340,7 +349,7 @@ boom(fin_voz + 0.3, 0.8)
 out = np.tanh(out * 1.1) * 0.85
 pcm = (out * 32767).astype(np.int16)
 (RAIZ / "public/audio").mkdir(parents=True, exist_ok=True)
-with wave.open(str(RAIZ / "public/audio/ambiente.wav"), "wb") as w:
+with wave.open(str(RAIZ / ("public/audio/ambiente-2.wav" if V2 else "public/audio/ambiente.wav")), "wb") as w:
     w.setnchannels(2)
     w.setsampwidth(2)
     w.setframerate(SR)

@@ -16,29 +16,29 @@ export const LT = lt;
 const FPS = lt.fps;
 const M = lt.marcas as Record<string, number>;
 const ESC = Object.fromEntries(lt.escenas.map((e) => [e.id, e])) as Record<string, (typeof lt.escenas)[number]>;
-const MAGENTA = "#e0245e";
-const VERDE = "#2fd17a";
-const ORO = "#ffc857";
-const ROJO = "#d7263d";
-const TINTA = "#3b2a1a";
-const PAPEL_C = "#efe3c2";
+export const MAGENTA = "#e0245e";
+export const VERDE = "#2fd17a";
+export const ORO = "#ffc857";
+export const ROJO = "#d7263d";
+export const TINTA = "#3b2a1a";
+export const PAPEL_C = "#efe3c2";
 const PAPEL = "linear-gradient(170deg, #f3ead2, #d9c8a0)";
-const TITULO = "'Reel Anton', sans-serif";
-const MAQUINA = "'Reel Elite', monospace";
-const MANO = "'Reel Caveat', cursive";
-const s = (seg: number) => Math.round(seg * FPS);
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
+export const TITULO = "'Reel Anton', sans-serif";
+export const MAQUINA = "'Reel Elite', monospace";
+export const MANO = "'Reel Caveat', cursive";
+export const s = (seg: number) => Math.round(seg * FPS);
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
 
 const FUENTES: [string, string, number][] = [
   ["Reel Anton", "anton-latin-400-normal.woff2", 400],
   ["Reel Elite", "special-elite-latin-400-normal.woff2", 400],
   ["Reel Caveat", "caveat-latin-700-normal.woff2", 700],
 ];
-const fuentesCss = FUENTES.map(
+export const fuentesCss = FUENTES.map(
   ([fam, archivo, w]) => `@font-face { font-family: "${fam}"; font-weight: ${w}; src: url("${staticFile(`fuentes/${archivo}`)}") format("woff2"); }`,
 ).join("\n");
-const useFuentes = () => {
+export const useFuentes = () => {
   const [handle] = useState(() => delayRender("Cargando fuentes"));
   React.useEffect(() => {
     Promise.all(FUENTES.map(([fam, , w]) => document.fonts.load(`${w} 10px '${fam}'`))).then(() => continueRender(handle));
@@ -46,7 +46,7 @@ const useFuentes = () => {
 };
 
 /** Contorno negro grueso como en los subtítulos de TikTok. */
-const contorno = (px: number) =>
+export const contorno = (px: number) =>
   [
     `${px}px 0 0 #000`, `-${px}px 0 0 #000`, `0 ${px}px 0 #000`, `0 -${px}px 0 #000`,
     `${px}px ${px}px 0 #000`, `-${px}px ${px}px 0 #000`, `${px}px -${px}px 0 #000`, `-${px}px -${px}px 0 #000`,
@@ -54,18 +54,18 @@ const contorno = (px: number) =>
   ].join(", ");
 
 /** Frame de inicio de la escena actual, para trabajar con segundos absolutos del reel. */
-const Desfase = React.createContext(0);
-const useAbs = () => useCurrentFrame() + React.useContext(Desfase);
+export const Desfase = React.createContext(0);
+export const useAbs = () => useCurrentFrame() + React.useContext(Desfase);
 
 /** Entrada con resorte a partir de un segundo absoluto del reel. */
-const useEntrada = (en: number, config = { damping: 12, stiffness: 220 }) => {
+export const useEntrada = (en: number, config = { damping: 12, stiffness: 220 }) => {
   const f = useAbs();
   const { fps } = useVideoConfig();
   return f < s(en) ? 0 : spring({ frame: f - s(en), fps, config });
 };
 
 /** Progreso 0..1 entre dos segundos absolutos, con curva suave. */
-const useAt = () => {
+export const useAt = () => {
   const abs = useAbs();
   return (m: number, d = 0.5) => interpolate(abs, [s(m), s(m + d)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
 };
@@ -102,14 +102,14 @@ const Escenario: React.FC<{ children: React.ReactNode; zoom?: [number, number]; 
   );
 };
 
-const Fundido: React.FC<{ entrada?: number }> = ({ entrada = 10 }) => {
+export const Fundido: React.FC<{ entrada?: number }> = ({ entrada = 10 }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, entrada], [1, 0], clamp);
   return <AbsoluteFill style={{ background: "#000", opacity: o }} />;
 };
 
 /** Sello de goma que cae de golpe. */
-const Sello: React.FC<{ en: number; texto: React.ReactNode; x: number; y: number; rot?: number; color?: string; tam?: number; hasta?: number }> = ({ en, texto, x, y, rot = -8, color = MAGENTA, tam = 92, hasta }) => {
+export const Sello: React.FC<{ en: number; texto: React.ReactNode; x: number; y: number; rot?: number; color?: string; tam?: number; hasta?: number }> = ({ en, texto, x, y, rot = -8, color = MAGENTA, tam = 92, hasta }) => {
   const f = useAbs();
   const p = useEntrada(en, { damping: 10, stiffness: 300 });
   if (p === 0 || (hasta !== undefined && f >= s(hasta))) return null;
@@ -128,7 +128,7 @@ const Sello: React.FC<{ en: number; texto: React.ReactNode; x: number; y: number
 };
 
 /** Ficha de papel con texto a máquina de escribir que se va tipeando. */
-const Ficha: React.FC<{ en: number; lineas: string[]; x: number; y: number; ancho: number; rot?: number; hasta?: number; tam?: number }> = ({ en, lineas, x, y, ancho, rot = -2, hasta, tam = 44 }) => {
+export const Ficha: React.FC<{ en: number; lineas: string[]; x: number; y: number; ancho: number; rot?: number; hasta?: number; tam?: number }> = ({ en, lineas, x, y, ancho, rot = -2, hasta, tam = 44 }) => {
   const f = useAbs();
   const p = useEntrada(en, { damping: 14, stiffness: 180 });
   if (p === 0 || (hasta !== undefined && f >= s(hasta) + 8)) return null;
@@ -156,7 +156,7 @@ const Ficha: React.FC<{ en: number; lineas: string[]; x: number; y: number; anch
 };
 
 /** Chip con texto, entra con resorte y sale con fundido. */
-const Chip: React.FC<{ en: number; hasta?: number; x: number; y: number; children: React.ReactNode; fondo?: string; color?: string; tam?: number; rot?: number }> = ({ en, hasta, x, y, children, fondo = "rgba(10,12,18,.85)", color = "white", tam = 58, rot = 0 }) => {
+export const Chip: React.FC<{ en: number; hasta?: number; x: number; y: number; children: React.ReactNode; fondo?: string; color?: string; tam?: number; rot?: number }> = ({ en, hasta, x, y, children, fondo = "rgba(10,12,18,.85)", color = "white", tam = 58, rot = 0 }) => {
   const f = useAbs();
   const p = useEntrada(en);
   if (p === 0) return null;
@@ -176,7 +176,7 @@ const Chip: React.FC<{ en: number; hasta?: number; x: number; y: number; childre
 };
 
 /** Marca grande (✓ o ✗) dibujada. */
-const Marca: React.FC<{ tipo: "si" | "no"; x: number; y: number; tam: number; p: number }> = ({ tipo, x, y, tam, p }) => {
+export const Marca: React.FC<{ tipo: "si" | "no"; x: number; y: number; tam: number; p: number }> = ({ tipo, x, y, tam, p }) => {
   if (p <= 0) return null;
   const color = tipo === "si" ? VERDE : ROJO;
   const d = tipo === "si" ? "M -40 0 L -12 30 L 44 -34" : "M -34 -34 L 34 34 M 34 -34 L -34 34";
@@ -206,7 +206,7 @@ const Defs: React.FC = () => (
   </defs>
 );
 
-const Lienzo: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Lienzo: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
     <Defs />
     {children}
@@ -479,7 +479,7 @@ const Persona: React.FC<{ x: number; y: number; k?: number; color?: string; mapa
 };
 
 /** Texto grande con contorno, encima de la imagen. */
-const Texto: React.FC<{ en: number; hasta?: number; top: number; children: React.ReactNode; tam?: number; color?: string }> = ({ en, hasta, top, children, tam = 120, color = "white" }) => {
+export const Texto: React.FC<{ en: number; hasta?: number; top: number; children: React.ReactNode; tam?: number; color?: string }> = ({ en, hasta, top, children, tam = 120, color = "white" }) => {
   const f = useAbs();
   const p = useEntrada(en, { damping: 11, stiffness: 200 });
   if (p === 0 || (hasta !== undefined && f >= s(hasta))) return null;
@@ -491,7 +491,7 @@ const Texto: React.FC<{ en: number; hasta?: number; top: number; children: React
 };
 
 /** Barra de pasos (1 a 4) que se ve en las escenas de la trampa. */
-const BarraPasos: React.FC<{ n: number }> = ({ n }) => (
+export const BarraPasos: React.FC<{ n: number }> = ({ n }) => (
   <div style={{ position: "absolute", left: 0, top: 300, width: 1080, display: "flex", justifyContent: "center", gap: 18 }}>
     {[1, 2, 3, 4].map((i) => (
       <div key={i} style={{ width: i === n ? 160 : 80, height: 18, borderRadius: 9, background: i < n ? "rgba(255,255,255,.8)" : i === n ? MAGENTA : "rgba(255,255,255,.25)", boxShadow: "0 0 0 3px #000" }} />
@@ -1120,7 +1120,7 @@ const Subtitulos: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- cierre del reel
-const Caja: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Caja: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <span style={{ background: MAGENTA, borderRadius: 14, padding: "0 18px", boxShadow: "0 0 0 5px #000, 0 10px 24px rgba(0,0,0,.5)", textShadow: "0 4px 14px rgba(0,0,0,.45)" }}>{children}</span>
 );
 
@@ -1193,13 +1193,13 @@ const Etiqueta: React.FC = () => {
   );
 };
 
-const Firma: React.FC = () => (
+export const Firma: React.FC = () => (
   <div style={{ position: "absolute", left: 0, top: 1735, width: 1080, textAlign: "center", fontFamily: TITULO, fontSize: 62, color: "rgba(255,255,255,.9)", textShadow: contorno(3), letterSpacing: 1 }}>
     @sebranda
   </div>
 );
 
-const Grano: React.FC = () => {
+export const Grano: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill
