@@ -6,7 +6,7 @@ Voz: Kokoro (ef_dora) generada con
 acá se vuelven a escribir como se ven en pantalla). Cada locución se parte donde la voz hace pausa
 (silencedetect de ffmpeg) y, dentro de cada parte, las palabras se reparten según sus sílabas.
 
-Uso: python3 scripts/construir.py [2]   (escribe src/linea-de-tiempo[-2].json y public/audio/ambiente[-2].wav)
+Uso: python3 scripts/construir.py [2|3]   (escribe src/linea-de-tiempo[-N].json y public/audio/ambiente[-N].wav)
 """
 import json
 import sys
@@ -19,8 +19,12 @@ import numpy as np
 
 RAIZ = Path(__file__).resolve().parent.parent
 # "2" = versión con las imágenes de Gemini (gancho y cierre nuevos, voces en public/voz2)
-V2 = len(sys.argv) > 1 and sys.argv[1] == "2"
-CARPETA = "voz2" if V2 else "voz"
+# "3" = versión más clara (explica por qué la trampa dejó de servir y las dos versiones; voz más lenta, public/voz3)
+VERSION = sys.argv[1] if len(sys.argv) > 1 else ""
+V2 = VERSION in ("2", "3")
+V3 = VERSION == "3"
+CARPETA = f"voz{VERSION}"
+SUFIJO = f"-{VERSION}" if VERSION else ""
 VOZ = RAIZ / "public" / CARPETA
 FPS = 30
 
@@ -51,14 +55,14 @@ ESCENAS = [
     ("paso3", ["l19", "l20"], 0.8),
     ("paso4", ["l21", "l22", "l23"], 0.8),
     ("sorpresa", ["l24", "l25", "l26", "l27"], 0.8),
-    ("respuesta", ["l28", "l29", "l30"], 0.8),
+    ("respuesta", ["l28", "l29", "l30"] + (["l44"] if V3 else []), 0.8),
     ("almacen", ["l31", "l32", "l33", "l34"], 0.8),
     ("dudas", ["l35", "l36"], 0.8),
     ("lodge", ["l37", "l38"], 0.8),
     ("hoy", ["l39", "l40"], 0.8),
     ("final", ["l41", "l42", "l43"], 0.8),
 ]
-PAUSA = 0.75
+PAUSA = 0.85 if V3 else 0.75
 EXTRA = {"gancho": 0.6, "trampa": 1.0, "paso2": 1.4, "paso3": 0.8, "paso4": 1.0, "sorpresa": 1.0, "respuesta": 0.8, "almacen": 1.0, "dudas": 0.6, "lodge": 1.0, "hoy": 1.0}
 COLA_FINAL = 3.0
 SILABAS_ESPECIALES = {"1930": 7, "2014": 5, "gps": 3, "mcnally": 3, "agloe": 2, "lodge": 1, "esso": 2, "g": 1, "l": 2, "drafting": 3, "general": 3}
@@ -183,6 +187,12 @@ if V2:
         "nunca": ("mentira", "l1"), "dibujó": ("inventaron", "l2"), "apareció": ("verdad", "l3"), "copiones": ("copiones", "l2"), "puntito1": ("puntito", "l1"),
         "mapa42": ("mapa", "l42"), "agloe42": ("puntitos", "l42"), "puntito43": ("trampa", "l43"), "buscar": ("agloe", "l43"), "real43": ("real", "l43"),
     })
+if V3:
+    CLAVES.update({
+        "increíble": ("esperaba", "l28"), "copiado29": ("copiamos", "l29"), "existía29": ("existe", "l29"), "cierto": ("cierto", "l30"),
+        "cualquiera": ("cualquiera", "l44"), "probaba": ("probaba", "l44"), "dos31": ("dos", "l31"), "versión": ("versiones", "l31"), "famosa": ("famosa", "l32"),
+        "clara": ("comprobada", "l35"), "comprobado": ("comprobada", "l37"), "mismo38": ("misma", "l38"), "realidad": ("verdad", "l38"),
+    })
 M = {k: marca(*v) for k, v in CLAVES.items()}
 golpes = [M[k] for k in ("nunca", "apareció", "agloe", "gps", "problema", "demostrás", "trampa", "puntito", "agloe18", "prueba", "copió", "agloe25",
                          "agarramos", "existía29", "almacén33", "nunca36", "1930", "realidad", "2014", "real43")]
@@ -191,7 +201,7 @@ lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
     "escenas": escenas, "voces": voces, "palabras": palabras, "marcas": M, "golpes": golpes,
 }
-(RAIZ / ("src/linea-de-tiempo-2.json" if V2 else "src/linea-de-tiempo.json")).write_text(json.dumps(lt, ensure_ascii=False, indent=1))
+(RAIZ / f"src/linea-de-tiempo{SUFIJO}.json").write_text(json.dumps(lt, ensure_ascii=False, indent=1))
 
 # ---------------------------------------------------------------- ambiente sonoro
 SR = 48000
@@ -349,7 +359,7 @@ boom(fin_voz + 0.3, 0.8)
 out = np.tanh(out * 1.1) * 0.85
 pcm = (out * 32767).astype(np.int16)
 (RAIZ / "public/audio").mkdir(parents=True, exist_ok=True)
-with wave.open(str(RAIZ / ("public/audio/ambiente-2.wav" if V2 else "public/audio/ambiente.wav")), "wb") as w:
+with wave.open(str(RAIZ / f"public/audio/ambiente{SUFIJO}.wav"), "wb") as w:
     w.setnchannels(2)
     w.setsampwidth(2)
     w.setframerate(SR)
