@@ -85,7 +85,8 @@
     "menopausia": "remotion render Menopausia out/menopausia.mp4 --crf=24",
     "hashimoto": "remotion render Hashimoto out/hashimoto.mp4 --crf=24",
     "acufenos": "remotion render Acufenos out/acufenos.mp4 --crf=24",
-    "vertigo": "remotion render VertigoPosicional out/vertigo.mp4 --gl=swangle --crf=24"
+    "vertigo": "remotion render VertigoPosicional out/vertigo.mp4 --gl=swangle --crf=24",
+    "ojo-seco": "remotion render OjoSeco out/ojo-seco.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

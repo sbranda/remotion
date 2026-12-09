@@ -65,6 +65,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Estrés postraumático | EstresPostraumatico | 90 s | acuarela | SM | tept |
 | Acúfenos (tinnitus) | Acufenos | 90 s | neón | S | acufenos |
 | Vértigo posicional (VPPB, cristales del oído) | VertigoPosicional | 90 s | 3D (three.js) + marco neón | S | vertigo |
+| Ojo seco y pantallas (regla 20-20-20) | OjoSeco | 90 s | cuaderno | — | ojo-seco |
 
 ## Otros videos (no de salud)
 
@@ -80,4 +81,4 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 
 ## Ideas sugeridas y todavía no hechas
 
-Ojo seco y pantallas · Microbiota intestinal · Bostezos contagiosos · Efecto placebo y nocebo · Por qué olvidamos los sueños · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
+Microbiota intestinal · Bostezos contagiosos · Efecto placebo y nocebo · Por qué olvidamos los sueños · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.

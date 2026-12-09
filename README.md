@@ -1155,3 +1155,11 @@ npm run vertigo   # → out/vertigo.mp4 (usa --gl=swangle)
 ## Skill del proyecto: `reel-salud`
 
 En `.claude/skills/reel-salud/` está el procedimiento para armar reels nuevos como los anteriores (reglas de contenido, gancho y cierre, tabla de estilos, plantilla de código, registro, música, revisión con capturas, render, verificación y entrega) y `catalogo.md` con todos los temas hechos, para no repetirlos. Claude Code lo carga solo en las sesiones de este repo.
+
+## Ojo seco y pantallas: la regla 20-20-20 (90 s, estilo cuaderno)
+
+Reel `OjoSeco` (`src/ojoseco/OjoSeco.tsx`): gancho "Mientras mirás esto… ¿cuántas veces parpadeaste?", contador de parpadeos charlando vs. frente a la pantalla (ojos dibujados que parpadean), las 3 capas de la lágrima que se evaporan y se reponen con cada parpadeo, síntomas de fatiga visual digital, la regla 20-20-20 (reloj, 6 metros, cuenta regresiva de 20 s), "probalo ahora" con 5 parpadeos guiados, más trucos, señales de alarma y cierre. Música original suave.
+
+```bash
+npm run ojo-seco   # → out/ojo-seco.mp4
+```
