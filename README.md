@@ -1171,3 +1171,11 @@ Reel `Bostezos` (`src/bostezos/Bostezos.tsx`), con la etiqueta "MENTE" arriba y 
 ```bash
 npm run bostezos   # → out/bostezos.mp4
 ```
+
+## Efecto placebo y nocebo (90 s, Remotion, estilo revista)
+
+Reel `PlaceboNocebo` (`src/placebo/PlaceboNocebo.tsx`), con la sección "MENTE" arriba y el título "El poder de lo que esperás": gancho "Esta pastilla no tiene nada adentro" (cápsula animada que se abre y deja caer azúcar), qué es el placebo, el cerebro liberando endorfinas mientras baja un medidor de dolor, los detalles que cambian el efecto (dos pastillas, inyección, precio), el placebo "a cara descubierta", el nocebo con un prospecto que se despliega, "9 de cada 10" molestias con estatinas que aparecían también con placebo (estudio de 2021), los límites (alivia síntomas, no cura enfermedades) y cierre "Lo que esperás también es parte del tratamiento". Música original suave.
+
+```bash
+npm run placebo   # → out/placebo-nocebo.mp4
+```

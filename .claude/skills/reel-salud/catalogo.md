@@ -67,6 +67,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Vértigo posicional (VPPB, cristales del oído) | VertigoPosicional | 90 s | 3D (three.js) + marco neón | S | vertigo |
 | Ojo seco y pantallas (regla 20-20-20) | OjoSeco | 90 s | cuaderno | — | ojo-seco |
 | Bostezos contagiosos | Bostezos | 90 s | minimalista | M | bostezos |
+| Efecto placebo y nocebo (el poder de lo que esperás) | PlaceboNocebo | 90 s | revista | M | placebo |
 
 ## Otros videos (no de salud)
 
@@ -82,4 +83,4 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 
 ## Ideas sugeridas y todavía no hechas
 
-Microbiota intestinal · Efecto placebo y nocebo · Por qué olvidamos los sueños · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
+Microbiota intestinal · Por qué olvidamos los sueños · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
