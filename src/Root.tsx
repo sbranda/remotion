@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_BOSTEZOS, Bostezos } from "./bostezos/Bostezos";
 import { DURACION_OJO_SECO, OjoSeco } from "./ojoseco/OjoSeco";
 import { DURACION_VERTIGO, VertigoPosicional } from "./vertigo/VertigoPosicional";
 import { Acufenos, DURACION_ACUFENOS } from "./acufenos/Acufenos";
@@ -260,5 +261,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="VertigoPosicional" component={VertigoPosicional} durationInFrames={DURACION_VERTIGO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: ojo seco y pantallas, la regla 20-20-20, estilo cuaderno */}
     <Composition id="OjoSeco" component={OjoSeco} durationInFrames={DURACION_OJO_SECO} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: por qué se contagian los bostezos, estilo minimalista */}
+    <Composition id="Bostezos" component={Bostezos} durationInFrames={DURACION_BOSTEZOS} fps={30} width={1080} height={1920} />
   </>
 );

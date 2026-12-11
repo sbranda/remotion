@@ -1163,3 +1163,11 @@ Reel `OjoSeco` (`src/ojoseco/OjoSeco.tsx`): gancho "Mientras mirás esto… ¿cu
 ```bash
 npm run ojo-seco   # → out/ojo-seco.mp4
 ```
+
+## Bostezos: por qué se contagian (90 s, Remotion, estilo minimalista)
+
+Reel `Bostezos` (`src/bostezos/Bostezos.tsx`), con la etiqueta "MENTE" arriba y acento naranja: gancho "¿Bostezaste leyendo esto?" con una cara que bosteza, alcanza con ver, oír, leer o pensar un bostezo, un bostezo dura unos 6 s (y ya bostezamos en la panza), la hipótesis de enfriar el cerebro (con termómetro animado) y el mito del oxígeno, la cadena de contagio (zonas motoras que se activan; neuronas espejo como idea discutida), más contagio con familia y amigos (Norscia y Palagi, 2011), datos curiosos (desde los 4–5 años, menos con la edad, chimpancés, perros), cómo frenarlo (respirar por la nariz, algo frío en la frente) y cierre "Confesá: ¿cuántas veces bostezaste?". Música original suave.
+
+```bash
+npm run bostezos   # → out/bostezos.mp4
+```
