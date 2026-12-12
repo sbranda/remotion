@@ -1,0 +1,4531 @@
+{
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion": 275.558,
+ "finVoz": 272.308,
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "duracion": 18.515
+  },
+  {
+   "id": "dino",
+   "inicio": 18.515,
+   "duracion": 26.651
+  },
+  {
+   "id": "hallazgo",
+   "inicio": 45.166,
+   "duracion": 21.427
+  },
+  {
+   "id": "entierro",
+   "inicio": 66.593,
+   "duracion": 32.799
+  },
+  {
+   "id": "laboratorio",
+   "inicio": 99.393,
+   "duracion": 16.78
+  },
+  {
+   "id": "canales",
+   "inicio": 116.173,
+   "duracion": 25.659
+  },
+  {
+   "id": "quimica",
+   "inicio": 141.832,
+   "duracion": 20.497
+  },
+  {
+   "id": "trampa",
+   "inicio": 162.329,
+   "duracion": 14.548
+  },
+  {
+   "id": "diferencia",
+   "inicio": 176.877,
+   "duracion": 25.238
+  },
+  {
+   "id": "tres",
+   "inicio": 202.115,
+   "duracion": 22.599
+  },
+  {
+   "id": "dudas",
+   "inicio": 224.713,
+   "duracion": 23.636
+  },
+  {
+   "id": "aclaracion",
+   "inicio": 248.349,
+   "duracion": 5.925
+  },
+  {
+   "id": "final",
+   "inicio": 254.274,
+   "duracion": 21.284
+  }
+ ],
+ "voces": [
+  {
+   "id": "l1",
+   "src": "voz2/l1.wav",
+   "inicio": 0.4,
+   "duracion": 2.795
+  },
+  {
+   "id": "l2",
+   "src": "voz2/l2.wav",
+   "inicio": 4.045,
+   "duracion": 4.736
+  },
+  {
+   "id": "l3",
+   "src": "voz2/l3.wav",
+   "inicio": 9.631,
+   "duracion": 8.235
+  },
+  {
+   "id": "l4",
+   "src": "voz2/l4.wav",
+   "inicio": 19.315,
+   "duracion": 2.155
+  },
+  {
+   "id": "l5",
+   "src": "voz2/l5.wav",
+   "inicio": 22.32,
+   "duracion": 6.336
+  },
+  {
+   "id": "l6",
+   "src": "voz2/l6.wav",
+   "inicio": 29.506,
+   "duracion": 7.701
+  },
+  {
+   "id": "l7",
+   "src": "voz2/l7.wav",
+   "inicio": 38.057,
+   "duracion": 6.059
+  },
+  {
+   "id": "l8",
+   "src": "voz2/l8.wav",
+   "inicio": 45.966,
+   "duracion": 7.104
+  },
+  {
+   "id": "l9",
+   "src": "voz2/l9.wav",
+   "inicio": 53.92,
+   "duracion": 6.933
+  },
+  {
+   "id": "l10",
+   "src": "voz2/l10.wav",
+   "inicio": 61.703,
+   "duracion": 3.84
+  },
+  {
+   "id": "l11",
+   "src": "voz2/l11.wav",
+   "inicio": 67.393,
+   "duracion": 4.032
+  },
+  {
+   "id": "l12",
+   "src": "voz2/l12.wav",
+   "inicio": 72.275,
+   "duracion": 3.648
+  },
+  {
+   "id": "l13",
+   "src": "voz2/l13.wav",
+   "inicio": 76.773,
+   "duracion": 5.973
+  },
+  {
+   "id": "l14",
+   "src": "voz2/l14.wav",
+   "inicio": 83.597,
+   "duracion": 6.037
+  },
+  {
+   "id": "l15",
+   "src": "voz2/l15.wav",
+   "inicio": 90.484,
+   "duracion": 7.659
+  },
+  {
+   "id": "l16",
+   "src": "voz2/l16.wav",
+   "inicio": 100.193,
+   "duracion": 8.384
+  },
+  {
+   "id": "l17",
+   "src": "voz2/l17.wav",
+   "inicio": 109.427,
+   "duracion": 5.696
+  },
+  {
+   "id": "l18",
+   "src": "voz2/l18.wav",
+   "inicio": 116.973,
+   "duracion": 6.891
+  },
+  {
+   "id": "l19",
+   "src": "voz2/l19.wav",
+   "inicio": 124.713,
+   "duracion": 7.339
+  },
+  {
+   "id": "l20",
+   "src": "voz2/l20.wav",
+   "inicio": 132.902,
+   "duracion": 7.68
+  },
+  {
+   "id": "l21",
+   "src": "voz2/l21.wav",
+   "inicio": 142.632,
+   "duracion": 5.227
+  },
+  {
+   "id": "l22",
+   "src": "voz2/l22.wav",
+   "inicio": 148.709,
+   "duracion": 4.907
+  },
+  {
+   "id": "l23",
+   "src": "voz2/l23.wav",
+   "inicio": 154.465,
+   "duracion": 6.613
+  },
+  {
+   "id": "l24",
+   "src": "voz2/l24.wav",
+   "inicio": 163.129,
+   "duracion": 4.779
+  },
+  {
+   "id": "l25",
+   "src": "voz2/l25.wav",
+   "inicio": 168.757,
+   "duracion": 6.869
+  },
+  {
+   "id": "l26",
+   "src": "voz2/l26.wav",
+   "inicio": 177.677,
+   "duracion": 3.221
+  },
+  {
+   "id": "l27",
+   "src": "voz2/l27.wav",
+   "inicio": 181.748,
+   "duracion": 8.832
+  },
+  {
+   "id": "l28",
+   "src": "voz2/l28.wav",
+   "inicio": 191.43,
+   "duracion": 9.835
+  },
+  {
+   "id": "l29",
+   "src": "voz2/l29.wav",
+   "inicio": 202.915,
+   "duracion": 10.944
+  },
+  {
+   "id": "l30",
+   "src": "voz2/l30.wav",
+   "inicio": 214.709,
+   "duracion": 8.555
+  },
+  {
+   "id": "l31",
+   "src": "voz2/l31.wav",
+   "inicio": 225.513,
+   "duracion": 12.395
+  },
+  {
+   "id": "l32",
+   "src": "voz2/l32.wav",
+   "inicio": 238.758,
+   "duracion": 8.341
+  },
+  {
+   "id": "l33",
+   "src": "voz2/l33.wav",
+   "inicio": 249.149,
+   "duracion": 4.075
+  },
+  {
+   "id": "l34",
+   "src": "voz2/l34.wav",
+   "inicio": 255.074,
+   "duracion": 7.723
+  },
+  {
+   "id": "l35",
+   "src": "voz2/l35.wav",
+   "inicio": 263.647,
+   "duracion": 8.661
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Este",
+   "inicio": 0.42,
+   "fin": 0.739,
+   "voz": "l1"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 0.739,
+   "fin": 1.058,
+   "voz": "l1"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 1.058,
+   "fin": 1.377,
+   "voz": "l1"
+  },
+  {
+   "texto": "115",
+   "inicio": 1.377,
+   "fin": 2.187,
+   "voz": "l1"
+  },
+  {
+   "texto": "millones",
+   "inicio": 2.187,
+   "fin": 2.629,
+   "voz": "l1"
+  },
+  {
+   "texto": "de",
+   "inicio": 2.629,
+   "fin": 2.826,
+   "voz": "l1"
+  },
+  {
+   "texto": "años.",
+   "inicio": 2.826,
+   "fin": 3.145,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 4.065,
+   "fin": 4.279,
+   "voz": "l2"
+  },
+  {
+   "texto": "adentro,",
+   "inicio": 4.279,
+   "fin": 4.763,
+   "voz": "l2"
+  },
+  {
+   "texto": "según",
+   "inicio": 4.763,
+   "fin": 5.112,
+   "voz": "l2"
+  },
+  {
+   "texto": "un",
+   "inicio": 5.112,
+   "fin": 5.326,
+   "voz": "l2"
+  },
+  {
+   "texto": "grupo",
+   "inicio": 5.326,
+   "fin": 5.675,
+   "voz": "l2"
+  },
+  {
+   "texto": "de",
+   "inicio": 5.675,
+   "fin": 5.89,
+   "voz": "l2"
+  },
+  {
+   "texto": "científicos,",
+   "inicio": 5.89,
+   "fin": 6.508,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "todavía",
+   "inicio": 6.792,
+   "fin": 7.27,
+   "voz": "l2"
+  },
+  {
+   "texto": "quedan",
+   "inicio": 7.27,
+   "fin": 7.615,
+   "voz": "l2"
+  },
+  {
+   "texto": "rastros",
+   "inicio": 7.615,
+   "fin": 7.96,
+   "voz": "l2"
+  },
+  {
+   "texto": "de",
+   "inicio": 7.96,
+   "fin": 8.173,
+   "voz": "l2"
+  },
+  {
+   "texto": "su",
+   "inicio": 8.173,
+   "fin": 8.385,
+   "voz": "l2"
+  },
+  {
+   "texto": "sangre.",
+   "inicio": 8.385,
+   "fin": 8.731,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "En",
+   "inicio": 9.651,
+   "fin": 9.835,
+   "voz": "l3"
+  },
+  {
+   "texto": "el",
+   "inicio": 9.835,
+   "fin": 10.019,
+   "voz": "l3"
+  },
+  {
+   "texto": "mundo",
+   "inicio": 10.019,
+   "fin": 10.318,
+   "voz": "l3"
+  },
+  {
+   "texto": "hay",
+   "inicio": 10.318,
+   "fin": 10.502,
+   "voz": "l3"
+  },
+  {
+   "texto": "miles",
+   "inicio": 10.502,
+   "fin": 10.801,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.801,
+   "fin": 10.985,
+   "voz": "l3"
+  },
+  {
+   "texto": "huesos",
+   "inicio": 10.985,
+   "fin": 11.284,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 11.284,
+   "fin": 11.468,
+   "voz": "l3"
+  },
+  {
+   "texto": "dinosaurio.",
+   "inicio": 11.468,
+   "fin": 11.997,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 12.411,
+   "fin": 12.592,
+   "voz": "l3"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 12.592,
+   "fin": 12.886,
+   "voz": "l3"
+  },
+  {
+   "texto": "este",
+   "inicio": 12.886,
+   "fin": 13.179,
+   "voz": "l3"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.179,
+   "fin": 13.36,
+   "voz": "l3"
+  },
+  {
+   "texto": "distinto?",
+   "inicio": 13.36,
+   "fin": 13.766,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Te",
+   "inicio": 13.921,
+   "fin": 14.115,
+   "voz": "l3"
+  },
+  {
+   "texto": "lo",
+   "inicio": 14.115,
+   "fin": 14.309,
+   "voz": "l3"
+  },
+  {
+   "texto": "cuento",
+   "inicio": 14.309,
+   "fin": 14.624,
+   "voz": "l3"
+  },
+  {
+   "texto": "despacio.",
+   "inicio": 14.624,
+   "fin": 15.06,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 15.402,
+   "fin": 15.595,
+   "voz": "l3"
+  },
+  {
+   "texto": "al",
+   "inicio": 15.595,
+   "fin": 15.788,
+   "voz": "l3"
+  },
+  {
+   "texto": "final",
+   "inicio": 15.788,
+   "fin": 16.102,
+   "voz": "l3"
+  },
+  {
+   "texto": "vas",
+   "inicio": 16.102,
+   "fin": 16.295,
+   "voz": "l3"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.295,
+   "fin": 16.488,
+   "voz": "l3"
+  },
+  {
+   "texto": "ver",
+   "inicio": 16.488,
+   "fin": 16.681,
+   "voz": "l3"
+  },
+  {
+   "texto": "por",
+   "inicio": 16.681,
+   "fin": 16.874,
+   "voz": "l3"
+  },
+  {
+   "texto": "qué",
+   "inicio": 16.874,
+   "fin": 17.067,
+   "voz": "l3"
+  },
+  {
+   "texto": "importa",
+   "inicio": 17.067,
+   "fin": 17.502,
+   "voz": "l3"
+  },
+  {
+   "texto": "tanto.",
+   "inicio": 17.502,
+   "fin": 17.815,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Primero,",
+   "inicio": 19.335,
+   "fin": 19.849,
+   "voz": "l4"
+  },
+  {
+   "texto": "¿de",
+   "inicio": 19.849,
+   "fin": 20.078,
+   "voz": "l4"
+  },
+  {
+   "texto": "quién",
+   "inicio": 20.078,
+   "fin": 20.306,
+   "voz": "l4"
+  },
+  {
+   "texto": "era",
+   "inicio": 20.306,
+   "fin": 20.678,
+   "voz": "l4"
+  },
+  {
+   "texto": "este",
+   "inicio": 20.678,
+   "fin": 21.049,
+   "voz": "l4"
+  },
+  {
+   "texto": "hueso?",
+   "inicio": 21.049,
+   "fin": 21.42,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "De",
+   "inicio": 22.34,
+   "fin": 22.543,
+   "voz": "l5"
+  },
+  {
+   "texto": "un",
+   "inicio": 22.543,
+   "fin": 22.745,
+   "voz": "l5"
+  },
+  {
+   "texto": "Aratasaurus.",
+   "inicio": 22.745,
+   "fin": 23.454,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 23.805,
+   "fin": 24.007,
+   "voz": "l5"
+  },
+  {
+   "texto": "dinosaurio",
+   "inicio": 24.007,
+   "fin": 24.587,
+   "voz": "l5"
+  },
+  {
+   "texto": "carnívoro,",
+   "inicio": 24.587,
+   "fin": 25.167,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "que",
+   "inicio": 25.405,
+   "fin": 25.579,
+   "voz": "l5"
+  },
+  {
+   "texto": "caminaba",
+   "inicio": 25.579,
+   "fin": 26.08,
+   "voz": "l5"
+  },
+  {
+   "texto": "en",
+   "inicio": 26.08,
+   "fin": 26.254,
+   "voz": "l5"
+  },
+  {
+   "texto": "dos",
+   "inicio": 26.254,
+   "fin": 26.428,
+   "voz": "l5"
+  },
+  {
+   "texto": "patas",
+   "inicio": 26.428,
+   "fin": 26.711,
+   "voz": "l5"
+  },
+  {
+   "texto": "por",
+   "inicio": 26.711,
+   "fin": 26.886,
+   "voz": "l5"
+  },
+  {
+   "texto": "lo",
+   "inicio": 26.886,
+   "fin": 27.06,
+   "voz": "l5"
+  },
+  {
+   "texto": "que",
+   "inicio": 27.06,
+   "fin": 27.234,
+   "voz": "l5"
+  },
+  {
+   "texto": "hoy",
+   "inicio": 27.234,
+   "fin": 27.408,
+   "voz": "l5"
+  },
+  {
+   "texto": "es",
+   "inicio": 27.408,
+   "fin": 27.582,
+   "voz": "l5"
+  },
+  {
+   "texto": "el",
+   "inicio": 27.582,
+   "fin": 27.757,
+   "voz": "l5"
+  },
+  {
+   "texto": "noreste",
+   "inicio": 27.757,
+   "fin": 28.149,
+   "voz": "l5"
+  },
+  {
+   "texto": "de",
+   "inicio": 28.149,
+   "fin": 28.323,
+   "voz": "l5"
+  },
+  {
+   "texto": "Brasil.",
+   "inicio": 28.323,
+   "fin": 28.606,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "Medía",
+   "inicio": 29.526,
+   "fin": 29.909,
+   "voz": "l6"
+  },
+  {
+   "texto": "unos",
+   "inicio": 29.909,
+   "fin": 30.292,
+   "voz": "l6"
+  },
+  {
+   "texto": "3",
+   "inicio": 30.292,
+   "fin": 30.528,
+   "voz": "l6"
+  },
+  {
+   "texto": "metros,",
+   "inicio": 30.528,
+   "fin": 30.911,
+   "voz": "l6"
+  },
+  {
+   "texto": "contando",
+   "inicio": 30.911,
+   "fin": 31.442,
+   "voz": "l6"
+  },
+  {
+   "texto": "la",
+   "inicio": 31.442,
+   "fin": 31.678,
+   "voz": "l6"
+  },
+  {
+   "texto": "cola.",
+   "inicio": 31.678,
+   "fin": 32.061,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 32.604,
+   "fin": 32.82,
+   "voz": "l6"
+  },
+  {
+   "texto": "pesaba",
+   "inicio": 32.82,
+   "fin": 33.305,
+   "voz": "l6"
+  },
+  {
+   "texto": "unos",
+   "inicio": 33.305,
+   "fin": 33.655,
+   "voz": "l6"
+  },
+  {
+   "texto": "34",
+   "inicio": 33.655,
+   "fin": 34.409,
+   "voz": "l6"
+  },
+  {
+   "texto": "kilos,",
+   "inicio": 34.409,
+   "fin": 34.759,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "más",
+   "inicio": 34.893,
+   "fin": 35.08,
+   "voz": "l6"
+  },
+  {
+   "texto": "o",
+   "inicio": 35.08,
+   "fin": 35.267,
+   "voz": "l6"
+  },
+  {
+   "texto": "menos",
+   "inicio": 35.267,
+   "fin": 35.57,
+   "voz": "l6"
+  },
+  {
+   "texto": "como",
+   "inicio": 35.57,
+   "fin": 35.874,
+   "voz": "l6"
+  },
+  {
+   "texto": "un",
+   "inicio": 35.874,
+   "fin": 36.06,
+   "voz": "l6"
+  },
+  {
+   "texto": "chico",
+   "inicio": 36.06,
+   "fin": 36.364,
+   "voz": "l6"
+  },
+  {
+   "texto": "de",
+   "inicio": 36.364,
+   "fin": 36.55,
+   "voz": "l6"
+  },
+  {
+   "texto": "10",
+   "inicio": 36.55,
+   "fin": 36.854,
+   "voz": "l6"
+  },
+  {
+   "texto": "años.",
+   "inicio": 36.854,
+   "fin": 37.157,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "Probablemente",
+   "inicio": 38.077,
+   "fin": 38.881,
+   "voz": "l7"
+  },
+  {
+   "texto": "tenía",
+   "inicio": 38.881,
+   "fin": 39.254,
+   "voz": "l7"
+  },
+  {
+   "texto": "plumas,",
+   "inicio": 39.254,
+   "fin": 39.627,
+   "voz": "l7"
+  },
+  {
+   "texto": "como",
+   "inicio": 39.627,
+   "fin": 40.0,
+   "voz": "l7"
+  },
+  {
+   "texto": "muchos",
+   "inicio": 40.0,
+   "fin": 40.373,
+   "voz": "l7"
+  },
+  {
+   "texto": "de",
+   "inicio": 40.373,
+   "fin": 40.603,
+   "voz": "l7"
+  },
+  {
+   "texto": "sus",
+   "inicio": 40.603,
+   "fin": 40.832,
+   "voz": "l7"
+  },
+  {
+   "texto": "parientes.",
+   "inicio": 40.832,
+   "fin": 41.349,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 41.775,
+   "fin": 41.97,
+   "voz": "l7"
+  },
+  {
+   "texto": "era",
+   "inicio": 41.97,
+   "fin": 42.287,
+   "voz": "l7"
+  },
+  {
+   "texto": "joven:",
+   "inicio": 42.287,
+   "fin": 42.604,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "murió",
+   "inicio": 42.604,
+   "fin": 42.92,
+   "voz": "l7"
+  },
+  {
+   "texto": "con",
+   "inicio": 42.92,
+   "fin": 43.115,
+   "voz": "l7"
+  },
+  {
+   "texto": "unos",
+   "inicio": 43.115,
+   "fin": 43.432,
+   "voz": "l7"
+  },
+  {
+   "texto": "4",
+   "inicio": 43.432,
+   "fin": 43.749,
+   "voz": "l7"
+  },
+  {
+   "texto": "años.",
+   "inicio": 43.749,
+   "fin": 44.066,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "De",
+   "inicio": 45.986,
+   "fin": 46.158,
+   "voz": "l8"
+  },
+  {
+   "texto": "él",
+   "inicio": 46.158,
+   "fin": 46.331,
+   "voz": "l8"
+  },
+  {
+   "texto": "solo",
+   "inicio": 46.331,
+   "fin": 46.61,
+   "voz": "l8"
+  },
+  {
+   "texto": "se",
+   "inicio": 46.61,
+   "fin": 46.783,
+   "voz": "l8"
+  },
+  {
+   "texto": "conoce",
+   "inicio": 46.783,
+   "fin": 47.17,
+   "voz": "l8"
+  },
+  {
+   "texto": "una",
+   "inicio": 47.17,
+   "fin": 47.45,
+   "voz": "l8"
+  },
+  {
+   "texto": "pata.",
+   "inicio": 47.45,
+   "fin": 47.73,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "Apareció",
+   "inicio": 48.009,
+   "fin": 48.555,
+   "voz": "l8"
+  },
+  {
+   "texto": "en",
+   "inicio": 48.555,
+   "fin": 48.745,
+   "voz": "l8"
+  },
+  {
+   "texto": "2008,",
+   "inicio": 48.745,
+   "fin": 49.172,
+   "voz": "l8"
+  },
+  {
+   "texto": "en",
+   "inicio": 49.172,
+   "fin": 49.362,
+   "voz": "l8"
+  },
+  {
+   "texto": "una",
+   "inicio": 49.362,
+   "fin": 49.671,
+   "voz": "l8"
+  },
+  {
+   "texto": "mina",
+   "inicio": 49.671,
+   "fin": 49.979,
+   "voz": "l8"
+  },
+  {
+   "texto": "de",
+   "inicio": 49.979,
+   "fin": 50.169,
+   "voz": "l8"
+  },
+  {
+   "texto": "yeso",
+   "inicio": 50.169,
+   "fin": 50.478,
+   "voz": "l8"
+  },
+  {
+   "texto": "de",
+   "inicio": 50.478,
+   "fin": 50.667,
+   "voz": "l8"
+  },
+  {
+   "texto": "Ceará.",
+   "inicio": 50.667,
+   "fin": 50.976,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 51.438,
+   "fin": 51.639,
+   "voz": "l8"
+  },
+  {
+   "texto": "resto",
+   "inicio": 51.639,
+   "fin": 51.965,
+   "voz": "l8"
+  },
+  {
+   "texto": "del",
+   "inicio": 51.965,
+   "fin": 52.166,
+   "voz": "l8"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 52.166,
+   "fin": 52.493,
+   "voz": "l8"
+  },
+  {
+   "texto": "se",
+   "inicio": 52.493,
+   "fin": 52.694,
+   "voz": "l8"
+  },
+  {
+   "texto": "perdió.",
+   "inicio": 52.694,
+   "fin": 53.02,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "10",
+   "inicio": 53.94,
+   "fin": 54.335,
+   "voz": "l9"
+  },
+  {
+   "texto": "años",
+   "inicio": 54.335,
+   "fin": 54.73,
+   "voz": "l9"
+  },
+  {
+   "texto": "después,",
+   "inicio": 54.73,
+   "fin": 55.125,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "esa",
+   "inicio": 55.287,
+   "fin": 55.575,
+   "voz": "l9"
+  },
+  {
+   "texto": "pata",
+   "inicio": 55.575,
+   "fin": 55.862,
+   "voz": "l9"
+  },
+  {
+   "texto": "estaba",
+   "inicio": 55.862,
+   "fin": 56.26,
+   "voz": "l9"
+  },
+  {
+   "texto": "en",
+   "inicio": 56.26,
+   "fin": 56.437,
+   "voz": "l9"
+  },
+  {
+   "texto": "el",
+   "inicio": 56.437,
+   "fin": 56.614,
+   "voz": "l9"
+  },
+  {
+   "texto": "Museo",
+   "inicio": 56.614,
+   "fin": 56.902,
+   "voz": "l9"
+  },
+  {
+   "texto": "Nacional",
+   "inicio": 56.902,
+   "fin": 57.3,
+   "voz": "l9"
+  },
+  {
+   "texto": "de",
+   "inicio": 57.3,
+   "fin": 57.477,
+   "voz": "l9"
+  },
+  {
+   "texto": "Río",
+   "inicio": 57.477,
+   "fin": 57.654,
+   "voz": "l9"
+  },
+  {
+   "texto": "de",
+   "inicio": 57.654,
+   "fin": 57.831,
+   "voz": "l9"
+  },
+  {
+   "texto": "Janeiro",
+   "inicio": 57.831,
+   "fin": 58.229,
+   "voz": "l9"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 58.229,
+   "fin": 58.517,
+   "voz": "l9"
+  },
+  {
+   "texto": "el",
+   "inicio": 58.517,
+   "fin": 58.694,
+   "voz": "l9"
+  },
+  {
+   "texto": "museo",
+   "inicio": 58.694,
+   "fin": 58.982,
+   "voz": "l9"
+  },
+  {
+   "texto": "se",
+   "inicio": 58.982,
+   "fin": 59.159,
+   "voz": "l9"
+  },
+  {
+   "texto": "incendió.",
+   "inicio": 59.159,
+   "fin": 59.557,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 60.084,
+   "fin": 60.283,
+   "voz": "l9"
+  },
+  {
+   "texto": "se",
+   "inicio": 60.283,
+   "fin": 60.481,
+   "voz": "l9"
+  },
+  {
+   "texto": "salvó.",
+   "inicio": 60.481,
+   "fin": 60.803,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 61.723,
+   "fin": 61.922,
+   "voz": "l10"
+  },
+  {
+   "texto": "eso",
+   "inicio": 61.922,
+   "fin": 62.245,
+   "voz": "l10"
+  },
+  {
+   "texto": "su",
+   "inicio": 62.245,
+   "fin": 62.444,
+   "voz": "l10"
+  },
+  {
+   "texto": "nombre",
+   "inicio": 62.444,
+   "fin": 62.767,
+   "voz": "l10"
+  },
+  {
+   "texto": "significa,",
+   "inicio": 62.767,
+   "fin": 63.339,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "en",
+   "inicio": 63.577,
+   "fin": 63.787,
+   "voz": "l10"
+  },
+  {
+   "texto": "lengua",
+   "inicio": 63.787,
+   "fin": 64.128,
+   "voz": "l10"
+  },
+  {
+   "texto": "tupí,",
+   "inicio": 64.128,
+   "fin": 64.469,
+   "voz": "l10"
+  },
+  {
+   "texto": "nacido",
+   "inicio": 64.469,
+   "fin": 64.942,
+   "voz": "l10"
+  },
+  {
+   "texto": "del",
+   "inicio": 64.942,
+   "fin": 65.152,
+   "voz": "l10"
+  },
+  {
+   "texto": "fuego.",
+   "inicio": 65.152,
+   "fin": 65.493,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "Ahora,",
+   "inicio": 67.413,
+   "fin": 67.938,
+   "voz": "l11"
+  },
+  {
+   "texto": "la",
+   "inicio": 67.938,
+   "fin": 68.171,
+   "voz": "l11"
+  },
+  {
+   "texto": "gran",
+   "inicio": 68.171,
+   "fin": 68.404,
+   "voz": "l11"
+  },
+  {
+   "texto": "pregunta.",
+   "inicio": 68.404,
+   "fin": 68.928,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "¿Cómo",
+   "inicio": 69.276,
+   "fin": 69.567,
+   "voz": "l11"
+  },
+  {
+   "texto": "pudo",
+   "inicio": 69.567,
+   "fin": 69.857,
+   "voz": "l11"
+  },
+  {
+   "texto": "durar",
+   "inicio": 69.857,
+   "fin": 70.147,
+   "voz": "l11"
+  },
+  {
+   "texto": "tanto",
+   "inicio": 70.147,
+   "fin": 70.437,
+   "voz": "l11"
+  },
+  {
+   "texto": "algo",
+   "inicio": 70.437,
+   "fin": 70.728,
+   "voz": "l11"
+  },
+  {
+   "texto": "de",
+   "inicio": 70.728,
+   "fin": 70.906,
+   "voz": "l11"
+  },
+  {
+   "texto": "su",
+   "inicio": 70.906,
+   "fin": 71.085,
+   "voz": "l11"
+  },
+  {
+   "texto": "sangre?",
+   "inicio": 71.085,
+   "fin": 71.375,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 72.295,
+   "fin": 72.58,
+   "voz": "l12"
+  },
+  {
+   "texto": "el",
+   "inicio": 72.58,
+   "fin": 72.756,
+   "voz": "l12"
+  },
+  {
+   "texto": "animal",
+   "inicio": 72.756,
+   "fin": 73.15,
+   "voz": "l12"
+  },
+  {
+   "texto": "murió,",
+   "inicio": 73.15,
+   "fin": 73.435,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "quedó",
+   "inicio": 73.678,
+   "fin": 73.966,
+   "voz": "l12"
+  },
+  {
+   "texto": "tapado",
+   "inicio": 73.966,
+   "fin": 74.365,
+   "voz": "l12"
+  },
+  {
+   "texto": "muy",
+   "inicio": 74.365,
+   "fin": 74.543,
+   "voz": "l12"
+  },
+  {
+   "texto": "rápido",
+   "inicio": 74.543,
+   "fin": 74.942,
+   "voz": "l12"
+  },
+  {
+   "texto": "por",
+   "inicio": 74.942,
+   "fin": 75.119,
+   "voz": "l12"
+  },
+  {
+   "texto": "agua",
+   "inicio": 75.119,
+   "fin": 75.408,
+   "voz": "l12"
+  },
+  {
+   "texto": "y",
+   "inicio": 75.408,
+   "fin": 75.585,
+   "voz": "l12"
+  },
+  {
+   "texto": "barro.",
+   "inicio": 75.585,
+   "fin": 75.873,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 76.793,
+   "fin": 77.095,
+   "voz": "l13"
+  },
+  {
+   "texto": "barro",
+   "inicio": 77.095,
+   "fin": 77.397,
+   "voz": "l13"
+  },
+  {
+   "texto": "estaba",
+   "inicio": 77.397,
+   "fin": 77.815,
+   "voz": "l13"
+  },
+  {
+   "texto": "cubierto",
+   "inicio": 77.815,
+   "fin": 78.233,
+   "voz": "l13"
+  },
+  {
+   "texto": "por",
+   "inicio": 78.233,
+   "fin": 78.419,
+   "voz": "l13"
+  },
+  {
+   "texto": "una",
+   "inicio": 78.419,
+   "fin": 78.721,
+   "voz": "l13"
+  },
+  {
+   "texto": "capa",
+   "inicio": 78.721,
+   "fin": 79.023,
+   "voz": "l13"
+  },
+  {
+   "texto": "de",
+   "inicio": 79.023,
+   "fin": 79.209,
+   "voz": "l13"
+  },
+  {
+   "texto": "microbios.",
+   "inicio": 79.209,
+   "fin": 79.627,
+   "voz": "l13",
+   "finFrase": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 80.03,
+   "fin": 80.348,
+   "voz": "l13"
+  },
+  {
+   "texto": "especie",
+   "inicio": 80.348,
+   "fin": 80.788,
+   "voz": "l13"
+  },
+  {
+   "texto": "de",
+   "inicio": 80.788,
+   "fin": 80.984,
+   "voz": "l13"
+  },
+  {
+   "texto": "alfombra",
+   "inicio": 80.984,
+   "fin": 81.424,
+   "voz": "l13"
+  },
+  {
+   "texto": "viva,",
+   "inicio": 81.424,
+   "fin": 81.742,
+   "voz": "l13"
+  },
+  {
+   "texto": "verde",
+   "inicio": 81.742,
+   "fin": 82.061,
+   "voz": "l13"
+  },
+  {
+   "texto": "y",
+   "inicio": 82.061,
+   "fin": 82.256,
+   "voz": "l13"
+  },
+  {
+   "texto": "babosa.",
+   "inicio": 82.256,
+   "fin": 82.697,
+   "voz": "l13",
+   "finFrase": true
+  },
+  {
+   "texto": "Ahí",
+   "inicio": 83.617,
+   "fin": 83.937,
+   "voz": "l14"
+  },
+  {
+   "texto": "abajo",
+   "inicio": 83.937,
+   "fin": 84.38,
+   "voz": "l14"
+  },
+  {
+   "texto": "casi",
+   "inicio": 84.38,
+   "fin": 84.7,
+   "voz": "l14"
+  },
+  {
+   "texto": "no",
+   "inicio": 84.7,
+   "fin": 84.897,
+   "voz": "l14"
+  },
+  {
+   "texto": "había",
+   "inicio": 84.897,
+   "fin": 85.217,
+   "voz": "l14"
+  },
+  {
+   "texto": "oxígeno.",
+   "inicio": 85.217,
+   "fin": 85.783,
+   "voz": "l14",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 86.291,
+   "fin": 86.47,
+   "voz": "l14"
+  },
+  {
+   "texto": "sin",
+   "inicio": 86.47,
+   "fin": 86.648,
+   "voz": "l14"
+  },
+  {
+   "texto": "oxígeno,",
+   "inicio": 86.648,
+   "fin": 87.162,
+   "voz": "l14",
+   "finFrase": true
+  },
+  {
+   "texto": "todo",
+   "inicio": 87.287,
+   "fin": 87.626,
+   "voz": "l14"
+  },
+  {
+   "texto": "se",
+   "inicio": 87.626,
+   "fin": 87.835,
+   "voz": "l14"
+  },
+  {
+   "texto": "descompone",
+   "inicio": 87.835,
+   "fin": 88.435,
+   "voz": "l14"
+  },
+  {
+   "texto": "muchísimo",
+   "inicio": 88.435,
+   "fin": 89.036,
+   "voz": "l14"
+  },
+  {
+   "texto": "más",
+   "inicio": 89.036,
+   "fin": 89.245,
+   "voz": "l14"
+  },
+  {
+   "texto": "lento.",
+   "inicio": 89.245,
+   "fin": 89.584,
+   "voz": "l14",
+   "finFrase": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 90.504,
+   "fin": 90.703,
+   "voz": "l15"
+  },
+  {
+   "texto": "el",
+   "inicio": 90.703,
+   "fin": 90.902,
+   "voz": "l15"
+  },
+  {
+   "texto": "tiempo,",
+   "inicio": 90.902,
+   "fin": 91.225,
+   "voz": "l15",
+   "finFrase": true
+  },
+  {
+   "texto": "un",
+   "inicio": 91.354,
+   "fin": 91.54,
+   "voz": "l15"
+  },
+  {
+   "texto": "mineral",
+   "inicio": 91.54,
+   "fin": 91.958,
+   "voz": "l15"
+  },
+  {
+   "texto": "de",
+   "inicio": 91.958,
+   "fin": 92.144,
+   "voz": "l15"
+  },
+  {
+   "texto": "manganeso",
+   "inicio": 92.144,
+   "fin": 92.679,
+   "voz": "l15"
+  },
+  {
+   "texto": "se",
+   "inicio": 92.679,
+   "fin": 92.865,
+   "voz": "l15"
+  },
+  {
+   "texto": "fue",
+   "inicio": 92.865,
+   "fin": 93.051,
+   "voz": "l15"
+  },
+  {
+   "texto": "metiendo",
+   "inicio": 93.051,
+   "fin": 93.469,
+   "voz": "l15"
+  },
+  {
+   "texto": "en",
+   "inicio": 93.469,
+   "fin": 93.655,
+   "voz": "l15"
+  },
+  {
+   "texto": "el",
+   "inicio": 93.655,
+   "fin": 93.841,
+   "voz": "l15"
+  },
+  {
+   "texto": "hueso.",
+   "inicio": 93.841,
+   "fin": 94.143,
+   "voz": "l15",
+   "finFrase": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 94.686,
+   "fin": 94.896,
+   "voz": "l15"
+  },
+  {
+   "texto": "científicos",
+   "inicio": 94.896,
+   "fin": 95.498,
+   "voz": "l15"
+  },
+  {
+   "texto": "creen",
+   "inicio": 95.498,
+   "fin": 95.708,
+   "voz": "l15"
+  },
+  {
+   "texto": "que",
+   "inicio": 95.708,
+   "fin": 95.918,
+   "voz": "l15"
+  },
+  {
+   "texto": "funcionó",
+   "inicio": 95.918,
+   "fin": 96.389,
+   "voz": "l15"
+  },
+  {
+   "texto": "como",
+   "inicio": 96.389,
+   "fin": 96.73,
+   "voz": "l15"
+  },
+  {
+   "texto": "una",
+   "inicio": 96.73,
+   "fin": 97.071,
+   "voz": "l15"
+  },
+  {
+   "texto": "cápsula",
+   "inicio": 97.071,
+   "fin": 97.542,
+   "voz": "l15"
+  },
+  {
+   "texto": "del",
+   "inicio": 97.542,
+   "fin": 97.752,
+   "voz": "l15"
+  },
+  {
+   "texto": "tiempo.",
+   "inicio": 97.752,
+   "fin": 98.093,
+   "voz": "l15",
+   "finFrase": true
+  },
+  {
+   "texto": "115",
+   "inicio": 100.213,
+   "fin": 100.867,
+   "voz": "l16"
+  },
+  {
+   "texto": "millones",
+   "inicio": 100.867,
+   "fin": 101.224,
+   "voz": "l16"
+  },
+  {
+   "texto": "de",
+   "inicio": 101.224,
+   "fin": 101.383,
+   "voz": "l16"
+  },
+  {
+   "texto": "años",
+   "inicio": 101.383,
+   "fin": 101.64,
+   "voz": "l16"
+  },
+  {
+   "texto": "después,",
+   "inicio": 101.64,
+   "fin": 101.898,
+   "voz": "l16",
+   "finFrase": true
+  },
+  {
+   "texto": "en",
+   "inicio": 102.021,
+   "fin": 102.385,
+   "voz": "l16"
+  },
+  {
+   "texto": "2024,",
+   "inicio": 102.385,
+   "fin": 103.889,
+   "voz": "l16",
+   "finFrase": true
+  },
+  {
+   "texto": "la",
+   "inicio": 104.24,
+   "fin": 104.433,
+   "voz": "l16"
+  },
+  {
+   "texto": "pata",
+   "inicio": 104.433,
+   "fin": 104.747,
+   "voz": "l16"
+  },
+  {
+   "texto": "viaja",
+   "inicio": 104.747,
+   "fin": 105.062,
+   "voz": "l16"
+  },
+  {
+   "texto": "a",
+   "inicio": 105.062,
+   "fin": 105.255,
+   "voz": "l16"
+  },
+  {
+   "texto": "Australia,",
+   "inicio": 105.255,
+   "fin": 105.69,
+   "voz": "l16",
+   "finFrase": true
+  },
+  {
+   "texto": "a",
+   "inicio": 106.057,
+   "fin": 106.235,
+   "voz": "l16"
+  },
+  {
+   "texto": "un",
+   "inicio": 106.235,
+   "fin": 106.413,
+   "voz": "l16"
+  },
+  {
+   "texto": "laboratorio",
+   "inicio": 106.413,
+   "fin": 107.036,
+   "voz": "l16"
+  },
+  {
+   "texto": "que",
+   "inicio": 107.036,
+   "fin": 107.214,
+   "voz": "l16"
+  },
+  {
+   "texto": "estudia",
+   "inicio": 107.214,
+   "fin": 107.614,
+   "voz": "l16"
+  },
+  {
+   "texto": "moléculas",
+   "inicio": 107.614,
+   "fin": 108.126,
+   "voz": "l16"
+  },
+  {
+   "texto": "antiguas.",
+   "inicio": 108.126,
+   "fin": 108.527,
+   "voz": "l16",
+   "finFrase": true
+  },
+  {
+   "texto": "Ahí",
+   "inicio": 109.447,
+   "fin": 109.77,
+   "voz": "l17"
+  },
+  {
+   "texto": "cortan",
+   "inicio": 109.77,
+   "fin": 110.093,
+   "voz": "l17"
+  },
+  {
+   "texto": "el",
+   "inicio": 110.093,
+   "fin": 110.292,
+   "voz": "l17"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 110.292,
+   "fin": 110.615,
+   "voz": "l17"
+  },
+  {
+   "texto": "en",
+   "inicio": 110.615,
+   "fin": 110.814,
+   "voz": "l17"
+  },
+  {
+   "texto": "láminas",
+   "inicio": 110.814,
+   "fin": 111.261,
+   "voz": "l17"
+  },
+  {
+   "texto": "finísimas,",
+   "inicio": 111.261,
+   "fin": 111.833,
+   "voz": "l17"
+  },
+  {
+   "texto": "más",
+   "inicio": 111.833,
+   "fin": 112.031,
+   "voz": "l17"
+  },
+  {
+   "texto": "finas",
+   "inicio": 112.031,
+   "fin": 112.354,
+   "voz": "l17"
+  },
+  {
+   "texto": "que",
+   "inicio": 112.354,
+   "fin": 112.553,
+   "voz": "l17"
+  },
+  {
+   "texto": "un",
+   "inicio": 112.553,
+   "fin": 112.752,
+   "voz": "l17"
+  },
+  {
+   "texto": "pelo.",
+   "inicio": 112.752,
+   "fin": 113.075,
+   "voz": "l17",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 113.443,
+   "fin": 113.622,
+   "voz": "l17"
+  },
+  {
+   "texto": "las",
+   "inicio": 113.622,
+   "fin": 113.8,
+   "voz": "l17"
+  },
+  {
+   "texto": "ponen",
+   "inicio": 113.8,
+   "fin": 114.091,
+   "voz": "l17"
+  },
+  {
+   "texto": "bajo",
+   "inicio": 114.091,
+   "fin": 114.381,
+   "voz": "l17"
+  },
+  {
+   "texto": "el",
+   "inicio": 114.381,
+   "fin": 114.559,
+   "voz": "l17"
+  },
+  {
+   "texto": "microscopio.",
+   "inicio": 114.559,
+   "fin": 115.073,
+   "voz": "l17",
+   "finFrase": true
+  },
+  {
+   "texto": "Adentro",
+   "inicio": 116.993,
+   "fin": 117.304,
+   "voz": "l18"
+  },
+  {
+   "texto": "del",
+   "inicio": 117.304,
+   "fin": 117.442,
+   "voz": "l18"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 117.442,
+   "fin": 117.667,
+   "voz": "l18"
+  },
+  {
+   "texto": "hay",
+   "inicio": 117.667,
+   "fin": 117.805,
+   "voz": "l18"
+  },
+  {
+   "texto": "canales.",
+   "inicio": 117.805,
+   "fin": 118.116,
+   "voz": "l18",
+   "finFrase": true
+  },
+  {
+   "texto": "Son",
+   "inicio": 118.237,
+   "fin": 118.482,
+   "voz": "l18"
+  },
+  {
+   "texto": "los",
+   "inicio": 118.482,
+   "fin": 118.727,
+   "voz": "l18"
+  },
+  {
+   "texto": "túneles",
+   "inicio": 118.727,
+   "fin": 119.278,
+   "voz": "l18"
+  },
+  {
+   "texto": "por",
+   "inicio": 119.278,
+   "fin": 119.524,
+   "voz": "l18"
+  },
+  {
+   "texto": "donde",
+   "inicio": 119.524,
+   "fin": 119.922,
+   "voz": "l18"
+  },
+  {
+   "texto": "pasaban",
+   "inicio": 119.922,
+   "fin": 120.473,
+   "voz": "l18"
+  },
+  {
+   "texto": "los",
+   "inicio": 120.473,
+   "fin": 120.719,
+   "voz": "l18"
+  },
+  {
+   "texto": "vasos",
+   "inicio": 120.719,
+   "fin": 121.117,
+   "voz": "l18"
+  },
+  {
+   "texto": "sanguíneos",
+   "inicio": 121.117,
+   "fin": 121.668,
+   "voz": "l18"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 121.668,
+   "fin": 122.067,
+   "voz": "l18"
+  },
+  {
+   "texto": "el",
+   "inicio": 122.067,
+   "fin": 122.312,
+   "voz": "l18"
+  },
+  {
+   "texto": "animal",
+   "inicio": 122.312,
+   "fin": 122.863,
+   "voz": "l18"
+  },
+  {
+   "texto": "estaba",
+   "inicio": 122.863,
+   "fin": 123.415,
+   "voz": "l18"
+  },
+  {
+   "texto": "vivo.",
+   "inicio": 123.415,
+   "fin": 123.813,
+   "voz": "l18",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 124.733,
+   "fin": 124.941,
+   "voz": "l19"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 124.941,
+   "fin": 125.279,
+   "voz": "l19"
+  },
+  {
+   "texto": "de",
+   "inicio": 125.279,
+   "fin": 125.487,
+   "voz": "l19"
+  },
+  {
+   "texto": "esos",
+   "inicio": 125.487,
+   "fin": 125.824,
+   "voz": "l19"
+  },
+  {
+   "texto": "canales",
+   "inicio": 125.824,
+   "fin": 126.292,
+   "voz": "l19"
+  },
+  {
+   "texto": "aparecen",
+   "inicio": 126.292,
+   "fin": 126.889,
+   "voz": "l19"
+  },
+  {
+   "texto": "muchísimas",
+   "inicio": 126.889,
+   "fin": 127.487,
+   "voz": "l19"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 127.487,
+   "fin": 127.954,
+   "voz": "l19"
+  },
+  {
+   "texto": "ovaladas.",
+   "inicio": 127.954,
+   "fin": 128.552,
+   "voz": "l19",
+   "finFrase": true
+  },
+  {
+   "texto": "Todas",
+   "inicio": 128.903,
+   "fin": 129.278,
+   "voz": "l19"
+  },
+  {
+   "texto": "parecidas.",
+   "inicio": 129.278,
+   "fin": 129.942,
+   "voz": "l19",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 130.234,
+   "fin": 130.409,
+   "voz": "l19"
+  },
+  {
+   "texto": "del",
+   "inicio": 130.409,
+   "fin": 130.583,
+   "voz": "l19"
+  },
+  {
+   "texto": "tamaño",
+   "inicio": 130.583,
+   "fin": 130.976,
+   "voz": "l19"
+  },
+  {
+   "texto": "de",
+   "inicio": 130.976,
+   "fin": 131.151,
+   "voz": "l19"
+  },
+  {
+   "texto": "un",
+   "inicio": 131.151,
+   "fin": 131.325,
+   "voz": "l19"
+  },
+  {
+   "texto": "glóbulo",
+   "inicio": 131.325,
+   "fin": 131.718,
+   "voz": "l19"
+  },
+  {
+   "texto": "rojo.",
+   "inicio": 131.718,
+   "fin": 132.002,
+   "voz": "l19",
+   "finFrase": true
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 132.922,
+   "fin": 133.277,
+   "voz": "l20",
+   "finFrase": true
+  },
+  {
+   "texto": "esta",
+   "inicio": 133.277,
+   "fin": 133.633,
+   "voz": "l20"
+  },
+  {
+   "texto": "imagen",
+   "inicio": 133.633,
+   "fin": 134.125,
+   "voz": "l20"
+  },
+  {
+   "texto": "es",
+   "inicio": 134.125,
+   "fin": 134.343,
+   "voz": "l20"
+  },
+  {
+   "texto": "una",
+   "inicio": 134.343,
+   "fin": 134.699,
+   "voz": "l20"
+  },
+  {
+   "texto": "recreación.",
+   "inicio": 134.699,
+   "fin": 135.19,
+   "voz": "l20",
+   "finFrase": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 135.549,
+   "fin": 135.757,
+   "voz": "l20"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 135.757,
+   "fin": 136.225,
+   "voz": "l20"
+  },
+  {
+   "texto": "reales",
+   "inicio": 136.225,
+   "fin": 136.564,
+   "voz": "l20"
+  },
+  {
+   "texto": "miden",
+   "inicio": 136.564,
+   "fin": 136.902,
+   "voz": "l20"
+  },
+  {
+   "texto": "dos",
+   "inicio": 136.902,
+   "fin": 137.11,
+   "voz": "l20"
+  },
+  {
+   "texto": "centésimas",
+   "inicio": 137.11,
+   "fin": 137.708,
+   "voz": "l20"
+  },
+  {
+   "texto": "de",
+   "inicio": 137.708,
+   "fin": 137.916,
+   "voz": "l20"
+  },
+  {
+   "texto": "milímetro.",
+   "inicio": 137.916,
+   "fin": 138.515,
+   "voz": "l20",
+   "finFrase": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 138.885,
+   "fin": 139.242,
+   "voz": "l20"
+  },
+  {
+   "texto": "se",
+   "inicio": 139.242,
+   "fin": 139.461,
+   "voz": "l20"
+  },
+  {
+   "texto": "ven",
+   "inicio": 139.461,
+   "fin": 139.681,
+   "voz": "l20"
+  },
+  {
+   "texto": "con",
+   "inicio": 139.681,
+   "fin": 139.901,
+   "voz": "l20"
+  },
+  {
+   "texto": "microscopio.",
+   "inicio": 139.901,
+   "fin": 140.532,
+   "voz": "l20",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 142.652,
+   "fin": 142.981,
+   "voz": "l21"
+  },
+  {
+   "texto": "la",
+   "inicio": 142.981,
+   "fin": 143.184,
+   "voz": "l21"
+  },
+  {
+   "texto": "forma",
+   "inicio": 143.184,
+   "fin": 143.513,
+   "voz": "l21"
+  },
+  {
+   "texto": "sola",
+   "inicio": 143.513,
+   "fin": 143.843,
+   "voz": "l21"
+  },
+  {
+   "texto": "no",
+   "inicio": 143.843,
+   "fin": 144.045,
+   "voz": "l21"
+  },
+  {
+   "texto": "alcanza.",
+   "inicio": 144.045,
+   "fin": 144.502,
+   "voz": "l21",
+   "finFrase": true
+  },
+  {
+   "texto": "Hay",
+   "inicio": 144.969,
+   "fin": 145.168,
+   "voz": "l21"
+  },
+  {
+   "texto": "minerales",
+   "inicio": 145.168,
+   "fin": 145.741,
+   "voz": "l21"
+  },
+  {
+   "texto": "que",
+   "inicio": 145.741,
+   "fin": 145.94,
+   "voz": "l21"
+  },
+  {
+   "texto": "forman",
+   "inicio": 145.94,
+   "fin": 146.264,
+   "voz": "l21"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 146.264,
+   "fin": 146.713,
+   "voz": "l21"
+  },
+  {
+   "texto": "que",
+   "inicio": 146.713,
+   "fin": 146.912,
+   "voz": "l21"
+  },
+  {
+   "texto": "parecen",
+   "inicio": 146.912,
+   "fin": 147.36,
+   "voz": "l21"
+  },
+  {
+   "texto": "células.",
+   "inicio": 147.36,
+   "fin": 147.809,
+   "voz": "l21",
+   "finFrase": true
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 148.729,
+   "fin": 149.288,
+   "voz": "l22"
+  },
+  {
+   "texto": "buscan",
+   "inicio": 149.288,
+   "fin": 149.692,
+   "voz": "l22"
+  },
+  {
+   "texto": "la",
+   "inicio": 149.692,
+   "fin": 149.94,
+   "voz": "l22"
+  },
+  {
+   "texto": "química.",
+   "inicio": 149.94,
+   "fin": 150.5,
+   "voz": "l22",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 150.899,
+   "fin": 151.09,
+   "voz": "l22"
+  },
+  {
+   "texto": "adentro",
+   "inicio": 151.09,
+   "fin": 151.518,
+   "voz": "l22"
+  },
+  {
+   "texto": "de",
+   "inicio": 151.518,
+   "fin": 151.709,
+   "voz": "l22"
+  },
+  {
+   "texto": "las",
+   "inicio": 151.709,
+   "fin": 151.899,
+   "voz": "l22"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 151.899,
+   "fin": 152.328,
+   "voz": "l22"
+  },
+  {
+   "texto": "encuentran",
+   "inicio": 152.328,
+   "fin": 152.756,
+   "voz": "l22"
+  },
+  {
+   "texto": "rastros",
+   "inicio": 152.756,
+   "fin": 153.065,
+   "voz": "l22"
+  },
+  {
+   "texto": "de",
+   "inicio": 153.065,
+   "fin": 153.256,
+   "voz": "l22"
+  },
+  {
+   "texto": "hemo.",
+   "inicio": 153.256,
+   "fin": 153.565,
+   "voz": "l22",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 154.485,
+   "fin": 154.672,
+   "voz": "l23"
+  },
+  {
+   "texto": "hemo",
+   "inicio": 154.672,
+   "fin": 154.976,
+   "voz": "l23"
+  },
+  {
+   "texto": "es",
+   "inicio": 154.976,
+   "fin": 155.164,
+   "voz": "l23"
+  },
+  {
+   "texto": "la",
+   "inicio": 155.164,
+   "fin": 155.351,
+   "voz": "l23"
+  },
+  {
+   "texto": "parte",
+   "inicio": 155.351,
+   "fin": 155.655,
+   "voz": "l23"
+  },
+  {
+   "texto": "de",
+   "inicio": 155.655,
+   "fin": 155.842,
+   "voz": "l23"
+  },
+  {
+   "texto": "la",
+   "inicio": 155.842,
+   "fin": 156.029,
+   "voz": "l23"
+  },
+  {
+   "texto": "sangre",
+   "inicio": 156.029,
+   "fin": 156.333,
+   "voz": "l23"
+  },
+  {
+   "texto": "que",
+   "inicio": 156.333,
+   "fin": 156.52,
+   "voz": "l23"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 156.52,
+   "fin": 156.824,
+   "voz": "l23"
+  },
+  {
+   "texto": "hierro.",
+   "inicio": 156.824,
+   "fin": 157.128,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 157.629,
+   "fin": 157.8,
+   "voz": "l23"
+  },
+  {
+   "texto": "lo",
+   "inicio": 157.8,
+   "fin": 157.97,
+   "voz": "l23"
+  },
+  {
+   "texto": "que",
+   "inicio": 157.97,
+   "fin": 158.141,
+   "voz": "l23"
+  },
+  {
+   "texto": "la",
+   "inicio": 158.141,
+   "fin": 158.311,
+   "voz": "l23"
+  },
+  {
+   "texto": "hace",
+   "inicio": 158.311,
+   "fin": 158.589,
+   "voz": "l23"
+  },
+  {
+   "texto": "roja,",
+   "inicio": 158.589,
+   "fin": 158.866,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 159.012,
+   "fin": 159.178,
+   "voz": "l23"
+  },
+  {
+   "texto": "lo",
+   "inicio": 159.178,
+   "fin": 159.344,
+   "voz": "l23"
+  },
+  {
+   "texto": "que",
+   "inicio": 159.344,
+   "fin": 159.511,
+   "voz": "l23"
+  },
+  {
+   "texto": "lleva",
+   "inicio": 159.511,
+   "fin": 159.781,
+   "voz": "l23"
+  },
+  {
+   "texto": "el",
+   "inicio": 159.781,
+   "fin": 159.947,
+   "voz": "l23"
+  },
+  {
+   "texto": "oxígeno",
+   "inicio": 159.947,
+   "fin": 160.426,
+   "voz": "l23"
+  },
+  {
+   "texto": "por",
+   "inicio": 160.426,
+   "fin": 160.592,
+   "voz": "l23"
+  },
+  {
+   "texto": "el",
+   "inicio": 160.592,
+   "fin": 160.758,
+   "voz": "l23"
+  },
+  {
+   "texto": "cuerpo.",
+   "inicio": 160.758,
+   "fin": 161.029,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "Después,",
+   "inicio": 163.149,
+   "fin": 163.573,
+   "voz": "l24"
+  },
+  {
+   "texto": "descartan",
+   "inicio": 163.573,
+   "fin": 164.161,
+   "voz": "l24"
+  },
+  {
+   "texto": "una",
+   "inicio": 164.161,
+   "fin": 164.586,
+   "voz": "l24"
+  },
+  {
+   "texto": "trampa.",
+   "inicio": 164.586,
+   "fin": 165.01,
+   "voz": "l24",
+   "finFrase": true
+  },
+  {
+   "texto": "¿Y",
+   "inicio": 165.395,
+   "fin": 165.574,
+   "voz": "l24"
+  },
+  {
+   "texto": "si",
+   "inicio": 165.574,
+   "fin": 165.753,
+   "voz": "l24"
+  },
+  {
+   "texto": "ese",
+   "inicio": 165.753,
+   "fin": 166.044,
+   "voz": "l24"
+  },
+  {
+   "texto": "hemo",
+   "inicio": 166.044,
+   "fin": 166.335,
+   "voz": "l24"
+  },
+  {
+   "texto": "venía",
+   "inicio": 166.335,
+   "fin": 166.626,
+   "voz": "l24"
+  },
+  {
+   "texto": "de",
+   "inicio": 166.626,
+   "fin": 166.805,
+   "voz": "l24"
+  },
+  {
+   "texto": "los",
+   "inicio": 166.805,
+   "fin": 166.984,
+   "voz": "l24"
+  },
+  {
+   "texto": "microbios",
+   "inicio": 166.984,
+   "fin": 167.387,
+   "voz": "l24"
+  },
+  {
+   "texto": "del",
+   "inicio": 167.387,
+   "fin": 167.566,
+   "voz": "l24"
+  },
+  {
+   "texto": "barro?",
+   "inicio": 167.566,
+   "fin": 167.857,
+   "voz": "l24",
+   "finFrase": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 168.777,
+   "fin": 168.949,
+   "voz": "l25"
+  },
+  {
+   "texto": "comparan.",
+   "inicio": 168.949,
+   "fin": 169.336,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "En",
+   "inicio": 169.336,
+   "fin": 169.508,
+   "voz": "l25"
+  },
+  {
+   "texto": "el",
+   "inicio": 169.508,
+   "fin": 169.68,
+   "voz": "l25"
+  },
+  {
+   "texto": "barro",
+   "inicio": 169.68,
+   "fin": 169.96,
+   "voz": "l25"
+  },
+  {
+   "texto": "hay",
+   "inicio": 169.96,
+   "fin": 170.132,
+   "voz": "l25"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 170.132,
+   "fin": 170.411,
+   "voz": "l25"
+  },
+  {
+   "texto": "todo",
+   "inicio": 170.411,
+   "fin": 170.691,
+   "voz": "l25"
+  },
+  {
+   "texto": "restos",
+   "inicio": 170.691,
+   "fin": 170.971,
+   "voz": "l25"
+  },
+  {
+   "texto": "de",
+   "inicio": 170.971,
+   "fin": 171.143,
+   "voz": "l25"
+  },
+  {
+   "texto": "plantas",
+   "inicio": 171.143,
+   "fin": 171.422,
+   "voz": "l25"
+  },
+  {
+   "texto": "y",
+   "inicio": 171.422,
+   "fin": 171.594,
+   "voz": "l25"
+  },
+  {
+   "texto": "de",
+   "inicio": 171.594,
+   "fin": 171.766,
+   "voz": "l25"
+  },
+  {
+   "texto": "bacterias,",
+   "inicio": 171.766,
+   "fin": 172.153,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 172.291,
+   "fin": 172.57,
+   "voz": "l25"
+  },
+  {
+   "texto": "muy",
+   "inicio": 172.57,
+   "fin": 172.849,
+   "voz": "l25"
+  },
+  {
+   "texto": "poquito",
+   "inicio": 172.849,
+   "fin": 173.476,
+   "voz": "l25"
+  },
+  {
+   "texto": "hemo.",
+   "inicio": 173.476,
+   "fin": 173.929,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 174.403,
+   "fin": 174.552,
+   "voz": "l25"
+  },
+  {
+   "texto": "hemo",
+   "inicio": 174.552,
+   "fin": 174.794,
+   "voz": "l25"
+  },
+  {
+   "texto": "está",
+   "inicio": 174.794,
+   "fin": 175.036,
+   "voz": "l25"
+  },
+  {
+   "texto": "en",
+   "inicio": 175.036,
+   "fin": 175.185,
+   "voz": "l25"
+  },
+  {
+   "texto": "el",
+   "inicio": 175.185,
+   "fin": 175.335,
+   "voz": "l25"
+  },
+  {
+   "texto": "hueso.",
+   "inicio": 175.335,
+   "fin": 175.577,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 177.697,
+   "fin": 177.856,
+   "voz": "l26"
+  },
+  {
+   "texto": "ahora",
+   "inicio": 177.856,
+   "fin": 178.214,
+   "voz": "l26"
+  },
+  {
+   "texto": "sí:",
+   "inicio": 178.214,
+   "fin": 178.374,
+   "voz": "l26",
+   "finFrase": true
+  },
+  {
+   "texto": "¿qué",
+   "inicio": 178.533,
+   "fin": 178.715,
+   "voz": "l26"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 178.715,
+   "fin": 179.01,
+   "voz": "l26"
+  },
+  {
+   "texto": "este",
+   "inicio": 179.01,
+   "fin": 179.305,
+   "voz": "l26"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 179.305,
+   "fin": 179.6,
+   "voz": "l26"
+  },
+  {
+   "texto": "de",
+   "inicio": 179.6,
+   "fin": 179.781,
+   "voz": "l26"
+  },
+  {
+   "texto": "distinto",
+   "inicio": 179.781,
+   "fin": 180.19,
+   "voz": "l26"
+  },
+  {
+   "texto": "a",
+   "inicio": 180.19,
+   "fin": 180.371,
+   "voz": "l26"
+  },
+  {
+   "texto": "los",
+   "inicio": 180.371,
+   "fin": 180.553,
+   "voz": "l26"
+  },
+  {
+   "texto": "demás?",
+   "inicio": 180.553,
+   "fin": 180.848,
+   "voz": "l26",
+   "finFrase": true
+  },
+  {
+   "texto": "Antes",
+   "inicio": 181.768,
+   "fin": 182.131,
+   "voz": "l27"
+  },
+  {
+   "texto": "ya",
+   "inicio": 182.131,
+   "fin": 182.354,
+   "voz": "l27"
+  },
+  {
+   "texto": "se",
+   "inicio": 182.354,
+   "fin": 182.577,
+   "voz": "l27"
+  },
+  {
+   "texto": "habían",
+   "inicio": 182.577,
+   "fin": 182.94,
+   "voz": "l27"
+  },
+  {
+   "texto": "encontrado",
+   "inicio": 182.94,
+   "fin": 183.582,
+   "voz": "l27"
+  },
+  {
+   "texto": "cosas",
+   "inicio": 183.582,
+   "fin": 183.944,
+   "voz": "l27"
+  },
+  {
+   "texto": "parecidas.",
+   "inicio": 183.944,
+   "fin": 184.586,
+   "voz": "l27",
+   "finFrase": true
+  },
+  {
+   "texto": "En",
+   "inicio": 185.073,
+   "fin": 185.404,
+   "voz": "l27"
+  },
+  {
+   "texto": "2005,",
+   "inicio": 185.404,
+   "fin": 186.15,
+   "voz": "l27",
+   "finFrase": true
+  },
+  {
+   "texto": "dentro",
+   "inicio": 186.301,
+   "fin": 186.59,
+   "voz": "l27"
+  },
+  {
+   "texto": "de",
+   "inicio": 186.59,
+   "fin": 186.768,
+   "voz": "l27"
+  },
+  {
+   "texto": "un",
+   "inicio": 186.768,
+   "fin": 186.946,
+   "voz": "l27"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 186.946,
+   "fin": 187.236,
+   "voz": "l27"
+  },
+  {
+   "texto": "de",
+   "inicio": 187.236,
+   "fin": 187.414,
+   "voz": "l27"
+  },
+  {
+   "texto": "Tiranosaurio,",
+   "inicio": 187.414,
+   "fin": 188.038,
+   "voz": "l27",
+   "finFrase": true
+  },
+  {
+   "texto": "aparecieron",
+   "inicio": 188.36,
+   "fin": 189.149,
+   "voz": "l27"
+  },
+  {
+   "texto": "vasos",
+   "inicio": 189.149,
+   "fin": 189.515,
+   "voz": "l27"
+  },
+  {
+   "texto": "sanguíneos",
+   "inicio": 189.515,
+   "fin": 190.023,
+   "voz": "l27"
+  },
+  {
+   "texto": "flexibles.",
+   "inicio": 190.023,
+   "fin": 190.53,
+   "voz": "l27",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 191.45,
+   "fin": 191.645,
+   "voz": "l28"
+  },
+  {
+   "texto": "varias",
+   "inicio": 191.645,
+   "fin": 191.961,
+   "voz": "l28"
+  },
+  {
+   "texto": "veces",
+   "inicio": 191.961,
+   "fin": 192.277,
+   "voz": "l28"
+  },
+  {
+   "texto": "se",
+   "inicio": 192.277,
+   "fin": 192.471,
+   "voz": "l28"
+  },
+  {
+   "texto": "vieron",
+   "inicio": 192.471,
+   "fin": 192.788,
+   "voz": "l28"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 192.788,
+   "fin": 193.225,
+   "voz": "l28"
+  },
+  {
+   "texto": "con",
+   "inicio": 193.225,
+   "fin": 193.42,
+   "voz": "l28"
+  },
+  {
+   "texto": "forma",
+   "inicio": 193.42,
+   "fin": 193.736,
+   "voz": "l28"
+  },
+  {
+   "texto": "de",
+   "inicio": 193.736,
+   "fin": 193.931,
+   "voz": "l28"
+  },
+  {
+   "texto": "célula.",
+   "inicio": 193.931,
+   "fin": 194.368,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 194.663,
+   "fin": 194.982,
+   "voz": "l28"
+  },
+  {
+   "texto": "eran",
+   "inicio": 194.982,
+   "fin": 195.302,
+   "voz": "l28"
+  },
+  {
+   "texto": "solo",
+   "inicio": 195.302,
+   "fin": 195.622,
+   "voz": "l28"
+  },
+  {
+   "texto": "formas.",
+   "inicio": 195.622,
+   "fin": 195.941,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 196.287,
+   "fin": 196.848,
+   "voz": "l28"
+  },
+  {
+   "texto": "vez,",
+   "inicio": 196.848,
+   "fin": 197.194,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "en",
+   "inicio": 197.338,
+   "fin": 197.519,
+   "voz": "l28"
+  },
+  {
+   "texto": "un",
+   "inicio": 197.519,
+   "fin": 197.699,
+   "voz": "l28"
+  },
+  {
+   "texto": "reptil",
+   "inicio": 197.699,
+   "fin": 197.992,
+   "voz": "l28"
+  },
+  {
+   "texto": "volador,",
+   "inicio": 197.992,
+   "fin": 198.397,
+   "voz": "l28"
+  },
+  {
+   "texto": "esas",
+   "inicio": 198.397,
+   "fin": 198.69,
+   "voz": "l28"
+  },
+  {
+   "texto": "bolitas",
+   "inicio": 198.69,
+   "fin": 199.096,
+   "voz": "l28"
+  },
+  {
+   "texto": "resultaron",
+   "inicio": 199.096,
+   "fin": 199.614,
+   "voz": "l28"
+  },
+  {
+   "texto": "ser",
+   "inicio": 199.614,
+   "fin": 199.794,
+   "voz": "l28"
+  },
+  {
+   "texto": "pirita.",
+   "inicio": 199.794,
+   "fin": 200.2,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 200.59,
+   "fin": 200.782,
+   "voz": "l28"
+  },
+  {
+   "texto": "mineral.",
+   "inicio": 200.782,
+   "fin": 201.215,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 202.935,
+   "fin": 203.138,
+   "voz": "l29"
+  },
+  {
+   "texto": "nuevo",
+   "inicio": 203.138,
+   "fin": 203.469,
+   "voz": "l29"
+  },
+  {
+   "texto": "acá",
+   "inicio": 203.469,
+   "fin": 203.8,
+   "voz": "l29"
+  },
+  {
+   "texto": "es",
+   "inicio": 203.8,
+   "fin": 204.004,
+   "voz": "l29"
+  },
+  {
+   "texto": "que",
+   "inicio": 204.004,
+   "fin": 204.208,
+   "voz": "l29"
+  },
+  {
+   "texto": "aparecen",
+   "inicio": 204.208,
+   "fin": 204.793,
+   "voz": "l29"
+  },
+  {
+   "texto": "tres",
+   "inicio": 204.793,
+   "fin": 204.997,
+   "voz": "l29"
+  },
+  {
+   "texto": "cosas",
+   "inicio": 204.997,
+   "fin": 205.328,
+   "voz": "l29"
+  },
+  {
+   "texto": "juntas.",
+   "inicio": 205.328,
+   "fin": 205.659,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "Uno:",
+   "inicio": 206.031,
+   "fin": 206.327,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "la",
+   "inicio": 206.327,
+   "fin": 206.509,
+   "voz": "l29"
+  },
+  {
+   "texto": "forma",
+   "inicio": 206.509,
+   "fin": 206.805,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 206.805,
+   "fin": 206.988,
+   "voz": "l29"
+  },
+  {
+   "texto": "un",
+   "inicio": 206.988,
+   "fin": 207.17,
+   "voz": "l29"
+  },
+  {
+   "texto": "glóbulo",
+   "inicio": 207.17,
+   "fin": 207.58,
+   "voz": "l29"
+  },
+  {
+   "texto": "rojo.",
+   "inicio": 207.58,
+   "fin": 207.876,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "Dos:",
+   "inicio": 208.157,
+   "fin": 208.367,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "el",
+   "inicio": 208.367,
+   "fin": 208.576,
+   "voz": "l29"
+  },
+  {
+   "texto": "lugar",
+   "inicio": 208.576,
+   "fin": 208.916,
+   "voz": "l29"
+  },
+  {
+   "texto": "justo,",
+   "inicio": 208.916,
+   "fin": 209.256,
+   "voz": "l29"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 209.256,
+   "fin": 209.596,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 209.596,
+   "fin": 209.806,
+   "voz": "l29"
+  },
+  {
+   "texto": "los",
+   "inicio": 209.806,
+   "fin": 210.015,
+   "voz": "l29"
+  },
+  {
+   "texto": "vasos.",
+   "inicio": 210.015,
+   "fin": 210.355,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "Tres:",
+   "inicio": 210.355,
+   "fin": 210.565,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "la",
+   "inicio": 210.929,
+   "fin": 211.144,
+   "voz": "l29"
+  },
+  {
+   "texto": "química",
+   "inicio": 211.144,
+   "fin": 211.629,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 211.629,
+   "fin": 211.844,
+   "voz": "l29"
+  },
+  {
+   "texto": "la",
+   "inicio": 211.844,
+   "fin": 212.059,
+   "voz": "l29"
+  },
+  {
+   "texto": "sangre,",
+   "inicio": 212.059,
+   "fin": 212.409,
+   "voz": "l29"
+  },
+  {
+   "texto": "adentro",
+   "inicio": 212.409,
+   "fin": 212.894,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 212.894,
+   "fin": 213.109,
+   "voz": "l29"
+  },
+  {
+   "texto": "las",
+   "inicio": 213.109,
+   "fin": 213.324,
+   "voz": "l29"
+  },
+  {
+   "texto": "bolitas.",
+   "inicio": 213.324,
+   "fin": 213.809,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 214.729,
+   "fin": 215.083,
+   "voz": "l30"
+  },
+  {
+   "texto": "los",
+   "inicio": 215.083,
+   "fin": 215.302,
+   "voz": "l30"
+  },
+  {
+   "texto": "autores,",
+   "inicio": 215.302,
+   "fin": 215.793,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "nunca",
+   "inicio": 216.028,
+   "fin": 216.349,
+   "voz": "l30"
+  },
+  {
+   "texto": "se",
+   "inicio": 216.349,
+   "fin": 216.547,
+   "voz": "l30"
+  },
+  {
+   "texto": "había",
+   "inicio": 216.547,
+   "fin": 216.868,
+   "voz": "l30"
+  },
+  {
+   "texto": "demostrado",
+   "inicio": 216.868,
+   "fin": 217.437,
+   "voz": "l30"
+  },
+  {
+   "texto": "algo",
+   "inicio": 217.437,
+   "fin": 217.759,
+   "voz": "l30"
+  },
+  {
+   "texto": "así",
+   "inicio": 217.759,
+   "fin": 218.08,
+   "voz": "l30"
+  },
+  {
+   "texto": "en",
+   "inicio": 218.08,
+   "fin": 218.278,
+   "voz": "l30"
+  },
+  {
+   "texto": "un",
+   "inicio": 218.278,
+   "fin": 218.476,
+   "voz": "l30"
+  },
+  {
+   "texto": "dinosaurio.",
+   "inicio": 218.476,
+   "fin": 219.045,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 219.621,
+   "fin": 219.842,
+   "voz": "l30"
+  },
+  {
+   "texto": "serían",
+   "inicio": 219.842,
+   "fin": 220.201,
+   "voz": "l30"
+  },
+  {
+   "texto": "los",
+   "inicio": 220.201,
+   "fin": 220.422,
+   "voz": "l30"
+  },
+  {
+   "texto": "glóbulos",
+   "inicio": 220.422,
+   "fin": 220.92,
+   "voz": "l30"
+  },
+  {
+   "texto": "rojos",
+   "inicio": 220.92,
+   "fin": 221.279,
+   "voz": "l30"
+  },
+  {
+   "texto": "más",
+   "inicio": 221.279,
+   "fin": 221.5,
+   "voz": "l30"
+  },
+  {
+   "texto": "antiguos",
+   "inicio": 221.5,
+   "fin": 221.997,
+   "voz": "l30"
+  },
+  {
+   "texto": "encontrados",
+   "inicio": 221.997,
+   "fin": 222.633,
+   "voz": "l30"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 222.633,
+   "fin": 222.992,
+   "voz": "l30"
+  },
+  {
+   "texto": "hoy.",
+   "inicio": 222.992,
+   "fin": 223.213,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 225.533,
+   "fin": 225.882,
+   "voz": "l31"
+  },
+  {
+   "texto": "no",
+   "inicio": 225.882,
+   "fin": 226.096,
+   "voz": "l31"
+  },
+  {
+   "texto": "todos",
+   "inicio": 226.096,
+   "fin": 226.445,
+   "voz": "l31"
+  },
+  {
+   "texto": "están",
+   "inicio": 226.445,
+   "fin": 226.793,
+   "voz": "l31"
+  },
+  {
+   "texto": "convencidos.",
+   "inicio": 226.793,
+   "fin": 227.41,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "Mary",
+   "inicio": 227.859,
+   "fin": 228.178,
+   "voz": "l31"
+  },
+  {
+   "texto": "Schweitzer,",
+   "inicio": 228.178,
+   "fin": 228.62,
+   "voz": "l31"
+  },
+  {
+   "texto": "pionera",
+   "inicio": 228.62,
+   "fin": 229.062,
+   "voz": "l31"
+  },
+  {
+   "texto": "en",
+   "inicio": 229.062,
+   "fin": 229.259,
+   "voz": "l31"
+  },
+  {
+   "texto": "este",
+   "inicio": 229.259,
+   "fin": 229.578,
+   "voz": "l31"
+  },
+  {
+   "texto": "tema,",
+   "inicio": 229.578,
+   "fin": 229.897,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "dice",
+   "inicio": 230.107,
+   "fin": 230.355,
+   "voz": "l31"
+  },
+  {
+   "texto": "que",
+   "inicio": 230.355,
+   "fin": 230.507,
+   "voz": "l31"
+  },
+  {
+   "texto": "el",
+   "inicio": 230.507,
+   "fin": 230.66,
+   "voz": "l31"
+  },
+  {
+   "texto": "hemo",
+   "inicio": 230.66,
+   "fin": 230.907,
+   "voz": "l31"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 230.907,
+   "fin": 231.345,
+   "voz": "l31"
+  },
+  {
+   "texto": "en",
+   "inicio": 231.345,
+   "fin": 231.498,
+   "voz": "l31"
+  },
+  {
+   "texto": "todo",
+   "inicio": 231.498,
+   "fin": 231.745,
+   "voz": "l31"
+  },
+  {
+   "texto": "el",
+   "inicio": 231.745,
+   "fin": 231.898,
+   "voz": "l31"
+  },
+  {
+   "texto": "hueso,",
+   "inicio": 231.898,
+   "fin": 232.145,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "no",
+   "inicio": 232.329,
+   "fin": 232.525,
+   "voz": "l31"
+  },
+  {
+   "texto": "solo",
+   "inicio": 232.525,
+   "fin": 232.843,
+   "voz": "l31"
+  },
+  {
+   "texto": "en",
+   "inicio": 232.843,
+   "fin": 233.039,
+   "voz": "l31"
+  },
+  {
+   "texto": "las",
+   "inicio": 233.039,
+   "fin": 233.235,
+   "voz": "l31"
+  },
+  {
+   "texto": "bolitas.",
+   "inicio": 233.235,
+   "fin": 233.676,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 234.164,
+   "fin": 234.348,
+   "voz": "l31"
+  },
+  {
+   "texto": "que",
+   "inicio": 234.348,
+   "fin": 234.533,
+   "voz": "l31"
+  },
+  {
+   "texto": "su",
+   "inicio": 234.533,
+   "fin": 234.718,
+   "voz": "l31"
+  },
+  {
+   "texto": "forma",
+   "inicio": 234.718,
+   "fin": 235.018,
+   "voz": "l31"
+  },
+  {
+   "texto": "y",
+   "inicio": 235.018,
+   "fin": 235.203,
+   "voz": "l31"
+  },
+  {
+   "texto": "su",
+   "inicio": 235.203,
+   "fin": 235.387,
+   "voz": "l31"
+  },
+  {
+   "texto": "tamaño",
+   "inicio": 235.387,
+   "fin": 235.803,
+   "voz": "l31"
+  },
+  {
+   "texto": "no",
+   "inicio": 235.803,
+   "fin": 235.988,
+   "voz": "l31"
+  },
+  {
+   "texto": "coinciden",
+   "inicio": 235.988,
+   "fin": 236.403,
+   "voz": "l31"
+  },
+  {
+   "texto": "con",
+   "inicio": 236.403,
+   "fin": 236.588,
+   "voz": "l31"
+  },
+  {
+   "texto": "los",
+   "inicio": 236.588,
+   "fin": 236.773,
+   "voz": "l31"
+  },
+  {
+   "texto": "de",
+   "inicio": 236.773,
+   "fin": 236.958,
+   "voz": "l31"
+  },
+  {
+   "texto": "aves",
+   "inicio": 236.958,
+   "fin": 237.258,
+   "voz": "l31"
+  },
+  {
+   "texto": "ni",
+   "inicio": 237.258,
+   "fin": 237.442,
+   "voz": "l31"
+  },
+  {
+   "texto": "reptiles.",
+   "inicio": 237.442,
+   "fin": 237.858,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "Otra",
+   "inicio": 238.778,
+   "fin": 239.103,
+   "voz": "l32"
+  },
+  {
+   "texto": "experta",
+   "inicio": 239.103,
+   "fin": 239.553,
+   "voz": "l32"
+  },
+  {
+   "texto": "dice",
+   "inicio": 239.553,
+   "fin": 239.878,
+   "voz": "l32"
+  },
+  {
+   "texto": "que",
+   "inicio": 239.878,
+   "fin": 240.078,
+   "voz": "l32"
+  },
+  {
+   "texto": "es",
+   "inicio": 240.078,
+   "fin": 240.278,
+   "voz": "l32"
+  },
+  {
+   "texto": "el",
+   "inicio": 240.278,
+   "fin": 240.478,
+   "voz": "l32"
+  },
+  {
+   "texto": "estudio",
+   "inicio": 240.478,
+   "fin": 240.928,
+   "voz": "l32"
+  },
+  {
+   "texto": "más",
+   "inicio": 240.928,
+   "fin": 241.128,
+   "voz": "l32"
+  },
+  {
+   "texto": "completo",
+   "inicio": 241.128,
+   "fin": 241.578,
+   "voz": "l32"
+  },
+  {
+   "texto": "hecho",
+   "inicio": 241.578,
+   "fin": 241.903,
+   "voz": "l32"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 241.903,
+   "fin": 242.228,
+   "voz": "l32"
+  },
+  {
+   "texto": "ahora.",
+   "inicio": 242.228,
+   "fin": 242.678,
+   "voz": "l32",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 243.24,
+   "fin": 243.579,
+   "voz": "l32"
+  },
+  {
+   "texto": "que",
+   "inicio": 243.579,
+   "fin": 243.788,
+   "voz": "l32"
+  },
+  {
+   "texto": "hay",
+   "inicio": 243.788,
+   "fin": 243.997,
+   "voz": "l32"
+  },
+  {
+   "texto": "que",
+   "inicio": 243.997,
+   "fin": 244.205,
+   "voz": "l32"
+  },
+  {
+   "texto": "ser",
+   "inicio": 244.205,
+   "fin": 244.414,
+   "voz": "l32"
+  },
+  {
+   "texto": "muy",
+   "inicio": 244.414,
+   "fin": 244.623,
+   "voz": "l32"
+  },
+  {
+   "texto": "cuidadosos",
+   "inicio": 244.623,
+   "fin": 245.223,
+   "voz": "l32"
+  },
+  {
+   "texto": "antes",
+   "inicio": 245.223,
+   "fin": 245.562,
+   "voz": "l32"
+  },
+  {
+   "texto": "de",
+   "inicio": 245.562,
+   "fin": 245.771,
+   "voz": "l32"
+  },
+  {
+   "texto": "llamarlos",
+   "inicio": 245.771,
+   "fin": 246.24,
+   "voz": "l32"
+  },
+  {
+   "texto": "glóbulos",
+   "inicio": 246.24,
+   "fin": 246.71,
+   "voz": "l32"
+  },
+  {
+   "texto": "rojos.",
+   "inicio": 246.71,
+   "fin": 247.049,
+   "voz": "l32",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 249.169,
+   "fin": 249.373,
+   "voz": "l33"
+  },
+  {
+   "texto": "algo",
+   "inicio": 249.373,
+   "fin": 249.704,
+   "voz": "l33"
+  },
+  {
+   "texto": "importante:",
+   "inicio": 249.704,
+   "fin": 250.29,
+   "voz": "l33",
+   "finFrase": true
+  },
+  {
+   "texto": "no",
+   "inicio": 250.29,
+   "fin": 250.493,
+   "voz": "l33"
+  },
+  {
+   "texto": "es",
+   "inicio": 250.493,
+   "fin": 250.697,
+   "voz": "l33"
+  },
+  {
+   "texto": "sangre",
+   "inicio": 250.697,
+   "fin": 251.028,
+   "voz": "l33"
+  },
+  {
+   "texto": "líquida.",
+   "inicio": 251.028,
+   "fin": 251.486,
+   "voz": "l33",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 251.817,
+   "fin": 252.008,
+   "voz": "l33"
+  },
+  {
+   "texto": "no",
+   "inicio": 252.008,
+   "fin": 252.198,
+   "voz": "l33"
+  },
+  {
+   "texto": "encontraron",
+   "inicio": 252.198,
+   "fin": 252.746,
+   "voz": "l33"
+  },
+  {
+   "texto": "ADN.",
+   "inicio": 252.746,
+   "fin": 253.174,
+   "voz": "l33",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 255.094,
+   "fin": 255.416,
+   "voz": "l34"
+  },
+  {
+   "texto": "si",
+   "inicio": 255.416,
+   "fin": 255.614,
+   "voz": "l34"
+  },
+  {
+   "texto": "se",
+   "inicio": 255.614,
+   "fin": 255.812,
+   "voz": "l34"
+  },
+  {
+   "texto": "confirma,",
+   "inicio": 255.812,
+   "fin": 256.257,
+   "voz": "l34",
+   "finFrase": true
+  },
+  {
+   "texto": "cambia",
+   "inicio": 256.513,
+   "fin": 256.829,
+   "voz": "l34"
+  },
+  {
+   "texto": "la",
+   "inicio": 256.829,
+   "fin": 257.024,
+   "voz": "l34"
+  },
+  {
+   "texto": "forma",
+   "inicio": 257.024,
+   "fin": 257.34,
+   "voz": "l34"
+  },
+  {
+   "texto": "de",
+   "inicio": 257.34,
+   "fin": 257.535,
+   "voz": "l34"
+  },
+  {
+   "texto": "mirar",
+   "inicio": 257.535,
+   "fin": 257.851,
+   "voz": "l34"
+  },
+  {
+   "texto": "los",
+   "inicio": 257.851,
+   "fin": 258.045,
+   "voz": "l34"
+  },
+  {
+   "texto": "fósiles.",
+   "inicio": 258.045,
+   "fin": 258.483,
+   "voz": "l34",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 258.959,
+   "fin": 259.146,
+   "voz": "l34"
+  },
+  {
+   "texto": "hueso",
+   "inicio": 259.146,
+   "fin": 259.45,
+   "voz": "l34"
+  },
+  {
+   "texto": "de",
+   "inicio": 259.45,
+   "fin": 259.637,
+   "voz": "l34"
+  },
+  {
+   "texto": "dinosaurio",
+   "inicio": 259.637,
+   "fin": 260.174,
+   "voz": "l34"
+  },
+  {
+   "texto": "ya",
+   "inicio": 260.174,
+   "fin": 260.362,
+   "voz": "l34"
+  },
+  {
+   "texto": "no",
+   "inicio": 260.362,
+   "fin": 260.549,
+   "voz": "l34"
+  },
+  {
+   "texto": "sería",
+   "inicio": 260.549,
+   "fin": 260.853,
+   "voz": "l34"
+  },
+  {
+   "texto": "solo",
+   "inicio": 260.853,
+   "fin": 261.157,
+   "voz": "l34"
+  },
+  {
+   "texto": "una",
+   "inicio": 261.157,
+   "fin": 261.461,
+   "voz": "l34"
+  },
+  {
+   "texto": "piedra",
+   "inicio": 261.461,
+   "fin": 261.765,
+   "voz": "l34"
+  },
+  {
+   "texto": "con",
+   "inicio": 261.765,
+   "fin": 261.952,
+   "voz": "l34"
+  },
+  {
+   "texto": "forma",
+   "inicio": 261.952,
+   "fin": 262.256,
+   "voz": "l34"
+  },
+  {
+   "texto": "de",
+   "inicio": 262.256,
+   "fin": 262.443,
+   "voz": "l34"
+  },
+  {
+   "texto": "hueso.",
+   "inicio": 262.443,
+   "fin": 262.747,
+   "voz": "l34",
+   "finFrase": true
+  },
+  {
+   "texto": "Podría",
+   "inicio": 263.667,
+   "fin": 263.996,
+   "voz": "l35"
+  },
+  {
+   "texto": "guardar",
+   "inicio": 263.996,
+   "fin": 264.325,
+   "voz": "l35"
+  },
+  {
+   "texto": "la",
+   "inicio": 264.325,
+   "fin": 264.528,
+   "voz": "l35"
+  },
+  {
+   "texto": "química",
+   "inicio": 264.528,
+   "fin": 264.983,
+   "voz": "l35"
+  },
+  {
+   "texto": "del",
+   "inicio": 264.983,
+   "fin": 265.186,
+   "voz": "l35"
+  },
+  {
+   "texto": "animal",
+   "inicio": 265.186,
+   "fin": 265.642,
+   "voz": "l35"
+  },
+  {
+   "texto": "vivo.",
+   "inicio": 265.642,
+   "fin": 265.971,
+   "voz": "l35",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 266.524,
+   "fin": 266.747,
+   "voz": "l35"
+  },
+  {
+   "texto": "quizás,",
+   "inicio": 266.747,
+   "fin": 267.108,
+   "voz": "l35"
+  },
+  {
+   "texto": "en",
+   "inicio": 267.108,
+   "fin": 267.33,
+   "voz": "l35"
+  },
+  {
+   "texto": "los",
+   "inicio": 267.33,
+   "fin": 267.552,
+   "voz": "l35"
+  },
+  {
+   "texto": "museos",
+   "inicio": 267.552,
+   "fin": 267.913,
+   "voz": "l35"
+  },
+  {
+   "texto": "del",
+   "inicio": 267.913,
+   "fin": 268.135,
+   "voz": "l35"
+  },
+  {
+   "texto": "mundo,",
+   "inicio": 268.135,
+   "fin": 268.496,
+   "voz": "l35",
+   "finFrase": true
+  },
+  {
+   "texto": "haya",
+   "inicio": 268.814,
+   "fin": 269.151,
+   "voz": "l35"
+  },
+  {
+   "texto": "muchos",
+   "inicio": 269.151,
+   "fin": 269.488,
+   "voz": "l35"
+  },
+  {
+   "texto": "huesos",
+   "inicio": 269.488,
+   "fin": 269.824,
+   "voz": "l35"
+  },
+  {
+   "texto": "más",
+   "inicio": 269.824,
+   "fin": 270.031,
+   "voz": "l35"
+  },
+  {
+   "texto": "esperando",
+   "inicio": 270.031,
+   "fin": 270.627,
+   "voz": "l35"
+  },
+  {
+   "texto": "que",
+   "inicio": 270.627,
+   "fin": 270.834,
+   "voz": "l35"
+  },
+  {
+   "texto": "alguien",
+   "inicio": 270.834,
+   "fin": 271.171,
+   "voz": "l35"
+  },
+  {
+   "texto": "los",
+   "inicio": 271.171,
+   "fin": 271.378,
+   "voz": "l35"
+  },
+  {
+   "texto": "mire",
+   "inicio": 271.378,
+   "fin": 271.714,
+   "voz": "l35"
+  },
+  {
+   "texto": "por",
+   "inicio": 271.714,
+   "fin": 271.921,
+   "voz": "l35"
+  },
+  {
+   "texto": "dentro.",
+   "inicio": 271.921,
+   "fin": 272.258,
+   "voz": "l35",
+   "finFrase": true
+  }
+ ],
+ "marcas": {
+  "hueso": 0.739,
+  "115": 1.377,
+  "sangre": 8.385,
+  "rastros": 7.615,
+  "miles": 10.502,
+  "distinto": 13.36,
+  "final": 15.788,
+  "importa": 17.067,
+  "quién": 20.078,
+  "aratasaurus": 22.745,
+  "carnívoro": 24.587,
+  "patas": 26.428,
+  "brasil": 28.323,
+  "metros": 30.292,
+  "cola": 31.678,
+  "kilos": 33.655,
+  "chico": 36.06,
+  "plumas": 39.254,
+  "joven": 42.287,
+  "años4": 43.432,
+  "pata": 47.45,
+  "2008": 48.745,
+  "yeso": 50.169,
+  "resto": 51.639,
+  "museo": 56.614,
+  "incendió": 59.159,
+  "salvó": 60.481,
+  "nombre": 62.444,
+  "tupí": 64.128,
+  "nacido": 64.469,
+  "pregunta": 68.404,
+  "durar": 69.857,
+  "tapado": 73.966,
+  "agua": 75.119,
+  "barro": 75.585,
+  "microbios": 79.209,
+  "alfombra": 80.984,
+  "oxígeno": 85.217,
+  "lento": 89.245,
+  "manganeso": 92.144,
+  "cápsula": 97.071,
+  "2024": 102.385,
+  "australia": 105.255,
+  "moléculas": 107.614,
+  "láminas": 110.814,
+  "pelo": 112.752,
+  "microscopio": 114.559,
+  "canales": 117.805,
+  "túneles": 118.727,
+  "vivo": 123.415,
+  "muchísimas": 126.889,
+  "tamaño": 130.583,
+  "glóbulo": 131.325,
+  "ojo": 132.922,
+  "recreación": 134.699,
+  "centésimas": 137.11,
+  "microscopio20": 139.901,
+  "forma": 143.184,
+  "minerales": 145.168,
+  "química": 149.94,
+  "hemo": 153.256,
+  "hierro": 156.824,
+  "roja": 158.589,
+  "oxígeno23": 159.947,
+  "trampa": 164.586,
+  "microbios24": 166.984,
+  "comparan": 168.949,
+  "plantas": 171.143,
+  "poquito": 172.849,
+  "hueso25": 175.335,
+  "distinto26": 179.781,
+  "2005": 185.404,
+  "tiranosaurio": 187.414,
+  "flexibles": 190.023,
+  "bolitas28": 192.788,
+  "formas": 195.622,
+  "volador": 197.992,
+  "pirita": 199.794,
+  "tres": 204.793,
+  "uno": 206.031,
+  "dos": 208.157,
+  "tres2": 210.355,
+  "autores": 215.302,
+  "nunca": 216.028,
+  "antiguos": 221.5,
+  "convencidos": 226.793,
+  "schweitzer": 228.178,
+  "todo": 226.096,
+  "forma31": 234.718,
+  "experta": 239.103,
+  "completo": 241.128,
+  "cuidadosos": 244.623,
+  "líquida": 251.028,
+  "adn": 252.746,
+  "confirma": 255.812,
+  "piedra": 261.461,
+  "química35": 264.528,
+  "museos": 267.552,
+  "dentro": 271.921
+ },
+ "golpes": [
+  1.377,
+  8.385,
+  13.36,
+  22.745,
+  47.45,
+  60.481,
+  64.469,
+  73.966,
+  97.071,
+  114.559,
+  131.325,
+  134.699,
+  153.256,
+  164.586,
+  175.335,
+  199.794,
+  206.031,
+  208.157,
+  210.355,
+  221.5,
+  226.793,
+  252.746,
+  261.461,
+  271.921
+ ]
+}

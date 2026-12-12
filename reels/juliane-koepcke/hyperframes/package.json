@@ -1,0 +1,11 @@
+{
+  "name": "juliane-koepcke-hyperframes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.0 preview",
+    "check": "npx --yes hyperframes@0.10.0 check",
+    "render": "npx --yes hyperframes@0.10.0 render -o renders/juliane-koepcke-hyperframes.mp4",
+    "publish": "npx --yes hyperframes@0.10.0 publish"
+  }
+}
