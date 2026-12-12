@@ -1,0 +1,46 @@
+l1|Imaginate un gato que camina por la calle.
+l2|Parece un gato común.
+l3|Pero en la oreja tiene un micrófono… y trabaja para la Sía.
+l4|Esto pasó hace unos sesenta años.
+l5|Estados Unidos y la Unión Soviética no peleaban con armas…
+l6|pero se espiaban todo el tiempo. A eso le dicen la Guerra Fría.
+l7|La Sía es el grupo de espías de Estados Unidos.
+l8|Querían escuchar lo que hablaban los soviéticos.
+l9|El problema: un espía con micrófono llama mucho la atención.
+l10|Entonces alguien tuvo una idea rarísima.
+l11|¿Quién se fija en un gato?
+l12|Un gato pasa al lado de cualquiera, y nadie sospecha.
+l13|Así nació el proyecto Acústic Kíti. En español: gatito que escucha.
+l14|Paso uno: la operación.
+l15|Un veterinario durmió al gato con anestesia, como cuando te operan a vos.
+l16|Y le puso un micrófono chiquito adentro de la oreja.
+l17|Paso dos: el transmisor.
+l18|Detrás de la cabeza le pusieron un aparatito que manda lo que escucha, como una radio.
+l19|Y un cable finito, escondido entre los pelos, hasta la cola.
+l20|La cola era la antena.
+l21|Paso tres: entrenarlo.
+l22|Y acá empezó el problema.
+l23|Un perro hace caso. Un gato… hace lo que quiere.
+l24|Si se aburría, se iba. Si tenía hambre, se iba a buscar comida.
+l25|Un exagente contó que lo operaron otra vez, para que no sintiera tanta hambre.
+l26|Pasaron años.
+l27|Y se gastó muchísima plata.
+l28|Hasta que llegó la primera misión.
+l29|En un parque de Uáshinton, cerca de la embajada soviética, dos hombres charlaban en un banco.
+l30|Los agentes, escondidos en una camioneta, abrieron la puerta… y soltaron al gato.
+l31|El gato cruzó la calle…
+l32|y lo atropelló un taxi.
+l33|Fin de la misión. Fin del gato espía.
+l34|O al menos, eso se contó durante años.
+l35|Lo dijo Víctor Marqueti, un exagente de la Sía.
+l36|Pero otros dicen que no fue así.
+l37|Otro exjefe de la Sía contó otra cosa.
+l38|Que le sacaron los aparatos, lo cosieron de nuevo… y el gato vivió una vida larga y feliz.
+l39|Y la misma Sía dice hoy que el gato no salió lastimado… y que lo del taxi fue una broma.
+l40|Lo que sí es seguro está en un papel secreto de la Sía, que se conoció muchos años después.
+l41|Decía que un gato se puede entrenar para caminar distancias cortas…
+l42|pero que, para espiar, no servía.
+l43|Y el proyecto se cerró.
+l44|Así que la próxima vez que un gato te mire fijo…
+l45|tranquilo. No te está espiando.
+l46|Bueno… probablemente.

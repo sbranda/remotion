@@ -1,0 +1,2991 @@
+{
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion": 192.46,
+ "finVoz": 188.21,
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "duracion": 11.437
+  },
+  {
+   "id": "guerra",
+   "inicio": 11.437,
+   "duracion": 12.442
+  },
+  {
+   "id": "cia",
+   "inicio": 23.879,
+   "duracion": 11.973
+  },
+  {
+   "id": "idea",
+   "inicio": 35.851,
+   "duracion": 16.853
+  },
+  {
+   "id": "paso1",
+   "inicio": 52.705,
+   "duracion": 12.073
+  },
+  {
+   "id": "paso2",
+   "inicio": 64.777,
+   "duracion": 16.532
+  },
+  {
+   "id": "paso3",
+   "inicio": 81.309,
+   "duracion": 14.105
+  },
+  {
+   "id": "plata",
+   "inicio": 95.415,
+   "duracion": 10.987
+  },
+  {
+   "id": "mision",
+   "inicio": 106.402,
+   "duracion": 15.635
+  },
+  {
+   "id": "taxi",
+   "inicio": 122.037,
+   "duracion": 9.818
+  },
+  {
+   "id": "dudas",
+   "inicio": 131.855,
+   "duracion": 11.609
+  },
+  {
+   "id": "otra",
+   "inicio": 143.464,
+   "duracion": 16.585
+  },
+  {
+   "id": "papel",
+   "inicio": 160.049,
+   "duracion": 17.84
+  },
+  {
+   "id": "final",
+   "inicio": 177.889,
+   "duracion": 14.571
+  }
+ ],
+ "voces": [
+  {
+   "id": "l1",
+   "src": "voz/l1.wav",
+   "inicio": 1.0,
+   "duracion": 2.667
+  },
+  {
+   "id": "l2",
+   "src": "voz/l2.wav",
+   "inicio": 4.517,
+   "duracion": 1.664
+  },
+  {
+   "id": "l3",
+   "src": "voz/l3.wav",
+   "inicio": 7.231,
+   "duracion": 3.456
+  },
+  {
+   "id": "l4",
+   "src": "voz/l4.wav",
+   "inicio": 12.137,
+   "duracion": 2.325
+  },
+  {
+   "id": "l5",
+   "src": "voz/l5.wav",
+   "inicio": 15.312,
+   "duracion": 3.712
+  },
+  {
+   "id": "l6",
+   "src": "voz/l6.wav",
+   "inicio": 19.874,
+   "duracion": 3.755
+  },
+  {
+   "id": "l7",
+   "src": "voz/l7.wav",
+   "inicio": 24.579,
+   "duracion": 2.923
+  },
+  {
+   "id": "l8",
+   "src": "voz/l8.wav",
+   "inicio": 28.351,
+   "duracion": 2.795
+  },
+  {
+   "id": "l9",
+   "src": "voz/l9.wav",
+   "inicio": 31.996,
+   "duracion": 3.605
+  },
+  {
+   "id": "l10",
+   "src": "voz/l10.wav",
+   "inicio": 36.551,
+   "duracion": 2.816
+  },
+  {
+   "id": "l11",
+   "src": "voz/l11.wav",
+   "inicio": 40.517,
+   "duracion": 1.685
+  },
+  {
+   "id": "l12",
+   "src": "voz/l12.wav",
+   "inicio": 43.053,
+   "duracion": 3.328
+  },
+  {
+   "id": "l13",
+   "src": "voz/l13.wav",
+   "inicio": 47.231,
+   "duracion": 4.224
+  },
+  {
+   "id": "l14",
+   "src": "voz/l14.wav",
+   "inicio": 53.505,
+   "duracion": 1.685
+  },
+  {
+   "id": "l15",
+   "src": "voz/l15.wav",
+   "inicio": 56.04,
+   "duracion": 4.459
+  },
+  {
+   "id": "l16",
+   "src": "voz/l16.wav",
+   "inicio": 61.349,
+   "duracion": 3.179
+  },
+  {
+   "id": "l17",
+   "src": "voz/l17.wav",
+   "inicio": 65.577,
+   "duracion": 1.771
+  },
+  {
+   "id": "l18",
+   "src": "voz/l18.wav",
+   "inicio": 68.198,
+   "duracion": 5.077
+  },
+  {
+   "id": "l19",
+   "src": "voz/l19.wav",
+   "inicio": 74.125,
+   "duracion": 3.648
+  },
+  {
+   "id": "l20",
+   "src": "voz/l20.wav",
+   "inicio": 78.923,
+   "duracion": 1.536
+  },
+  {
+   "id": "l21",
+   "src": "voz/l21.wav",
+   "inicio": 82.109,
+   "duracion": 1.579
+  },
+  {
+   "id": "l22",
+   "src": "voz/l22.wav",
+   "inicio": 84.538,
+   "duracion": 1.749
+  },
+  {
+   "id": "l23",
+   "src": "voz/l23.wav",
+   "inicio": 87.137,
+   "duracion": 2.816
+  },
+  {
+   "id": "l24",
+   "src": "voz/l24.wav",
+   "inicio": 90.803,
+   "duracion": 3.861
+  },
+  {
+   "id": "l25",
+   "src": "voz/l25.wav",
+   "inicio": 96.215,
+   "duracion": 4.544
+  },
+  {
+   "id": "l26",
+   "src": "voz/l26.wav",
+   "inicio": 101.609,
+   "duracion": 1.173
+  },
+  {
+   "id": "l27",
+   "src": "voz/l27.wav",
+   "inicio": 103.632,
+   "duracion": 1.92
+  },
+  {
+   "id": "l28",
+   "src": "voz/l28.wav",
+   "inicio": 107.202,
+   "duracion": 2.176
+  },
+  {
+   "id": "l29",
+   "src": "voz/l29.wav",
+   "inicio": 110.228,
+   "duracion": 5.547
+  },
+  {
+   "id": "l30",
+   "src": "voz/l30.wav",
+   "inicio": 116.625,
+   "duracion": 5.163
+  },
+  {
+   "id": "l31",
+   "src": "voz/l31.wav",
+   "inicio": 122.637,
+   "duracion": 1.664
+  },
+  {
+   "id": "l32",
+   "src": "voz/l32.wav",
+   "inicio": 125.651,
+   "duracion": 1.664
+  },
+  {
+   "id": "l33",
+   "src": "voz/l33.wav",
+   "inicio": 128.765,
+   "duracion": 2.24
+  },
+  {
+   "id": "l34",
+   "src": "voz/l34.wav",
+   "inicio": 133.255,
+   "duracion": 2.539
+  },
+  {
+   "id": "l35",
+   "src": "voz/l35.wav",
+   "inicio": 136.644,
+   "duracion": 2.965
+  },
+  {
+   "id": "l36",
+   "src": "voz/l36.wav",
+   "inicio": 140.459,
+   "duracion": 2.155
+  },
+  {
+   "id": "l37",
+   "src": "voz/l37.wav",
+   "inicio": 144.264,
+   "duracion": 2.517
+  },
+  {
+   "id": "l38",
+   "src": "voz/l38.wav",
+   "inicio": 147.631,
+   "duracion": 5.376
+  },
+  {
+   "id": "l39",
+   "src": "voz/l39.wav",
+   "inicio": 153.857,
+   "duracion": 5.141
+  },
+  {
+   "id": "l40",
+   "src": "voz/l40.wav",
+   "inicio": 160.849,
+   "duracion": 5.717
+  },
+  {
+   "id": "l41",
+   "src": "voz/l41.wav",
+   "inicio": 167.416,
+   "duracion": 4.139
+  },
+  {
+   "id": "l42",
+   "src": "voz/l42.wav",
+   "inicio": 172.405,
+   "duracion": 2.048
+  },
+  {
+   "id": "l43",
+   "src": "voz/l43.wav",
+   "inicio": 175.303,
+   "duracion": 1.536
+  },
+  {
+   "id": "l44",
+   "src": "voz/l44.wav",
+   "inicio": 178.789,
+   "duracion": 2.944
+  },
+  {
+   "id": "l45",
+   "src": "voz/l45.wav",
+   "inicio": 182.983,
+   "duracion": 2.005
+  },
+  {
+   "id": "l46",
+   "src": "voz/l46.wav",
+   "inicio": 186.738,
+   "duracion": 1.472
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Imaginate",
+   "inicio": 1.02,
+   "fin": 1.719,
+   "voz": "l1"
+  },
+  {
+   "texto": "un",
+   "inicio": 1.719,
+   "fin": 1.919,
+   "voz": "l1"
+  },
+  {
+   "texto": "gato",
+   "inicio": 1.919,
+   "fin": 2.243,
+   "voz": "l1"
+  },
+  {
+   "texto": "que",
+   "inicio": 2.243,
+   "fin": 2.443,
+   "voz": "l1"
+  },
+  {
+   "texto": "camina",
+   "inicio": 2.443,
+   "fin": 2.893,
+   "voz": "l1"
+  },
+  {
+   "texto": "por",
+   "inicio": 2.893,
+   "fin": 3.092,
+   "voz": "l1"
+  },
+  {
+   "texto": "la",
+   "inicio": 3.092,
+   "fin": 3.292,
+   "voz": "l1"
+  },
+  {
+   "texto": "calle.",
+   "inicio": 3.292,
+   "fin": 3.617,
+   "voz": "l1",
+   "finFrase": true
+  },
+  {
+   "texto": "Parece",
+   "inicio": 4.537,
+   "fin": 5.088,
+   "voz": "l2"
+  },
+  {
+   "texto": "un",
+   "inicio": 5.088,
+   "fin": 5.334,
+   "voz": "l2"
+  },
+  {
+   "texto": "gato",
+   "inicio": 5.334,
+   "fin": 5.732,
+   "voz": "l2"
+  },
+  {
+   "texto": "común.",
+   "inicio": 5.732,
+   "fin": 6.131,
+   "voz": "l2",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 7.251,
+   "fin": 7.533,
+   "voz": "l3"
+  },
+  {
+   "texto": "en",
+   "inicio": 7.533,
+   "fin": 7.706,
+   "voz": "l3"
+  },
+  {
+   "texto": "la",
+   "inicio": 7.706,
+   "fin": 7.88,
+   "voz": "l3"
+  },
+  {
+   "texto": "oreja",
+   "inicio": 7.88,
+   "fin": 8.271,
+   "voz": "l3"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 8.271,
+   "fin": 8.553,
+   "voz": "l3"
+  },
+  {
+   "texto": "un",
+   "inicio": 8.553,
+   "fin": 8.727,
+   "voz": "l3"
+  },
+  {
+   "texto": "micrófono…",
+   "inicio": 8.727,
+   "fin": 9.226,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 9.226,
+   "fin": 9.399,
+   "voz": "l3"
+  },
+  {
+   "texto": "trabaja",
+   "inicio": 9.399,
+   "fin": 9.79,
+   "voz": "l3"
+  },
+  {
+   "texto": "para",
+   "inicio": 9.79,
+   "fin": 10.072,
+   "voz": "l3"
+  },
+  {
+   "texto": "la",
+   "inicio": 10.072,
+   "fin": 10.246,
+   "voz": "l3"
+  },
+  {
+   "texto": "CIA.",
+   "inicio": 10.246,
+   "fin": 10.637,
+   "voz": "l3",
+   "finFrase": true
+  },
+  {
+   "texto": "Esto",
+   "inicio": 12.157,
+   "fin": 12.51,
+   "voz": "l4"
+  },
+  {
+   "texto": "pasó",
+   "inicio": 12.51,
+   "fin": 12.863,
+   "voz": "l4"
+  },
+  {
+   "texto": "hace",
+   "inicio": 12.863,
+   "fin": 13.216,
+   "voz": "l4"
+  },
+  {
+   "texto": "unos",
+   "inicio": 13.216,
+   "fin": 13.57,
+   "voz": "l4"
+  },
+  {
+   "texto": "sesenta",
+   "inicio": 13.57,
+   "fin": 14.059,
+   "voz": "l4"
+  },
+  {
+   "texto": "años.",
+   "inicio": 14.059,
+   "fin": 14.412,
+   "voz": "l4",
+   "finFrase": true
+  },
+  {
+   "texto": "Estados",
+   "inicio": 15.332,
+   "fin": 15.818,
+   "voz": "l5"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 15.818,
+   "fin": 16.303,
+   "voz": "l5"
+  },
+  {
+   "texto": "y",
+   "inicio": 16.303,
+   "fin": 16.519,
+   "voz": "l5"
+  },
+  {
+   "texto": "la",
+   "inicio": 16.519,
+   "fin": 16.735,
+   "voz": "l5"
+  },
+  {
+   "texto": "Unión",
+   "inicio": 16.735,
+   "fin": 17.086,
+   "voz": "l5"
+  },
+  {
+   "texto": "Soviética",
+   "inicio": 17.086,
+   "fin": 17.706,
+   "voz": "l5"
+  },
+  {
+   "texto": "no",
+   "inicio": 17.706,
+   "fin": 17.922,
+   "voz": "l5"
+  },
+  {
+   "texto": "peleaban",
+   "inicio": 17.922,
+   "fin": 18.407,
+   "voz": "l5"
+  },
+  {
+   "texto": "con",
+   "inicio": 18.407,
+   "fin": 18.623,
+   "voz": "l5"
+  },
+  {
+   "texto": "armas…",
+   "inicio": 18.623,
+   "fin": 18.974,
+   "voz": "l5",
+   "finFrase": true
+  },
+  {
+   "texto": "pero",
+   "inicio": 19.894,
+   "fin": 20.207,
+   "voz": "l6"
+  },
+  {
+   "texto": "se",
+   "inicio": 20.207,
+   "fin": 20.399,
+   "voz": "l6"
+  },
+  {
+   "texto": "espiaban",
+   "inicio": 20.399,
+   "fin": 20.832,
+   "voz": "l6"
+  },
+  {
+   "texto": "todo",
+   "inicio": 20.832,
+   "fin": 21.144,
+   "voz": "l6"
+  },
+  {
+   "texto": "el",
+   "inicio": 21.144,
+   "fin": 21.337,
+   "voz": "l6"
+  },
+  {
+   "texto": "tiempo.",
+   "inicio": 21.337,
+   "fin": 21.649,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "A",
+   "inicio": 21.946,
+   "fin": 22.13,
+   "voz": "l6"
+  },
+  {
+   "texto": "eso",
+   "inicio": 22.13,
+   "fin": 22.429,
+   "voz": "l6"
+  },
+  {
+   "texto": "le",
+   "inicio": 22.429,
+   "fin": 22.613,
+   "voz": "l6"
+  },
+  {
+   "texto": "dicen",
+   "inicio": 22.613,
+   "fin": 22.912,
+   "voz": "l6"
+  },
+  {
+   "texto": "la",
+   "inicio": 22.912,
+   "fin": 23.096,
+   "voz": "l6"
+  },
+  {
+   "texto": "Guerra",
+   "inicio": 23.096,
+   "fin": 23.395,
+   "voz": "l6"
+  },
+  {
+   "texto": "Fría.",
+   "inicio": 23.395,
+   "fin": 23.579,
+   "voz": "l6",
+   "finFrase": true
+  },
+  {
+   "texto": "La",
+   "inicio": 24.599,
+   "fin": 24.789,
+   "voz": "l7"
+  },
+  {
+   "texto": "CIA",
+   "inicio": 24.789,
+   "fin": 25.217,
+   "voz": "l7"
+  },
+  {
+   "texto": "es",
+   "inicio": 25.217,
+   "fin": 25.407,
+   "voz": "l7"
+  },
+  {
+   "texto": "el",
+   "inicio": 25.407,
+   "fin": 25.597,
+   "voz": "l7"
+  },
+  {
+   "texto": "grupo",
+   "inicio": 25.597,
+   "fin": 25.906,
+   "voz": "l7"
+  },
+  {
+   "texto": "de",
+   "inicio": 25.906,
+   "fin": 26.096,
+   "voz": "l7"
+  },
+  {
+   "texto": "espías",
+   "inicio": 26.096,
+   "fin": 26.405,
+   "voz": "l7"
+  },
+  {
+   "texto": "de",
+   "inicio": 26.405,
+   "fin": 26.596,
+   "voz": "l7"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 26.596,
+   "fin": 27.023,
+   "voz": "l7"
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 27.023,
+   "fin": 27.451,
+   "voz": "l7",
+   "finFrase": true
+  },
+  {
+   "texto": "Querían",
+   "inicio": 28.371,
+   "fin": 28.74,
+   "voz": "l8"
+  },
+  {
+   "texto": "escuchar",
+   "inicio": 28.74,
+   "fin": 29.251,
+   "voz": "l8"
+  },
+  {
+   "texto": "lo",
+   "inicio": 29.251,
+   "fin": 29.478,
+   "voz": "l8"
+  },
+  {
+   "texto": "que",
+   "inicio": 29.478,
+   "fin": 29.705,
+   "voz": "l8"
+  },
+  {
+   "texto": "hablaban",
+   "inicio": 29.705,
+   "fin": 30.216,
+   "voz": "l8"
+  },
+  {
+   "texto": "los",
+   "inicio": 30.216,
+   "fin": 30.443,
+   "voz": "l8"
+  },
+  {
+   "texto": "soviéticos.",
+   "inicio": 30.443,
+   "fin": 31.096,
+   "voz": "l8",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 32.016,
+   "fin": 32.229,
+   "voz": "l9"
+  },
+  {
+   "texto": "problema:",
+   "inicio": 32.229,
+   "fin": 32.708,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "un",
+   "inicio": 32.944,
+   "fin": 33.145,
+   "voz": "l9"
+  },
+  {
+   "texto": "espía",
+   "inicio": 33.145,
+   "fin": 33.471,
+   "voz": "l9"
+  },
+  {
+   "texto": "con",
+   "inicio": 33.471,
+   "fin": 33.671,
+   "voz": "l9"
+  },
+  {
+   "texto": "micrófono",
+   "inicio": 33.671,
+   "fin": 34.248,
+   "voz": "l9"
+  },
+  {
+   "texto": "llama",
+   "inicio": 34.248,
+   "fin": 34.574,
+   "voz": "l9"
+  },
+  {
+   "texto": "mucho",
+   "inicio": 34.574,
+   "fin": 34.9,
+   "voz": "l9"
+  },
+  {
+   "texto": "la",
+   "inicio": 34.9,
+   "fin": 35.1,
+   "voz": "l9"
+  },
+  {
+   "texto": "atención.",
+   "inicio": 35.1,
+   "fin": 35.551,
+   "voz": "l9",
+   "finFrase": true
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 36.571,
+   "fin": 37.103,
+   "voz": "l10"
+  },
+  {
+   "texto": "alguien",
+   "inicio": 37.103,
+   "fin": 37.487,
+   "voz": "l10"
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 37.487,
+   "fin": 37.871,
+   "voz": "l10"
+  },
+  {
+   "texto": "una",
+   "inicio": 37.871,
+   "fin": 38.254,
+   "voz": "l10"
+  },
+  {
+   "texto": "idea",
+   "inicio": 38.254,
+   "fin": 38.638,
+   "voz": "l10"
+  },
+  {
+   "texto": "rarísima.",
+   "inicio": 38.638,
+   "fin": 39.317,
+   "voz": "l10",
+   "finFrase": true
+  },
+  {
+   "texto": "¿Quién",
+   "inicio": 40.537,
+   "fin": 40.76,
+   "voz": "l11"
+  },
+  {
+   "texto": "se",
+   "inicio": 40.76,
+   "fin": 40.983,
+   "voz": "l11"
+  },
+  {
+   "texto": "fija",
+   "inicio": 40.983,
+   "fin": 41.345,
+   "voz": "l11"
+  },
+  {
+   "texto": "en",
+   "inicio": 41.345,
+   "fin": 41.568,
+   "voz": "l11"
+  },
+  {
+   "texto": "un",
+   "inicio": 41.568,
+   "fin": 41.791,
+   "voz": "l11"
+  },
+  {
+   "texto": "gato?",
+   "inicio": 41.791,
+   "fin": 42.153,
+   "voz": "l11",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 43.073,
+   "fin": 43.262,
+   "voz": "l12"
+  },
+  {
+   "texto": "gato",
+   "inicio": 43.262,
+   "fin": 43.57,
+   "voz": "l12"
+  },
+  {
+   "texto": "pasa",
+   "inicio": 43.57,
+   "fin": 43.877,
+   "voz": "l12"
+  },
+  {
+   "texto": "al",
+   "inicio": 43.877,
+   "fin": 44.067,
+   "voz": "l12"
+  },
+  {
+   "texto": "lado",
+   "inicio": 44.067,
+   "fin": 44.374,
+   "voz": "l12"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.374,
+   "fin": 44.564,
+   "voz": "l12"
+  },
+  {
+   "texto": "cualquiera,",
+   "inicio": 44.564,
+   "fin": 44.99,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 45.151,
+   "fin": 45.393,
+   "voz": "l12"
+  },
+  {
+   "texto": "nadie",
+   "inicio": 45.393,
+   "fin": 45.786,
+   "voz": "l12"
+  },
+  {
+   "texto": "sospecha.",
+   "inicio": 45.786,
+   "fin": 46.331,
+   "voz": "l12",
+   "finFrase": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 47.251,
+   "fin": 47.572,
+   "voz": "l13"
+  },
+  {
+   "texto": "nació",
+   "inicio": 47.572,
+   "fin": 47.893,
+   "voz": "l13"
+  },
+  {
+   "texto": "el",
+   "inicio": 47.893,
+   "fin": 48.091,
+   "voz": "l13"
+  },
+  {
+   "texto": "proyecto",
+   "inicio": 48.091,
+   "fin": 48.536,
+   "voz": "l13"
+  },
+  {
+   "texto": "Acoustic",
+   "inicio": 48.536,
+   "fin": 48.981,
+   "voz": "l13"
+  },
+  {
+   "texto": "Kitty.",
+   "inicio": 48.981,
+   "fin": 49.302,
+   "voz": "l13",
+   "finFrase": true
+  },
+  {
+   "texto": "En",
+   "inicio": 49.578,
+   "fin": 49.787,
+   "voz": "l13"
+  },
+  {
+   "texto": "español:",
+   "inicio": 49.787,
+   "fin": 50.257,
+   "voz": "l13",
+   "finFrase": true
+  },
+  {
+   "texto": "gatito",
+   "inicio": 50.257,
+   "fin": 50.726,
+   "voz": "l13"
+  },
+  {
+   "texto": "que",
+   "inicio": 50.726,
+   "fin": 50.935,
+   "voz": "l13"
+  },
+  {
+   "texto": "escucha.",
+   "inicio": 50.935,
+   "fin": 51.405,
+   "voz": "l13",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 53.525,
+   "fin": 53.893,
+   "voz": "l14"
+  },
+  {
+   "texto": "uno:",
+   "inicio": 53.893,
+   "fin": 54.261,
+   "voz": "l14",
+   "finFrase": true
+  },
+  {
+   "texto": "la",
+   "inicio": 54.261,
+   "fin": 54.488,
+   "voz": "l14"
+  },
+  {
+   "texto": "operación.",
+   "inicio": 54.488,
+   "fin": 55.14,
+   "voz": "l14",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 56.06,
+   "fin": 56.275,
+   "voz": "l15"
+  },
+  {
+   "texto": "veterinario",
+   "inicio": 56.275,
+   "fin": 57.027,
+   "voz": "l15"
+  },
+  {
+   "texto": "durmió",
+   "inicio": 57.027,
+   "fin": 57.376,
+   "voz": "l15"
+  },
+  {
+   "texto": "al",
+   "inicio": 57.376,
+   "fin": 57.59,
+   "voz": "l15"
+  },
+  {
+   "texto": "gato",
+   "inicio": 57.59,
+   "fin": 57.939,
+   "voz": "l15"
+  },
+  {
+   "texto": "con",
+   "inicio": 57.939,
+   "fin": 58.154,
+   "voz": "l15"
+  },
+  {
+   "texto": "anestesia,",
+   "inicio": 58.154,
+   "fin": 58.772,
+   "voz": "l15",
+   "finFrase": true
+  },
+  {
+   "texto": "como",
+   "inicio": 58.969,
+   "fin": 59.252,
+   "voz": "l15"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 59.252,
+   "fin": 59.535,
+   "voz": "l15"
+  },
+  {
+   "texto": "te",
+   "inicio": 59.535,
+   "fin": 59.709,
+   "voz": "l15"
+  },
+  {
+   "texto": "operan",
+   "inicio": 59.709,
+   "fin": 60.101,
+   "voz": "l15"
+  },
+  {
+   "texto": "a",
+   "inicio": 60.101,
+   "fin": 60.275,
+   "voz": "l15"
+  },
+  {
+   "texto": "vos.",
+   "inicio": 60.275,
+   "fin": 60.449,
+   "voz": "l15",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 61.369,
+   "fin": 61.56,
+   "voz": "l16"
+  },
+  {
+   "texto": "le",
+   "inicio": 61.56,
+   "fin": 61.751,
+   "voz": "l16"
+  },
+  {
+   "texto": "puso",
+   "inicio": 61.751,
+   "fin": 62.062,
+   "voz": "l16"
+  },
+  {
+   "texto": "un",
+   "inicio": 62.062,
+   "fin": 62.253,
+   "voz": "l16"
+  },
+  {
+   "texto": "micrófono",
+   "inicio": 62.253,
+   "fin": 62.803,
+   "voz": "l16"
+  },
+  {
+   "texto": "chiquito",
+   "inicio": 62.803,
+   "fin": 63.234,
+   "voz": "l16"
+  },
+  {
+   "texto": "adentro",
+   "inicio": 63.234,
+   "fin": 63.664,
+   "voz": "l16"
+  },
+  {
+   "texto": "de",
+   "inicio": 63.664,
+   "fin": 63.856,
+   "voz": "l16"
+  },
+  {
+   "texto": "la",
+   "inicio": 63.856,
+   "fin": 64.047,
+   "voz": "l16"
+  },
+  {
+   "texto": "oreja.",
+   "inicio": 64.047,
+   "fin": 64.477,
+   "voz": "l16",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 65.597,
+   "fin": 66.068,
+   "voz": "l17"
+  },
+  {
+   "texto": "dos:",
+   "inicio": 66.068,
+   "fin": 66.357,
+   "voz": "l17",
+   "finFrase": true
+  },
+  {
+   "texto": "el",
+   "inicio": 66.357,
+   "fin": 66.647,
+   "voz": "l17"
+  },
+  {
+   "texto": "transmisor.",
+   "inicio": 66.647,
+   "fin": 67.298,
+   "voz": "l17",
+   "finFrase": true
+  },
+  {
+   "texto": "Detrás",
+   "inicio": 68.218,
+   "fin": 68.539,
+   "voz": "l18"
+  },
+  {
+   "texto": "de",
+   "inicio": 68.539,
+   "fin": 68.737,
+   "voz": "l18"
+  },
+  {
+   "texto": "la",
+   "inicio": 68.737,
+   "fin": 68.934,
+   "voz": "l18"
+  },
+  {
+   "texto": "cabeza",
+   "inicio": 68.934,
+   "fin": 69.379,
+   "voz": "l18"
+  },
+  {
+   "texto": "le",
+   "inicio": 69.379,
+   "fin": 69.577,
+   "voz": "l18"
+  },
+  {
+   "texto": "pusieron",
+   "inicio": 69.577,
+   "fin": 70.021,
+   "voz": "l18"
+  },
+  {
+   "texto": "un",
+   "inicio": 70.021,
+   "fin": 70.219,
+   "voz": "l18"
+  },
+  {
+   "texto": "aparatito",
+   "inicio": 70.219,
+   "fin": 70.911,
+   "voz": "l18"
+  },
+  {
+   "texto": "que",
+   "inicio": 70.911,
+   "fin": 71.108,
+   "voz": "l18"
+  },
+  {
+   "texto": "manda",
+   "inicio": 71.108,
+   "fin": 71.429,
+   "voz": "l18"
+  },
+  {
+   "texto": "lo",
+   "inicio": 71.429,
+   "fin": 71.627,
+   "voz": "l18"
+  },
+  {
+   "texto": "que",
+   "inicio": 71.627,
+   "fin": 71.825,
+   "voz": "l18"
+  },
+  {
+   "texto": "escucha,",
+   "inicio": 71.825,
+   "fin": 72.269,
+   "voz": "l18",
+   "finFrase": true
+  },
+  {
+   "texto": "como",
+   "inicio": 72.425,
+   "fin": 72.692,
+   "voz": "l18"
+  },
+  {
+   "texto": "una",
+   "inicio": 72.692,
+   "fin": 72.958,
+   "voz": "l18"
+  },
+  {
+   "texto": "radio.",
+   "inicio": 72.958,
+   "fin": 73.225,
+   "voz": "l18",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 74.145,
+   "fin": 74.343,
+   "voz": "l19"
+  },
+  {
+   "texto": "un",
+   "inicio": 74.343,
+   "fin": 74.541,
+   "voz": "l19"
+  },
+  {
+   "texto": "cable",
+   "inicio": 74.541,
+   "fin": 74.862,
+   "voz": "l19"
+  },
+  {
+   "texto": "finito,",
+   "inicio": 74.862,
+   "fin": 75.307,
+   "voz": "l19",
+   "finFrase": true
+  },
+  {
+   "texto": "escondido",
+   "inicio": 75.485,
+   "fin": 76.051,
+   "voz": "l19"
+  },
+  {
+   "texto": "entre",
+   "inicio": 76.051,
+   "fin": 76.371,
+   "voz": "l19"
+  },
+  {
+   "texto": "los",
+   "inicio": 76.371,
+   "fin": 76.567,
+   "voz": "l19"
+  },
+  {
+   "texto": "pelos,",
+   "inicio": 76.567,
+   "fin": 76.887,
+   "voz": "l19"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 76.887,
+   "fin": 77.207,
+   "voz": "l19"
+  },
+  {
+   "texto": "la",
+   "inicio": 77.207,
+   "fin": 77.404,
+   "voz": "l19"
+  },
+  {
+   "texto": "cola.",
+   "inicio": 77.404,
+   "fin": 77.723,
+   "voz": "l19",
+   "finFrase": true
+  },
+  {
+   "texto": "La",
+   "inicio": 78.943,
+   "fin": 79.139,
+   "voz": "l20"
+  },
+  {
+   "texto": "cola",
+   "inicio": 79.139,
+   "fin": 79.456,
+   "voz": "l20"
+  },
+  {
+   "texto": "era",
+   "inicio": 79.456,
+   "fin": 79.774,
+   "voz": "l20"
+  },
+  {
+   "texto": "la",
+   "inicio": 79.774,
+   "fin": 79.97,
+   "voz": "l20"
+  },
+  {
+   "texto": "antena.",
+   "inicio": 79.97,
+   "fin": 80.409,
+   "voz": "l20",
+   "finFrase": true
+  },
+  {
+   "texto": "Paso",
+   "inicio": 82.129,
+   "fin": 82.575,
+   "voz": "l21"
+  },
+  {
+   "texto": "tres:",
+   "inicio": 82.575,
+   "fin": 82.849,
+   "voz": "l21",
+   "finFrase": true
+  },
+  {
+   "texto": "entrenarlo.",
+   "inicio": 82.849,
+   "fin": 83.638,
+   "voz": "l21",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 84.558,
+   "fin": 84.765,
+   "voz": "l22"
+  },
+  {
+   "texto": "acá",
+   "inicio": 84.765,
+   "fin": 85.101,
+   "voz": "l22"
+  },
+  {
+   "texto": "empezó",
+   "inicio": 85.101,
+   "fin": 85.566,
+   "voz": "l22"
+  },
+  {
+   "texto": "el",
+   "inicio": 85.566,
+   "fin": 85.772,
+   "voz": "l22"
+  },
+  {
+   "texto": "problema.",
+   "inicio": 85.772,
+   "fin": 86.237,
+   "voz": "l22",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 87.157,
+   "fin": 87.356,
+   "voz": "l23"
+  },
+  {
+   "texto": "perro",
+   "inicio": 87.356,
+   "fin": 87.68,
+   "voz": "l23"
+  },
+  {
+   "texto": "hace",
+   "inicio": 87.68,
+   "fin": 88.003,
+   "voz": "l23"
+  },
+  {
+   "texto": "caso.",
+   "inicio": 88.003,
+   "fin": 88.327,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 88.503,
+   "fin": 88.681,
+   "voz": "l23"
+  },
+  {
+   "texto": "gato…",
+   "inicio": 88.681,
+   "fin": 88.97,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "hace",
+   "inicio": 88.97,
+   "fin": 89.259,
+   "voz": "l23"
+  },
+  {
+   "texto": "lo",
+   "inicio": 89.259,
+   "fin": 89.437,
+   "voz": "l23"
+  },
+  {
+   "texto": "que",
+   "inicio": 89.437,
+   "fin": 89.614,
+   "voz": "l23"
+  },
+  {
+   "texto": "quiere.",
+   "inicio": 89.614,
+   "fin": 89.903,
+   "voz": "l23",
+   "finFrase": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 90.823,
+   "fin": 91.01,
+   "voz": "l24"
+  },
+  {
+   "texto": "se",
+   "inicio": 91.01,
+   "fin": 91.196,
+   "voz": "l24"
+  },
+  {
+   "texto": "aburría,",
+   "inicio": 91.196,
+   "fin": 91.615,
+   "voz": "l24"
+  },
+  {
+   "texto": "se",
+   "inicio": 91.615,
+   "fin": 91.802,
+   "voz": "l24"
+  },
+  {
+   "texto": "iba.",
+   "inicio": 91.802,
+   "fin": 92.105,
+   "voz": "l24",
+   "finFrase": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 92.442,
+   "fin": 92.627,
+   "voz": "l24"
+  },
+  {
+   "texto": "tenía",
+   "inicio": 92.627,
+   "fin": 92.927,
+   "voz": "l24"
+  },
+  {
+   "texto": "hambre,",
+   "inicio": 92.927,
+   "fin": 93.228,
+   "voz": "l24"
+  },
+  {
+   "texto": "se",
+   "inicio": 93.228,
+   "fin": 93.413,
+   "voz": "l24"
+  },
+  {
+   "texto": "iba",
+   "inicio": 93.413,
+   "fin": 93.713,
+   "voz": "l24"
+  },
+  {
+   "texto": "a",
+   "inicio": 93.713,
+   "fin": 93.898,
+   "voz": "l24"
+  },
+  {
+   "texto": "buscar",
+   "inicio": 93.898,
+   "fin": 94.199,
+   "voz": "l24"
+  },
+  {
+   "texto": "comida.",
+   "inicio": 94.199,
+   "fin": 94.615,
+   "voz": "l24",
+   "finFrase": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 96.235,
+   "fin": 96.43,
+   "voz": "l25"
+  },
+  {
+   "texto": "exagente",
+   "inicio": 96.43,
+   "fin": 96.991,
+   "voz": "l25"
+  },
+  {
+   "texto": "contó",
+   "inicio": 96.991,
+   "fin": 97.308,
+   "voz": "l25"
+  },
+  {
+   "texto": "que",
+   "inicio": 97.308,
+   "fin": 97.504,
+   "voz": "l25"
+  },
+  {
+   "texto": "lo",
+   "inicio": 97.504,
+   "fin": 97.699,
+   "voz": "l25"
+  },
+  {
+   "texto": "operaron",
+   "inicio": 97.699,
+   "fin": 98.26,
+   "voz": "l25"
+  },
+  {
+   "texto": "otra",
+   "inicio": 98.26,
+   "fin": 98.577,
+   "voz": "l25"
+  },
+  {
+   "texto": "vez,",
+   "inicio": 98.577,
+   "fin": 98.772,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "para",
+   "inicio": 99.009,
+   "fin": 99.311,
+   "voz": "l25"
+  },
+  {
+   "texto": "que",
+   "inicio": 99.311,
+   "fin": 99.498,
+   "voz": "l25"
+  },
+  {
+   "texto": "no",
+   "inicio": 99.498,
+   "fin": 99.684,
+   "voz": "l25"
+  },
+  {
+   "texto": "sintiera",
+   "inicio": 99.684,
+   "fin": 100.103,
+   "voz": "l25"
+  },
+  {
+   "texto": "tanta",
+   "inicio": 100.103,
+   "fin": 100.406,
+   "voz": "l25"
+  },
+  {
+   "texto": "hambre.",
+   "inicio": 100.406,
+   "fin": 100.709,
+   "voz": "l25",
+   "finFrase": true
+  },
+  {
+   "texto": "Pasaron",
+   "inicio": 101.629,
+   "fin": 102.269,
+   "voz": "l26"
+  },
+  {
+   "texto": "años.",
+   "inicio": 102.269,
+   "fin": 102.732,
+   "voz": "l26",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 103.652,
+   "fin": 103.88,
+   "voz": "l27"
+  },
+  {
+   "texto": "se",
+   "inicio": 103.88,
+   "fin": 104.107,
+   "voz": "l27"
+  },
+  {
+   "texto": "gastó",
+   "inicio": 104.107,
+   "fin": 104.477,
+   "voz": "l27"
+  },
+  {
+   "texto": "muchísima",
+   "inicio": 104.477,
+   "fin": 105.132,
+   "voz": "l27"
+  },
+  {
+   "texto": "plata.",
+   "inicio": 105.132,
+   "fin": 105.502,
+   "voz": "l27",
+   "finFrase": true
+  },
+  {
+   "texto": "Hasta",
+   "inicio": 107.222,
+   "fin": 107.597,
+   "voz": "l28"
+  },
+  {
+   "texto": "que",
+   "inicio": 107.597,
+   "fin": 107.828,
+   "voz": "l28"
+  },
+  {
+   "texto": "llegó",
+   "inicio": 107.828,
+   "fin": 108.203,
+   "voz": "l28"
+  },
+  {
+   "texto": "la",
+   "inicio": 108.203,
+   "fin": 108.434,
+   "voz": "l28"
+  },
+  {
+   "texto": "primera",
+   "inicio": 108.434,
+   "fin": 108.953,
+   "voz": "l28"
+  },
+  {
+   "texto": "misión.",
+   "inicio": 108.953,
+   "fin": 109.328,
+   "voz": "l28",
+   "finFrase": true
+  },
+  {
+   "texto": "En",
+   "inicio": 110.248,
+   "fin": 110.452,
+   "voz": "l29"
+  },
+  {
+   "texto": "un",
+   "inicio": 110.452,
+   "fin": 110.656,
+   "voz": "l29"
+  },
+  {
+   "texto": "parque",
+   "inicio": 110.656,
+   "fin": 110.988,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 110.988,
+   "fin": 111.192,
+   "voz": "l29"
+  },
+  {
+   "texto": "Washington,",
+   "inicio": 111.192,
+   "fin": 111.651,
+   "voz": "l29"
+  },
+  {
+   "texto": "cerca",
+   "inicio": 111.651,
+   "fin": 111.983,
+   "voz": "l29"
+  },
+  {
+   "texto": "de",
+   "inicio": 111.983,
+   "fin": 112.187,
+   "voz": "l29"
+  },
+  {
+   "texto": "la",
+   "inicio": 112.187,
+   "fin": 112.391,
+   "voz": "l29"
+  },
+  {
+   "texto": "embajada",
+   "inicio": 112.391,
+   "fin": 112.977,
+   "voz": "l29"
+  },
+  {
+   "texto": "soviética,",
+   "inicio": 112.977,
+   "fin": 113.564,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "dos",
+   "inicio": 113.871,
+   "fin": 114.089,
+   "voz": "l29"
+  },
+  {
+   "texto": "hombres",
+   "inicio": 114.089,
+   "fin": 114.443,
+   "voz": "l29"
+  },
+  {
+   "texto": "charlaban",
+   "inicio": 114.443,
+   "fin": 114.934,
+   "voz": "l29"
+  },
+  {
+   "texto": "en",
+   "inicio": 114.934,
+   "fin": 115.152,
+   "voz": "l29"
+  },
+  {
+   "texto": "un",
+   "inicio": 115.152,
+   "fin": 115.37,
+   "voz": "l29"
+  },
+  {
+   "texto": "banco.",
+   "inicio": 115.37,
+   "fin": 115.725,
+   "voz": "l29",
+   "finFrase": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 116.645,
+   "fin": 116.854,
+   "voz": "l30"
+  },
+  {
+   "texto": "agentes,",
+   "inicio": 116.854,
+   "fin": 117.325,
+   "voz": "l30"
+  },
+  {
+   "texto": "escondidos",
+   "inicio": 117.325,
+   "fin": 117.926,
+   "voz": "l30"
+  },
+  {
+   "texto": "en",
+   "inicio": 117.926,
+   "fin": 118.135,
+   "voz": "l30"
+  },
+  {
+   "texto": "una",
+   "inicio": 118.135,
+   "fin": 118.475,
+   "voz": "l30"
+  },
+  {
+   "texto": "camioneta,",
+   "inicio": 118.475,
+   "fin": 119.077,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "abrieron",
+   "inicio": 119.434,
+   "fin": 119.916,
+   "voz": "l30"
+  },
+  {
+   "texto": "la",
+   "inicio": 119.916,
+   "fin": 120.13,
+   "voz": "l30"
+  },
+  {
+   "texto": "puerta…",
+   "inicio": 120.13,
+   "fin": 120.478,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 120.478,
+   "fin": 120.693,
+   "voz": "l30"
+  },
+  {
+   "texto": "soltaron",
+   "inicio": 120.693,
+   "fin": 121.175,
+   "voz": "l30"
+  },
+  {
+   "texto": "al",
+   "inicio": 121.175,
+   "fin": 121.389,
+   "voz": "l30"
+  },
+  {
+   "texto": "gato.",
+   "inicio": 121.389,
+   "fin": 121.737,
+   "voz": "l30",
+   "finFrase": true
+  },
+  {
+   "texto": "El",
+   "inicio": 122.657,
+   "fin": 122.889,
+   "voz": "l31"
+  },
+  {
+   "texto": "gato",
+   "inicio": 122.889,
+   "fin": 123.266,
+   "voz": "l31"
+  },
+  {
+   "texto": "cruzó",
+   "inicio": 123.266,
+   "fin": 123.643,
+   "voz": "l31"
+  },
+  {
+   "texto": "la",
+   "inicio": 123.643,
+   "fin": 123.875,
+   "voz": "l31"
+  },
+  {
+   "texto": "calle…",
+   "inicio": 123.875,
+   "fin": 124.251,
+   "voz": "l31",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 125.671,
+   "fin": 125.884,
+   "voz": "l32"
+  },
+  {
+   "texto": "lo",
+   "inicio": 125.884,
+   "fin": 126.096,
+   "voz": "l32"
+  },
+  {
+   "texto": "atropelló",
+   "inicio": 126.096,
+   "fin": 126.707,
+   "voz": "l32"
+  },
+  {
+   "texto": "un",
+   "inicio": 126.707,
+   "fin": 126.92,
+   "voz": "l32"
+  },
+  {
+   "texto": "taxi.",
+   "inicio": 126.92,
+   "fin": 127.265,
+   "voz": "l32",
+   "finFrase": true
+  },
+  {
+   "texto": "Fin",
+   "inicio": 128.785,
+   "fin": 128.989,
+   "voz": "l33"
+  },
+  {
+   "texto": "de",
+   "inicio": 128.989,
+   "fin": 129.193,
+   "voz": "l33"
+  },
+  {
+   "texto": "la",
+   "inicio": 129.193,
+   "fin": 129.397,
+   "voz": "l33"
+  },
+  {
+   "texto": "misión.",
+   "inicio": 129.397,
+   "fin": 129.729,
+   "voz": "l33",
+   "finFrase": true
+  },
+  {
+   "texto": "Fin",
+   "inicio": 129.881,
+   "fin": 130.086,
+   "voz": "l33"
+  },
+  {
+   "texto": "del",
+   "inicio": 130.086,
+   "fin": 130.29,
+   "voz": "l33"
+  },
+  {
+   "texto": "gato",
+   "inicio": 130.29,
+   "fin": 130.623,
+   "voz": "l33"
+  },
+  {
+   "texto": "espía.",
+   "inicio": 130.623,
+   "fin": 130.955,
+   "voz": "l33",
+   "finFrase": true
+  },
+  {
+   "texto": "O",
+   "inicio": 133.275,
+   "fin": 133.485,
+   "voz": "l34"
+  },
+  {
+   "texto": "al",
+   "inicio": 133.485,
+   "fin": 133.696,
+   "voz": "l34"
+  },
+  {
+   "texto": "menos,",
+   "inicio": 133.696,
+   "fin": 134.037,
+   "voz": "l34"
+  },
+  {
+   "texto": "eso",
+   "inicio": 134.037,
+   "fin": 134.378,
+   "voz": "l34"
+  },
+  {
+   "texto": "se",
+   "inicio": 134.378,
+   "fin": 134.588,
+   "voz": "l34"
+  },
+  {
+   "texto": "contó",
+   "inicio": 134.588,
+   "fin": 134.93,
+   "voz": "l34"
+  },
+  {
+   "texto": "durante",
+   "inicio": 134.93,
+   "fin": 135.403,
+   "voz": "l34"
+  },
+  {
+   "texto": "años.",
+   "inicio": 135.403,
+   "fin": 135.744,
+   "voz": "l34",
+   "finFrase": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 136.664,
+   "fin": 136.888,
+   "voz": "l35"
+  },
+  {
+   "texto": "dijo",
+   "inicio": 136.888,
+   "fin": 137.251,
+   "voz": "l35"
+  },
+  {
+   "texto": "Victor",
+   "inicio": 137.251,
+   "fin": 137.615,
+   "voz": "l35"
+  },
+  {
+   "texto": "Marchetti,",
+   "inicio": 137.615,
+   "fin": 138.119,
+   "voz": "l35",
+   "finFrase": true
+  },
+  {
+   "texto": "un",
+   "inicio": 138.284,
+   "fin": 138.441,
+   "voz": "l35"
+  },
+  {
+   "texto": "exagente",
+   "inicio": 138.441,
+   "fin": 138.892,
+   "voz": "l35"
+  },
+  {
+   "texto": "de",
+   "inicio": 138.892,
+   "fin": 139.049,
+   "voz": "l35"
+  },
+  {
+   "texto": "la",
+   "inicio": 139.049,
+   "fin": 139.206,
+   "voz": "l35"
+  },
+  {
+   "texto": "CIA.",
+   "inicio": 139.206,
+   "fin": 139.559,
+   "voz": "l35",
+   "finFrase": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 140.479,
+   "fin": 140.836,
+   "voz": "l36"
+  },
+  {
+   "texto": "otros",
+   "inicio": 140.836,
+   "fin": 141.193,
+   "voz": "l36"
+  },
+  {
+   "texto": "dicen",
+   "inicio": 141.193,
+   "fin": 141.549,
+   "voz": "l36"
+  },
+  {
+   "texto": "que",
+   "inicio": 141.549,
+   "fin": 141.769,
+   "voz": "l36"
+  },
+  {
+   "texto": "no",
+   "inicio": 141.769,
+   "fin": 141.988,
+   "voz": "l36"
+  },
+  {
+   "texto": "fue",
+   "inicio": 141.988,
+   "fin": 142.207,
+   "voz": "l36"
+  },
+  {
+   "texto": "así.",
+   "inicio": 142.207,
+   "fin": 142.564,
+   "voz": "l36",
+   "finFrase": true
+  },
+  {
+   "texto": "Otro",
+   "inicio": 144.284,
+   "fin": 144.59,
+   "voz": "l37"
+  },
+  {
+   "texto": "exjefe",
+   "inicio": 144.59,
+   "fin": 145.013,
+   "voz": "l37"
+  },
+  {
+   "texto": "de",
+   "inicio": 145.013,
+   "fin": 145.202,
+   "voz": "l37"
+  },
+  {
+   "texto": "la",
+   "inicio": 145.202,
+   "fin": 145.39,
+   "voz": "l37"
+  },
+  {
+   "texto": "CIA",
+   "inicio": 145.39,
+   "fin": 145.814,
+   "voz": "l37"
+  },
+  {
+   "texto": "contó",
+   "inicio": 145.814,
+   "fin": 146.12,
+   "voz": "l37"
+  },
+  {
+   "texto": "otra",
+   "inicio": 146.12,
+   "fin": 146.425,
+   "voz": "l37"
+  },
+  {
+   "texto": "cosa.",
+   "inicio": 146.425,
+   "fin": 146.731,
+   "voz": "l37",
+   "finFrase": true
+  },
+  {
+   "texto": "Que",
+   "inicio": 147.651,
+   "fin": 147.844,
+   "voz": "l38"
+  },
+  {
+   "texto": "le",
+   "inicio": 147.844,
+   "fin": 148.037,
+   "voz": "l38"
+  },
+  {
+   "texto": "sacaron",
+   "inicio": 148.037,
+   "fin": 148.472,
+   "voz": "l38"
+  },
+  {
+   "texto": "los",
+   "inicio": 148.472,
+   "fin": 148.665,
+   "voz": "l38"
+  },
+  {
+   "texto": "aparatos,",
+   "inicio": 148.665,
+   "fin": 149.22,
+   "voz": "l38",
+   "finFrase": true
+  },
+  {
+   "texto": "lo",
+   "inicio": 149.49,
+   "fin": 149.676,
+   "voz": "l38"
+  },
+  {
+   "texto": "cosieron",
+   "inicio": 149.676,
+   "fin": 150.095,
+   "voz": "l38"
+  },
+  {
+   "texto": "de",
+   "inicio": 150.095,
+   "fin": 150.281,
+   "voz": "l38"
+  },
+  {
+   "texto": "nuevo…",
+   "inicio": 150.281,
+   "fin": 150.583,
+   "voz": "l38",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 150.583,
+   "fin": 150.77,
+   "voz": "l38"
+  },
+  {
+   "texto": "el",
+   "inicio": 150.77,
+   "fin": 150.956,
+   "voz": "l38"
+  },
+  {
+   "texto": "gato",
+   "inicio": 150.956,
+   "fin": 151.258,
+   "voz": "l38"
+  },
+  {
+   "texto": "vivió",
+   "inicio": 151.258,
+   "fin": 151.561,
+   "voz": "l38"
+  },
+  {
+   "texto": "una",
+   "inicio": 151.561,
+   "fin": 151.864,
+   "voz": "l38"
+  },
+  {
+   "texto": "vida",
+   "inicio": 151.864,
+   "fin": 152.166,
+   "voz": "l38"
+  },
+  {
+   "texto": "larga",
+   "inicio": 152.166,
+   "fin": 152.469,
+   "voz": "l38"
+  },
+  {
+   "texto": "y",
+   "inicio": 152.469,
+   "fin": 152.655,
+   "voz": "l38"
+  },
+  {
+   "texto": "feliz.",
+   "inicio": 152.655,
+   "fin": 152.957,
+   "voz": "l38",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 153.877,
+   "fin": 154.058,
+   "voz": "l39"
+  },
+  {
+   "texto": "la",
+   "inicio": 154.058,
+   "fin": 154.239,
+   "voz": "l39"
+  },
+  {
+   "texto": "misma",
+   "inicio": 154.239,
+   "fin": 154.533,
+   "voz": "l39"
+  },
+  {
+   "texto": "CIA",
+   "inicio": 154.533,
+   "fin": 154.94,
+   "voz": "l39"
+  },
+  {
+   "texto": "dice",
+   "inicio": 154.94,
+   "fin": 155.234,
+   "voz": "l39"
+  },
+  {
+   "texto": "hoy",
+   "inicio": 155.234,
+   "fin": 155.415,
+   "voz": "l39"
+  },
+  {
+   "texto": "que",
+   "inicio": 155.415,
+   "fin": 155.596,
+   "voz": "l39"
+  },
+  {
+   "texto": "el",
+   "inicio": 155.596,
+   "fin": 155.777,
+   "voz": "l39"
+  },
+  {
+   "texto": "gato",
+   "inicio": 155.777,
+   "fin": 156.071,
+   "voz": "l39"
+  },
+  {
+   "texto": "no",
+   "inicio": 156.071,
+   "fin": 156.252,
+   "voz": "l39"
+  },
+  {
+   "texto": "salió",
+   "inicio": 156.252,
+   "fin": 156.546,
+   "voz": "l39"
+  },
+  {
+   "texto": "lastimado…",
+   "inicio": 156.546,
+   "fin": 157.066,
+   "voz": "l39",
+   "finFrase": true
+  },
+  {
+   "texto": "y",
+   "inicio": 157.354,
+   "fin": 157.516,
+   "voz": "l39"
+  },
+  {
+   "texto": "que",
+   "inicio": 157.516,
+   "fin": 157.677,
+   "voz": "l39"
+  },
+  {
+   "texto": "lo",
+   "inicio": 157.677,
+   "fin": 157.839,
+   "voz": "l39"
+  },
+  {
+   "texto": "del",
+   "inicio": 157.839,
+   "fin": 158.0,
+   "voz": "l39"
+  },
+  {
+   "texto": "taxi",
+   "inicio": 158.0,
+   "fin": 158.263,
+   "voz": "l39"
+  },
+  {
+   "texto": "fue",
+   "inicio": 158.263,
+   "fin": 158.424,
+   "voz": "l39"
+  },
+  {
+   "texto": "una",
+   "inicio": 158.424,
+   "fin": 158.686,
+   "voz": "l39"
+  },
+  {
+   "texto": "broma.",
+   "inicio": 158.686,
+   "fin": 158.949,
+   "voz": "l39",
+   "finFrase": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 160.869,
+   "fin": 161.043,
+   "voz": "l40"
+  },
+  {
+   "texto": "que",
+   "inicio": 161.043,
+   "fin": 161.217,
+   "voz": "l40"
+  },
+  {
+   "texto": "sí",
+   "inicio": 161.217,
+   "fin": 161.391,
+   "voz": "l40"
+  },
+  {
+   "texto": "es",
+   "inicio": 161.391,
+   "fin": 161.565,
+   "voz": "l40"
+  },
+  {
+   "texto": "seguro",
+   "inicio": 161.565,
+   "fin": 161.956,
+   "voz": "l40"
+  },
+  {
+   "texto": "está",
+   "inicio": 161.956,
+   "fin": 162.239,
+   "voz": "l40"
+  },
+  {
+   "texto": "en",
+   "inicio": 162.239,
+   "fin": 162.413,
+   "voz": "l40"
+  },
+  {
+   "texto": "un",
+   "inicio": 162.413,
+   "fin": 162.587,
+   "voz": "l40"
+  },
+  {
+   "texto": "papel",
+   "inicio": 162.587,
+   "fin": 162.87,
+   "voz": "l40"
+  },
+  {
+   "texto": "secreto",
+   "inicio": 162.87,
+   "fin": 163.262,
+   "voz": "l40"
+  },
+  {
+   "texto": "de",
+   "inicio": 163.262,
+   "fin": 163.436,
+   "voz": "l40"
+  },
+  {
+   "texto": "la",
+   "inicio": 163.436,
+   "fin": 163.61,
+   "voz": "l40"
+  },
+  {
+   "texto": "CIA,",
+   "inicio": 163.61,
+   "fin": 164.001,
+   "voz": "l40",
+   "finFrase": true
+  },
+  {
+   "texto": "que",
+   "inicio": 164.41,
+   "fin": 164.641,
+   "voz": "l40"
+  },
+  {
+   "texto": "se",
+   "inicio": 164.641,
+   "fin": 164.872,
+   "voz": "l40"
+  },
+  {
+   "texto": "conoció",
+   "inicio": 164.872,
+   "fin": 165.391,
+   "voz": "l40"
+  },
+  {
+   "texto": "muchos",
+   "inicio": 165.391,
+   "fin": 165.766,
+   "voz": "l40"
+  },
+  {
+   "texto": "años",
+   "inicio": 165.766,
+   "fin": 166.141,
+   "voz": "l40"
+  },
+  {
+   "texto": "después.",
+   "inicio": 166.141,
+   "fin": 166.516,
+   "voz": "l40",
+   "finFrase": true
+  },
+  {
+   "texto": "Decía",
+   "inicio": 167.436,
+   "fin": 167.806,
+   "voz": "l41"
+  },
+  {
+   "texto": "que",
+   "inicio": 167.806,
+   "fin": 168.033,
+   "voz": "l41"
+  },
+  {
+   "texto": "un",
+   "inicio": 168.033,
+   "fin": 168.261,
+   "voz": "l41"
+  },
+  {
+   "texto": "gato",
+   "inicio": 168.261,
+   "fin": 168.631,
+   "voz": "l41"
+  },
+  {
+   "texto": "se",
+   "inicio": 168.631,
+   "fin": 168.859,
+   "voz": "l41"
+  },
+  {
+   "texto": "puede",
+   "inicio": 168.859,
+   "fin": 169.228,
+   "voz": "l41"
+  },
+  {
+   "texto": "entrenar",
+   "inicio": 169.228,
+   "fin": 169.741,
+   "voz": "l41"
+  },
+  {
+   "texto": "para",
+   "inicio": 169.741,
+   "fin": 170.111,
+   "voz": "l41"
+  },
+  {
+   "texto": "caminar",
+   "inicio": 170.111,
+   "fin": 170.623,
+   "voz": "l41"
+  },
+  {
+   "texto": "distancias",
+   "inicio": 170.623,
+   "fin": 171.135,
+   "voz": "l41"
+  },
+  {
+   "texto": "cortas…",
+   "inicio": 171.135,
+   "fin": 171.505,
+   "voz": "l41",
+   "finFrase": true
+  },
+  {
+   "texto": "pero",
+   "inicio": 172.425,
+   "fin": 172.803,
+   "voz": "l42"
+  },
+  {
+   "texto": "que,",
+   "inicio": 172.803,
+   "fin": 173.036,
+   "voz": "l42"
+  },
+  {
+   "texto": "para",
+   "inicio": 173.036,
+   "fin": 173.414,
+   "voz": "l42"
+  },
+  {
+   "texto": "espiar,",
+   "inicio": 173.414,
+   "fin": 173.792,
+   "voz": "l42"
+  },
+  {
+   "texto": "no",
+   "inicio": 173.792,
+   "fin": 174.025,
+   "voz": "l42"
+  },
+  {
+   "texto": "servía.",
+   "inicio": 174.025,
+   "fin": 174.403,
+   "voz": "l42",
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 175.323,
+   "fin": 175.536,
+   "voz": "l43"
+  },
+  {
+   "texto": "el",
+   "inicio": 175.536,
+   "fin": 175.749,
+   "voz": "l43"
+  },
+  {
+   "texto": "proyecto",
+   "inicio": 175.749,
+   "fin": 176.229,
+   "voz": "l43"
+  },
+  {
+   "texto": "se",
+   "inicio": 176.229,
+   "fin": 176.442,
+   "voz": "l43"
+  },
+  {
+   "texto": "cerró.",
+   "inicio": 176.442,
+   "fin": 176.789,
+   "voz": "l43",
+   "finFrase": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 178.809,
+   "fin": 179.125,
+   "voz": "l44"
+  },
+  {
+   "texto": "que",
+   "inicio": 179.125,
+   "fin": 179.32,
+   "voz": "l44"
+  },
+  {
+   "texto": "la",
+   "inicio": 179.32,
+   "fin": 179.515,
+   "voz": "l44"
+  },
+  {
+   "texto": "próxima",
+   "inicio": 179.515,
+   "fin": 179.953,
+   "voz": "l44"
+  },
+  {
+   "texto": "vez",
+   "inicio": 179.953,
+   "fin": 180.148,
+   "voz": "l44"
+  },
+  {
+   "texto": "que",
+   "inicio": 180.148,
+   "fin": 180.343,
+   "voz": "l44"
+  },
+  {
+   "texto": "un",
+   "inicio": 180.343,
+   "fin": 180.538,
+   "voz": "l44"
+  },
+  {
+   "texto": "gato",
+   "inicio": 180.538,
+   "fin": 180.855,
+   "voz": "l44"
+  },
+  {
+   "texto": "te",
+   "inicio": 180.855,
+   "fin": 181.049,
+   "voz": "l44"
+  },
+  {
+   "texto": "mire",
+   "inicio": 181.049,
+   "fin": 181.366,
+   "voz": "l44"
+  },
+  {
+   "texto": "fijo…",
+   "inicio": 181.366,
+   "fin": 181.683,
+   "voz": "l44",
+   "finFrase": true
+  },
+  {
+   "texto": "tranquilo.",
+   "inicio": 183.003,
+   "fin": 183.539,
+   "voz": "l45",
+   "finFrase": true
+  },
+  {
+   "texto": "No",
+   "inicio": 183.539,
+   "fin": 183.777,
+   "voz": "l45"
+  },
+  {
+   "texto": "te",
+   "inicio": 183.777,
+   "fin": 184.015,
+   "voz": "l45"
+  },
+  {
+   "texto": "está",
+   "inicio": 184.015,
+   "fin": 184.402,
+   "voz": "l45"
+  },
+  {
+   "texto": "espiando.",
+   "inicio": 184.402,
+   "fin": 184.938,
+   "voz": "l45",
+   "finFrase": true
+  },
+  {
+   "texto": "Bueno…",
+   "inicio": 186.758,
+   "fin": 187.203,
+   "voz": "l46",
+   "finFrase": true
+  },
+  {
+   "texto": "probablemente.",
+   "inicio": 187.203,
+   "fin": 188.16,
+   "voz": "l46",
+   "finFrase": true
+  }
+ ],
+ "marcas": {
+  "gato": 1.919,
+  "común": 5.732,
+  "micrófono": 8.727,
+  "cia3": 10.246,
+  "sesenta": 13.57,
+  "armas": 18.623,
+  "espiaban": 20.399,
+  "fría": 23.395,
+  "grupo": 25.597,
+  "escuchar": 28.74,
+  "problema9": 32.229,
+  "atención": 35.1,
+  "rarísima": 38.638,
+  "gato11": 41.791,
+  "nadie": 45.393,
+  "acoustic": 48.536,
+  "escucha": 50.935,
+  "paso1": 53.525,
+  "veterinario": 56.275,
+  "anestesia": 58.154,
+  "micrófono16": 62.253,
+  "oreja16": 64.047,
+  "paso2": 65.597,
+  "cabeza": 68.934,
+  "radio": 72.958,
+  "cable": 74.541,
+  "cola19": 77.404,
+  "antena": 79.97,
+  "paso3": 82.129,
+  "problema22": 85.772,
+  "perro": 87.356,
+  "quiere": 89.614,
+  "aburría": 91.196,
+  "hambre24": 92.927,
+  "operaron": 97.699,
+  "hambre25": 100.406,
+  "años": 102.269,
+  "plata": 105.132,
+  "misión": 108.953,
+  "parque": 110.656,
+  "embajada": 112.391,
+  "banco": 115.37,
+  "camioneta": 118.475,
+  "soltaron": 120.693,
+  "cruzó": 123.266,
+  "taxi": 126.92,
+  "fin": 128.785,
+  "espía33": 130.623,
+  "menos": 133.696,
+  "marchetti": 137.615,
+  "otros": 140.836,
+  "no36": 141.769,
+  "exjefe": 144.59,
+  "sacaron": 148.037,
+  "cosieron": 149.676,
+  "feliz": 152.655,
+  "lastimado": 156.546,
+  "broma": 158.686,
+  "seguro": 161.565,
+  "papel": 162.587,
+  "después": 166.141,
+  "entrenar": 169.228,
+  "cortas": 171.135,
+  "espiar": 173.414,
+  "servía": 174.025,
+  "cerró": 176.442,
+  "próxima": 179.515,
+  "fijo": 181.366,
+  "tranquilo": 183.003,
+  "espiando": 184.402,
+  "probablemente": 187.203
+ },
+ "golpes": [
+  8.727,
+  10.246,
+  23.395,
+  35.1,
+  41.791,
+  48.536,
+  53.525,
+  64.047,
+  65.597,
+  79.97,
+  82.129,
+  89.614,
+  105.132,
+  108.953,
+  120.693,
+  128.785,
+  137.615,
+  141.769,
+  152.655,
+  158.686,
+  162.587,
+  174.025,
+  176.442,
+  184.402
+ ]
+}
