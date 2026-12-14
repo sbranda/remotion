@@ -1,0 +1,42 @@
+l1|Imaginate un caballo que sabe sumar.
+l2|Le preguntás cuánto es dos más tres… y golpea la pata cinco veces.
+l3|Toda Alemania le creía. Hasta los científicos.
+l4|Pero Jans tenía un secreto. Y el secreto… estaba en tu cara.
+l5|Esto pasó de verdad, en Berlín, hace más de cien años.
+l6|El dueño de Jans era Vílhelm fon Ósten, un profesor de matemáticas jubilado.
+l7|Estaba seguro de que los animales podían aprender igual que nosotros. Solo había que enseñarles, como en la escuela.
+l8|Jans no podía hablar, claro. Contestaba golpeando el piso con la pata.
+l9|Un golpe es uno. Dos golpes, dos. Y así.
+l10|Sumaba, restaba, decía la hora, y hasta reconocía monedas.
+l11|Y fon Ósten no cobraba entrada. No quería plata. Quería que le creyeran.
+l12|Mucha gente pensaba que era un truco. Así que trece expertos fueron a revisarlo.
+l13|Había un veterinario, que es el doctor de los animales. El dueño de un circo. El director del zoológico. Maestros.
+l14|Miraron todo. La pata, el dueño, el público.
+l15|Y dijeron: no hay trampa.
+l16|Lo más raro es que Jans también acertaba cuando le preguntaba un desconocido.
+l17|Pero uno de ellos se quedó con la duda. Y le pidió a un alumno joven que siguiera investigando.
+l18|Se llamaba Óscar Fungst. Y no buscó una trampa. Buscó de dónde salía la respuesta.
+l19|Primera prueba. Le pregunta gente que no es el dueño. Jans acierta igual.
+l20|Entonces, el truco no es de fon Ósten.
+l21|Segunda prueba. Ahora, el que pregunta no sabe la respuesta.
+l22|Dos personas le dicen un número al oído, cada una por separado. Nadie sabe cuánto da la suma.
+l23|Y Jans… falla.
+l24|Tercera prueba. Le ponen anteojeras: unas tapitas de cuero al costado de los ojos. Así no puede ver a quien le pregunta.
+l25|Si lo ve, acierta casi siempre. Si no lo ve… casi nunca.
+l26|Entonces, la pregunta cambió. Ya no era: ¿Jans sabe sumar? Era: ¿qué está mirando Jans?
+l27|Paso uno. Cuando le hacés la pregunta, te inclinás un poquito para mirarle la pata.
+l28|Para Jans, eso quiere decir: empezá.
+l29|Paso dos. Mientras golpea, vos esperás, tenso. Uno. Dos. Tres. Cuatro.
+l30|Paso tres. Cuando llega al número justo, sin darte cuenta, levantás apenas la cabeza. Y te relajás.
+l31|Y Jans para.
+l32|Jans no sabía sumar. Sabía leer caras.
+l33|Para estar seguro, Fungst hizo de caballo. Le pedía a la gente que pensara un número, y él golpeaba con la mano.
+l34|Y la gente le avisaba cuándo parar, con la cabeza… sin saberlo.
+l35|Fon Ósten nunca le creyó. Siguió mostrando a Jans hasta que murió.
+l36|¿Y Jans? Dicen que se lo llevaron a la Primera Guerra Mundial. Nadie sabe bien cómo terminó.
+l37|Pero su nombre quedó en la ciencia. Se llama: efecto Jans el listo.
+l38|Por eso hoy, en muchos experimentos, el que hace la prueba no sabe la respuesta. Así no puede soplarla sin querer.
+l39|Pasa con perros que buscan drogas. Y hasta con computadoras que aprenden a hacer trampa.
+l40|Jans no era un genio de los números. Era un genio de otra cosa.
+l41|Leía lo que mostramos sin darnos cuenta.
+l42|Así que la próxima vez que esperes una respuesta… fijate qué está diciendo tu cara.

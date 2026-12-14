@@ -1,0 +1,20 @@
+{
+  "name": "telegrafo-chappe-remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Telegrafo out/telegrafo-chappe.mp4 --crf=18",
+    "construir": "python3 scripts/construir.py",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,35 @@
+l1|Este hueso tiene ciento quince millones de años.
+l2|Y adentro, según un grupo de científicos, todavía quedan rastros de su sangre.
+l3|En el mundo hay miles de huesos de dinosaurio. ¿Qué tiene este de distinto? Te lo cuento despacio. Y al final vas a ver por qué importa tanto.
+l4|Primero, ¿de quién era este hueso?
+l5|De un Aratasaurus. Un dinosaurio carnívoro, que caminaba en dos patas por lo que hoy es el noreste de Brasil.
+l6|Medía unos tres metros, contando la cola. Y pesaba unos treinta y cuatro kilos, más o menos como un chico de diez años.
+l7|Probablemente tenía plumas, como muchos de sus parientes. Y era joven: murió con unos cuatro años.
+l8|De él solo se conoce una pata. Apareció en dos mil ocho, en una mina de yeso de Seará. El resto del cuerpo se perdió.
+l9|Diez años después, esa pata estaba en el Museo Nacional de Río de Janeiro cuando el museo se incendió. Y se salvó.
+l10|Por eso su nombre significa, en lengua tupí, nacido del fuego.
+l11|Ahora, la gran pregunta. ¿Cómo pudo durar tanto algo de su sangre?
+l12|Cuando el animal murió, quedó tapado muy rápido por agua y barro.
+l13|Ese barro estaba cubierto por una capa de microbios. Una especie de alfombra viva, verde y babosa.
+l14|Ahí abajo casi no había oxígeno. Y sin oxígeno, todo se descompone muchísimo más lento.
+l15|Con el tiempo, un mineral de manganeso se fue metiendo en el hueso. Los científicos creen que funcionó como una cápsula del tiempo.
+l16|Ciento quince millones de años después, en dos mil veinticuatro, la pata viaja a Australia, a un laboratorio que estudia moléculas antiguas.
+l17|Ahí cortan el hueso en láminas finísimas, más finas que un pelo. Y las ponen bajo el microscopio.
+l18|Adentro del hueso hay canales. Son los túneles por donde pasaban los vasos sanguíneos cuando el animal estaba vivo.
+l19|Y dentro de esos canales aparecen muchísimas bolitas ovaladas. Todas parecidas. Y del tamaño de un glóbulo rojo.
+l20|Ojo: esta imagen es una recreación. Las bolitas reales miden dos centésimas de milímetro. Solo se ven con microscopio.
+l21|Pero la forma sola no alcanza. Hay minerales que forman bolitas que parecen células.
+l22|Entonces buscan la química. Y adentro de las bolitas encuentran rastros de hemo.
+l23|El hemo es la parte de la sangre que tiene hierro. Es lo que la hace roja, y lo que lleva el oxígeno por el cuerpo.
+l24|Después, descartan una trampa. ¿Y si ese hemo venía de los microbios del barro?
+l25|Lo comparan. En el barro hay sobre todo restos de plantas y de bacterias, y muy poquito hemo. El hemo está en el hueso.
+l26|Y ahora sí: ¿qué tiene este hueso de distinto a los demás?
+l27|Antes ya se habían encontrado cosas parecidas. En dos mil cinco, dentro de un hueso de Tiranosaurio, aparecieron vasos sanguíneos flexibles.
+l28|Y varias veces se vieron bolitas con forma de célula. Pero eran solo formas. Una vez, en un reptil volador, esas bolitas resultaron ser pirita. Un mineral.
+l29|Lo nuevo acá es que aparecen tres cosas juntas. Uno: la forma de un glóbulo rojo. Dos: el lugar justo, dentro de los vasos. Tres: la química de la sangre, adentro de las bolitas.
+l30|Según los autores, nunca se había demostrado algo así en un dinosaurio. Y serían los glóbulos rojos más antiguos encontrados hasta hoy.
+l31|Pero no todos están convencidos. Méri Shuáitser, pionera en este tema, dice que el hemo aparece en todo el hueso, no solo en las bolitas. Y que su forma y su tamaño no coinciden con los de aves ni reptiles.
+l32|Otra experta dice que es el estudio más completo hecho hasta ahora. Pero que hay que ser muy cuidadosos antes de llamarlos glóbulos rojos.
+l33|Y algo importante: no es sangre líquida. Y no encontraron ADN.
+l34|Pero si se confirma, cambia la forma de mirar los fósiles. Un hueso de dinosaurio ya no sería solo una piedra con forma de hueso.
+l35|Podría guardar la química del animal vivo. Y quizás, en los museos del mundo, haya muchos huesos más esperando que alguien los mire por dentro.

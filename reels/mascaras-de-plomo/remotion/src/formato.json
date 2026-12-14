@@ -1,0 +1,33 @@
+{
+  "cabecera": "HISTORIA ÚNICA",
+  "firma": "@sebranda",
+  "acento": "#ffc857",
+  "naranja": "#ff7a1a",
+  "rojo": "#e63946",
+  "plomo": "#aab3bd",
+  "colores": {
+    "hallazgo": "#ffc857",
+    "quienes": "#457b9d",
+    "escena": "#e63946",
+    "nota": "#e9d8a6",
+    "misterio": "#ff7a1a",
+    "cierre": "#8a5cf6"
+  },
+  "capitulos": {
+    "hallazgo": "1 · El hallazgo",
+    "quienes": "2 · Quiénes eran",
+    "escena": "3 · La escena",
+    "nota": "4 · La nota",
+    "misterio": "5 · El misterio",
+    "cierre": "6 · Sin resolver"
+  },
+  "cierre": {
+    "lineas": [
+      "Manoel y Miguel · Niterói, agosto de 1966",
+      "Causa de muerte: nunca se determinó",
+      "La nota sigue sin explicación"
+    ],
+    "colores": ["#457b9d", "#e63946", "#ffc857"],
+    "fuentes": "Imágenes recreadas con IA · Fuentes: Wikipedia · The Line Up"
+  }
+}

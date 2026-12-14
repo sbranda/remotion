@@ -1,0 +1,38 @@
+<template>
+  <style>
+
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Reel Fredoka"; src: url("assets/fuentes/fredoka-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+    #root { position: absolute; inset: 0; font-family: "Reel Fredoka", sans-serif; }
+    .cap { position: absolute; left: 60px; top: 150px; width: 960px; color: #fff; font-size: 32px; font-weight: 600; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+  </style>
+  <div id="root" data-composition-id="marco" data-width="1080" data-height="1920">
+    <div id="marco-titulo" style="position:absolute; left:60px; top:52px; width:960px; font-size:34px; font-weight:700; letter-spacing:6px; color:#ffc857; text-shadow:0 2px 8px rgba(0,0,0,.6);">HISTORIA ÚNICA</div>
+    <div id="marco-barra" style="position:absolute; left:60px; top:112px; width:960px; display:flex; gap:10px;"><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s0" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s1" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s2" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s3" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s4" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div><div style="flex:1; height:8px; border-radius:4px; background:rgba(255,255,255,.35); overflow:hidden;"><div id="marco-s5" style="width:100%; height:8px; background:#ffc857; transform-origin:0 50%; transform:scaleX(0);"></div></div></div>
+      <div id="marco-c0" class="clip cap" data-start="0.000" data-duration="8.489" data-track-index="0"><span id="marco-c0-in">1 · La caída</span></div>
+      <div id="marco-c1" class="clip cap" data-start="8.489" data-duration="10.517" data-track-index="0"><span id="marco-c1-in">2 · El rayo</span></div>
+      <div id="marco-c2" class="clip cap" data-start="19.007" data-duration="9.564" data-track-index="0"><span id="marco-c2-in">3 · Sola en la selva</span></div>
+      <div id="marco-c3" class="clip cap" data-start="28.571" data-duration="10.631" data-track-index="0"><span id="marco-c3-in">4 · Seguir el agua</span></div>
+      <div id="marco-c4" class="clip cap" data-start="39.201" data-duration="6.867" data-track-index="0"><span id="marco-c4-in">5 · El rescate</span></div>
+      <div id="marco-c5" class="clip cap" data-start="46.068" data-duration="11.631" data-track-index="0"><span id="marco-c5-in">6 · 1 de 92</span></div>
+    <div id="marco-firma" style="position:absolute; right:48px; bottom:60px; font-size:40px; font-weight:600; color:rgba(255,255,255,.7); text-shadow:0 2px 6px rgba(0,0,0,.6); letter-spacing:1px;" data-layout-allow-caption-zone>@sebranda</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#marco-s0", { scaleX: 0 }, { scaleX: 1, duration: 8.489, ease: "none" }, 0.000);
+    tl.fromTo("#marco-c0-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0.150);
+    tl.fromTo("#marco-s1", { scaleX: 0 }, { scaleX: 1, duration: 10.517, ease: "none" }, 8.489);
+    tl.fromTo("#marco-c1-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 8.639);
+    tl.fromTo("#marco-s2", { scaleX: 0 }, { scaleX: 1, duration: 9.564, ease: "none" }, 19.007);
+    tl.fromTo("#marco-c2-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 19.157);
+    tl.fromTo("#marco-s3", { scaleX: 0 }, { scaleX: 1, duration: 10.631, ease: "none" }, 28.571);
+    tl.fromTo("#marco-c3-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 28.721);
+    tl.fromTo("#marco-s4", { scaleX: 0 }, { scaleX: 1, duration: 6.867, ease: "none" }, 39.201);
+    tl.fromTo("#marco-c4-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 39.351);
+    tl.fromTo("#marco-s5", { scaleX: 0 }, { scaleX: 1, duration: 11.631, ease: "none" }, 46.068);
+    tl.fromTo("#marco-c5-in", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 46.218);
+    window.__timelines["marco"] = tl;
+  </script>
+</template>

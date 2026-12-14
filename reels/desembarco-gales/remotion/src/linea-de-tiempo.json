@@ -1,0 +1,417 @@
+{
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "duracion": 34.95,
+ "gancho": 3.2,
+ "finVoz": 30.35,
+ "clips": [
+  {
+   "id": "punta-cuevas",
+   "src": "clips/1-punta-cuevas.mp4",
+   "inicio": 3.0,
+   "desde": 0.0,
+   "hasta": 10.0
+  },
+  {
+   "id": "mimosa",
+   "src": "clips/2-mimosa.mp4",
+   "inicio": 12.6,
+   "desde": 0.0,
+   "hasta": 10.0
+  },
+  {
+   "id": "ilusion",
+   "src": "clips/3-ilusion.mp4",
+   "inicio": 21.9,
+   "desde": 0.55,
+   "hasta": 10.0
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Estoy",
+   "inicio": 3.2,
+   "fin": 3.48
+  },
+  {
+   "texto": "parado",
+   "inicio": 3.48,
+   "fin": 3.868
+  },
+  {
+   "texto": "en",
+   "inicio": 3.868,
+   "fin": 4.04
+  },
+  {
+   "texto": "Punta",
+   "inicio": 4.04,
+   "fin": 4.32
+  },
+  {
+   "texto": "Cuevas,",
+   "inicio": 4.32,
+   "fin": 4.6,
+   "finFrase": true
+  },
+  {
+   "texto": "mirando",
+   "inicio": 4.8,
+   "fin": 5.233
+  },
+  {
+   "texto": "el",
+   "inicio": 5.233,
+   "fin": 5.425
+  },
+  {
+   "texto": "Golfo",
+   "inicio": 5.425,
+   "fin": 5.737
+  },
+  {
+   "texto": "Nuevo.",
+   "inicio": 5.737,
+   "fin": 6.05,
+   "finFrase": true
+  },
+  {
+   "texto": "Antes",
+   "inicio": 6.25,
+   "fin": 6.533
+  },
+  {
+   "texto": "de",
+   "inicio": 6.533,
+   "fin": 6.708
+  },
+  {
+   "texto": "que",
+   "inicio": 6.708,
+   "fin": 6.882
+  },
+  {
+   "texto": "asomara",
+   "inicio": 6.882,
+   "fin": 7.383
+  },
+  {
+   "texto": "cualquier",
+   "inicio": 7.383,
+   "fin": 7.667
+  },
+  {
+   "texto": "barco",
+   "inicio": 7.667,
+   "fin": 7.95,
+   "finFrase": true
+  },
+  {
+   "texto": "en",
+   "inicio": 8.0,
+   "fin": 8.143
+  },
+  {
+   "texto": "julio",
+   "inicio": 8.143,
+   "fin": 8.374
+  },
+  {
+   "texto": "de",
+   "inicio": 8.374,
+   "fin": 8.517
+  },
+  {
+   "texto": "1865,",
+   "inicio": 8.517,
+   "fin": 9.55,
+   "finFrase": true
+  },
+  {
+   "texto": "este",
+   "inicio": 9.9,
+   "fin": 10.181
+  },
+  {
+   "texto": "lugar",
+   "inicio": 10.181,
+   "fin": 10.461
+  },
+  {
+   "texto": "era",
+   "inicio": 10.461,
+   "fin": 10.742
+  },
+  {
+   "texto": "solo",
+   "inicio": 10.742,
+   "fin": 11.023
+  },
+  {
+   "texto": "viento,",
+   "inicio": 11.023,
+   "fin": 11.303
+  },
+  {
+   "texto": "marea",
+   "inicio": 11.303,
+   "fin": 11.584
+  },
+  {
+   "texto": "y",
+   "inicio": 11.584,
+   "fin": 11.757
+  },
+  {
+   "texto": "silencio",
+   "inicio": 11.757,
+   "fin": 12.145
+  },
+  {
+   "texto": "patagónico.",
+   "inicio": 12.145,
+   "fin": 12.75,
+   "finFrase": true
+  },
+  {
+   "texto": "Ahí,",
+   "inicio": 12.8,
+   "fin": 13.159
+  },
+  {
+   "texto": "sobre",
+   "inicio": 13.159,
+   "fin": 13.518
+  },
+  {
+   "texto": "estas",
+   "inicio": 13.518,
+   "fin": 13.878
+  },
+  {
+   "texto": "aguas,",
+   "inicio": 13.878,
+   "fin": 14.237
+  },
+  {
+   "texto": "asomó",
+   "inicio": 14.237,
+   "fin": 14.734
+  },
+  {
+   "texto": "el",
+   "inicio": 14.734,
+   "fin": 14.955
+  },
+  {
+   "texto": "velero",
+   "inicio": 14.955,
+   "fin": 15.453
+  },
+  {
+   "texto": "Mimosa",
+   "inicio": 15.453,
+   "fin": 15.95,
+   "finFrase": true
+  },
+  {
+   "texto": "el",
+   "inicio": 16.15,
+   "fin": 16.323
+  },
+  {
+   "texto": "28",
+   "inicio": 16.323,
+   "fin": 16.82
+  },
+  {
+   "texto": "de",
+   "inicio": 16.82,
+   "fin": 16.993
+  },
+  {
+   "texto": "julio",
+   "inicio": 16.993,
+   "fin": 17.274
+  },
+  {
+   "texto": "de",
+   "inicio": 17.274,
+   "fin": 17.447
+  },
+  {
+   "texto": "1865,",
+   "inicio": 17.447,
+   "fin": 18.7,
+   "finFrase": true
+  },
+  {
+   "texto": "la",
+   "inicio": 18.75,
+   "fin": 18.996
+  },
+  {
+   "texto": "tierra",
+   "inicio": 18.996,
+   "fin": 19.396
+  },
+  {
+   "texto": "firme",
+   "inicio": 19.396,
+   "fin": 19.796
+  },
+  {
+   "texto": "estaba",
+   "inicio": 19.796,
+   "fin": 20.35,
+   "finFrase": true
+  },
+  {
+   "texto": "por",
+   "inicio": 20.65,
+   "fin": 20.952
+  },
+  {
+   "texto": "fin",
+   "inicio": 20.952,
+   "fin": 21.254
+  },
+  {
+   "texto": "a",
+   "inicio": 21.254,
+   "fin": 21.557
+  },
+  {
+   "texto": "la",
+   "inicio": 21.557,
+   "fin": 21.859
+  },
+  {
+   "texto": "vista.",
+   "inicio": 21.859,
+   "fin": 22.35,
+   "finFrase": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 22.55,
+   "fin": 22.754
+  },
+  {
+   "texto": "así,",
+   "inicio": 22.754,
+   "fin": 23.086
+  },
+  {
+   "texto": "en",
+   "inicio": 23.086,
+   "fin": 23.29
+  },
+  {
+   "texto": "este",
+   "inicio": 23.29,
+   "fin": 23.622
+  },
+  {
+   "texto": "rincón",
+   "inicio": 23.622,
+   "fin": 23.954
+  },
+  {
+   "texto": "de",
+   "inicio": 23.954,
+   "fin": 24.159
+  },
+  {
+   "texto": "la",
+   "inicio": 24.159,
+   "fin": 24.363
+  },
+  {
+   "texto": "Patagonia,",
+   "inicio": 24.363,
+   "fin": 24.95,
+   "finFrase": true
+  },
+  {
+   "texto": "donde",
+   "inicio": 25.4,
+   "fin": 25.663
+  },
+  {
+   "texto": "la",
+   "inicio": 25.663,
+   "fin": 25.825
+  },
+  {
+   "texto": "historia",
+   "inicio": 25.825,
+   "fin": 26.189
+  },
+  {
+   "texto": "y",
+   "inicio": 26.189,
+   "fin": 26.351
+  },
+  {
+   "texto": "el",
+   "inicio": 26.351,
+   "fin": 26.512
+  },
+  {
+   "texto": "mar",
+   "inicio": 26.512,
+   "fin": 26.674
+  },
+  {
+   "texto": "se",
+   "inicio": 26.674,
+   "fin": 26.836
+  },
+  {
+   "texto": "encuentran,",
+   "inicio": 26.836,
+   "fin": 27.2,
+   "finFrase": true
+  },
+  {
+   "texto": "todavía",
+   "inicio": 27.8,
+   "fin": 28.268
+  },
+  {
+   "texto": "se",
+   "inicio": 28.268,
+   "fin": 28.477
+  },
+  {
+   "texto": "respira",
+   "inicio": 28.477,
+   "fin": 28.945
+  },
+  {
+   "texto": "aquella",
+   "inicio": 28.945,
+   "fin": 29.413
+  },
+  {
+   "texto": "valiente",
+   "inicio": 29.413,
+   "fin": 29.882
+  },
+  {
+   "texto": "ilusión.",
+   "inicio": 29.882,
+   "fin": 30.35,
+   "finFrase": true
+  }
+ ],
+ "golpes": [
+  8.517,
+  15.453,
+  16.323,
+  17.447,
+  29.882
+ ]
+}

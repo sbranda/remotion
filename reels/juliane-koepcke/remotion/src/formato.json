@@ -1,0 +1,31 @@
+{
+  "cabecera": "HISTORIA ÚNICA",
+  "firma": "@sebranda",
+  "acento": "#ffc857",
+  "colores": {
+    "caida": "#457b9d",
+    "rayo-ruta": "#457b9d",
+    "asientos": "#e76f51",
+    "arroyo": "#2a9d8f",
+    "madereros": "#2a9d8f",
+    "cierre": "#8a5cf6"
+  },
+  "capitulos": {
+    "caida": "1 · La caída",
+    "rayo": "2 · El rayo",
+    "asientos": "3 · Sola en la selva",
+    "arroyo": "4 · Seguir el agua",
+    "madereros": "5 · El rescate",
+    "cierre": "6 · 1 de 92"
+  },
+  "cierre": {
+    "titulo": "Juliane Koepcke",
+    "lineas": [
+      "La única sobreviviente de 92 personas.",
+      "Caminó 9 días siguiendo el agua.",
+      "Hoy es bióloga y protege esa misma selva."
+    ],
+    "colores": ["#2a9d8f", "#e76f51", "#ffc857"],
+    "fuentes": "Imágenes recreadas con IA · Fuentes: Wikipedia · The Irish Times"
+  }
+}
