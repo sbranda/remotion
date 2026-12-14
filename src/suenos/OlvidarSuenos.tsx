@@ -8,7 +8,7 @@ const FPS = 30;
 /** Traducción al inglés, debajo del texto en español */
 const EN: React.FC<{ children: React.ReactNode; size?: number; color?: string }> = ({ children, size = 34, color = C.azul }) => (
   <div style={{ fontFamily: SANS, fontWeight: 500, fontStyle: "italic", fontSize: size, lineHeight: 1.3, color, textAlign: "center", textWrap: "balance", opacity: 0.95 }}>
-    🇬🇧 {children}
+    {children}
   </div>
 );
 
