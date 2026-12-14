@@ -68,6 +68,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Ojo seco y pantallas (regla 20-20-20) | OjoSeco | 90 s | cuaderno | — | ojo-seco |
 | Bostezos contagiosos | Bostezos | 90 s | minimalista | M | bostezos |
 | Efecto placebo y nocebo (el poder de lo que esperás) | PlaceboNocebo | 90 s | revista | M | placebo |
+| Por qué olvidamos los sueños al despertar (bilingüe ES + EN) | OlvidarSuenos | 90 s | noche | — | suenos |
 
 ## Otros videos (no de salud)
 
@@ -83,4 +84,4 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 
 ## Ideas sugeridas y todavía no hechas
 
-Microbiota intestinal · Por qué olvidamos los sueños · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
+Microbiota intestinal · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.

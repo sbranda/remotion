@@ -88,7 +88,8 @@
     "vertigo": "remotion render VertigoPosicional out/vertigo.mp4 --gl=swangle --crf=24",
     "ojo-seco": "remotion render OjoSeco out/ojo-seco.mp4 --crf=24",
     "bostezos": "remotion render Bostezos out/bostezos.mp4 --crf=24",
-    "placebo": "remotion render PlaceboNocebo out/placebo-nocebo.mp4 --crf=24"
+    "placebo": "remotion render PlaceboNocebo out/placebo-nocebo.mp4 --crf=24",
+    "suenos": "remotion render OlvidarSuenos out/olvidar-suenos.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

@@ -1179,3 +1179,11 @@ Reel `PlaceboNocebo` (`src/placebo/PlaceboNocebo.tsx`), con la sección "MENTE" 
 ```bash
 npm run placebo   # → out/placebo-nocebo.mp4
 ```
+
+## Por qué olvidamos los sueños al despertar (90 s, Remotion, estilo noche, bilingüe)
+
+Reel `OlvidarSuenos` (`src/suenos/OlvidarSuenos.tsx`), con todo el texto en español y su traducción al inglés debajo: gancho del sueño que se desarma en partículas al abrir los ojos; todos soñamos varias veces por noche y olvidamos la mayoría en minutos; 4 razones: el hipocampo ("grabador") se despierta último, en REM falta noradrenalina, hacen falta ~2 minutos despierto para guardarlo, y un borrado activo (neuronas en ratones, 2019) con una goma que borra el sueño; qué sueños sí se recuerdan; "sí soñás"; 5 trucos para recordarlos y cierre con pregunta para comentarios. Música original suave.
+
+```bash
+npm run suenos   # → out/olvidar-suenos.mp4
+```
