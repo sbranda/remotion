@@ -7,6 +7,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import lt from "./linea-de-tiempo.json";
+import ingles from "./ingles.json";
 import { Arbol, Banco, CalleNoche, Camioneta, CaraGato, DosMundos, Embajada, Escritorio, Estudio, Gato, Mariposa, OREJA_CAMINA, Oficina, Persona, TaxiFrente, VentanaSol } from "./dibujos";
 import {
   Caja, Chip, Desfase, Ficha, Firma, Fundido, Grano, Lienzo, Sello, MAGENTA, NARANJA, ORO, SANGRE, TITULO, VERDE, MANO,
@@ -614,6 +615,32 @@ const Subtitulos: React.FC = () => {
   );
 };
 
+/** Traducción al inglés de la frase que se está diciendo, debajo del subtítulo en español. */
+const Ingles: React.FC = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / FPS;
+  const v = lt.voces.find((x) => t >= x.inicio - 0.05 && t < x.inicio + x.duracion + 0.35);
+  if (!v) return null;
+  const texto = (ingles as Record<string, string>)[v.id];
+  if (!texto) return null;
+  const p = spring({ frame: f - s(v.inicio - 0.05), fps, config: { damping: 16, stiffness: 220 } });
+  const sale = interpolate(t, [v.inicio + v.duracion + 0.2, v.inicio + v.duracion + 0.35], [1, 0], clamp);
+  return (
+    <div style={{ position: "absolute", left: 50, top: 1520, width: 980, display: "flex", justifyContent: "center", opacity: Math.min(1, p * 1.5) * sale }}>
+      <div
+        style={{
+          fontFamily: "'Reel Elite', monospace", fontSize: 40, lineHeight: 1.22, color: "#fff4c4", textAlign: "center", background: "rgba(0,0,0,.62)",
+          borderRadius: 14, padding: "8px 22px", boxShadow: "0 8px 20px rgba(0,0,0,.4)", transform: `translateY(${(1 - p) * 14}px)`,
+        }}
+      >
+        <span style={{ fontFamily: TITULO, fontSize: 30, letterSpacing: 2, color: "white", background: "#1f4fa8", borderRadius: 6, padding: "1px 8px 0", marginRight: 12, verticalAlign: "4px" }}>EN</span>
+        {texto}
+      </div>
+    </div>
+  );
+};
+
 const Outro: React.FC = () => {
   const f = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -727,6 +754,7 @@ export const Reel: React.FC = () => {
       <Grano />
       <Destellos />
       {conVoz && <Subtitulos />}
+      {conVoz && <Ingles />}
       <Sequence name="outro" from={s(lt.finVoz + 0.4)}>
         <Outro />
       </Sequence>
