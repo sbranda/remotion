@@ -1,6 +1,8 @@
 # Acoustic Kitty, el gato espía de la CIA (Washington, años 60)
 ### Guion, escenas y prompts de imagen
 
+**Video armado (14/12):** 3:22, todo dibujado en SVG (sin imágenes de IA). Los prompts quedan por si querés una versión con imágenes.
+
 **Duración estimada:** unos 2:45 a 3:00 con narración lenta (ef_dora, -s 0.9, 0.4 s entre líneas).
 **Estilo:** el de misterio, con la etiqueta magenta **HISTORIA REAL** arriba. Subtítulos Anton grandes en mayúsculas de 2 o 3 palabras, palabra hablada en caja magenta, @sebranda abajo al centro. Debajo de la etiqueta va la pastilla de certeza:
 - **✓ COMPROBADO**: lo dicen los documentos de la CIA o varias fuentes serias.
@@ -39,6 +41,7 @@
 > Imaginate un gato que camina por la calle.
 > Parece un gato común.
 > Pero en la oreja tiene un micrófono... y trabaja para la CIA.
+> Su primera misión duró unos segundos... o eso dicen.
 
 **En pantalla:** al decir "micrófono", un círculo magenta marca la oreja y suena estática de radio.
 **Prompt:**
@@ -191,6 +194,7 @@
 ### Escena 14 · El gato te mira
 **Pastilla:** 🎨 IMAGEN RECREADA
 **Narración:**
+> Al final, el gato espía terminó siendo lo que siempre fue: un gato.
 > Así que la próxima vez que un gato te mire fijo...
 > tranquilo. No te está espiando.
 > Bueno... probablemente.

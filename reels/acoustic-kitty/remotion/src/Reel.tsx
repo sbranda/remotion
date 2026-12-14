@@ -1,12 +1,13 @@
 /**
  * Reel "Acoustic Kitty, el gato espía de la CIA" (años 60): la CIA le pone un micrófono a un gato para escuchar
- * a los soviéticos. Imágenes de Seba (recreaciones hechas con IA en vertical 9:16) a pantalla completa con zoom lento.
+ * a los soviéticos. Todas las escenas están dibujadas en SVG (src/dibujos.tsx), con zoom lento y paneos de cámara.
  * Estilo "Misterio" con la etiqueta magenta HISTORIA REAL, subtítulos grandes con la palabra en caja magenta y
  * "@sebranda" abajo al centro. Debajo del capítulo, una pastilla dice si lo que se cuenta está comprobado o es dudoso.
  */
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import lt from "./linea-de-tiempo.json";
+import { Arbol, Banco, CalleNoche, Camioneta, CaraGato, DosMundos, Embajada, Escritorio, Estudio, Gato, Mariposa, OREJA_CAMINA, Oficina, Persona, TaxiFrente, VentanaSol } from "./dibujos";
 import {
   Caja, Chip, Desfase, Ficha, Firma, Fundido, Grano, Lienzo, Sello, MAGENTA, NARANJA, ORO, SANGRE, TITULO, VERDE, MANO,
   clamp, contorno, fuentesCss, lerp, s, useAbs, useAt, useEntrada, useFuentes,
@@ -32,33 +33,6 @@ const temblor = (f: number) =>
     },
     { x: 0, y: 0 },
   );
-
-/**
- * Imagen a pantalla completa recortada a vertical. `x` es la posición horizontal del recorte (0 = borde izquierdo
- * de la imagen, 100 = borde derecho) y puede ir de un valor a otro durante la escena; `escala` hace un zoom lento.
- * `pasos` permite que el paneo se detenga en momentos clave: lista de [segundo absoluto, x].
- */
-const Foto: React.FC<{ src: string; x?: [number, number]; pasos?: [number, number][]; escala?: [number, number]; origen?: string; y?: number; filtro?: string; opacidad?: number }> = ({
-  src, x = [50, 50], pasos, escala = [1.02, 1.12], origen = "50% 50%", y = 50, filtro, opacidad = 1,
-}) => {
-  const f = useCurrentFrame();
-  const abs = useAbs();
-  const { durationInFrames } = useVideoConfig();
-  const p = interpolate(f, [0, durationInFrames], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
-  const t = temblor(abs);
-  const sc = lerp(escala[0], escala[1], p) + golpe(abs);
-  const px = pasos
-    ? interpolate(abs / FPS, pasos.map((q) => q[0]), pasos.map((q) => q[1]), { ...clamp, easing: Easing.inOut(Easing.cubic) })
-    : lerp(x[0], x[1], p);
-  return (
-    <AbsoluteFill style={{ overflow: "hidden", opacity: opacidad }}>
-      <Img
-        src={staticFile(`imagenes/${src}.jpg`)}
-        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${px}% ${y}%`, transformOrigin: origen, filter: filtro, transform: `translate(${t.x}px, ${t.y}px) scale(${sc})` }}
-      />
-    </AbsoluteFill>
-  );
-};
 
 const Texto: React.FC<{ en: number; hasta?: number; top: number; children: React.ReactNode; tam?: number }> = ({ en, hasta, top, children, tam = 120 }) => {
   const abs = useAbs();
@@ -118,134 +92,282 @@ const Anillo: React.FC<{ en: number; hasta?: number; x: number; y: number; r?: n
   );
 };
 
-/** Línea magenta que recorre un camino (el cable escondido hasta la cola). */
-const Cable: React.FC<{ en: number; d: string; dur?: number }> = ({ en, d, dur = 1.6 }) => {
-  const at = useAt();
-  const p = at(en, dur);
-  if (p <= 0) return null;
+/** Dibujo a pantalla completa con un zoom lento hacia (ox, oy). `zoom` puede tener pasos [segundo absoluto, z, ox, oy]. */
+const Dibujo: React.FC<{ children: React.ReactNode; zoom?: [number, number]; ox?: number; oy?: number; pasos?: [number, number, number, number][] }> = ({ children, zoom = [1, 1.06], ox = 540, oy = 900, pasos }) => {
+  const f = useCurrentFrame();
+  const abs = useAbs();
+  const { durationInFrames } = useVideoConfig();
+  const p = interpolate(f, [0, durationInFrames], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  let z = lerp(zoom[0], zoom[1], p), cx = ox, cy = oy;
+  if (pasos) {
+    const t = abs / FPS;
+    const opt = { ...clamp, easing: Easing.inOut(Easing.cubic) };
+    z = interpolate(t, pasos.map((q) => q[0]), pasos.map((q) => q[1]), opt);
+    cx = interpolate(t, pasos.map((q) => q[0]), pasos.map((q) => q[2]), opt);
+    cy = interpolate(t, pasos.map((q) => q[0]), pasos.map((q) => q[3]), opt);
+  }
+  const tb = temblor(abs);
+  const sc = z + golpe(abs);
   return (
-    <Lienzo>
-      <path d={d} fill="none" stroke={MAGENTA} strokeWidth={22} strokeLinecap="round" opacity={0.35} strokeDasharray={3000} strokeDashoffset={3000 * (1 - p)} filter="url(#blurSuave)" />
-      <path d={d} fill="none" stroke="#ff7aa3" strokeWidth={8} strokeLinecap="round" strokeDasharray={3000} strokeDashoffset={3000 * (1 - p)} />
-    </Lienzo>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Lienzo>
+        <g transform={`translate(${tb.x}, ${tb.y}) translate(${cx}, ${cy}) scale(${sc}) translate(${-cx}, ${-cy})`}>{children}</g>
+      </Lienzo>
+    </AbsoluteFill>
   );
 };
 
-// posiciones sobre las imágenes (se ajustan cuando llegan las imágenes definitivas)
-const OREJA_GANCHO = { x: 640, y: 760 };
-const OREJA_OPERACION = { x: 560, y: 900 };
-const CABLE_ANTENA = "M 380 820 C 480 860, 620 880, 760 900 S 900 760, 930 560";
-const OREJA_FINAL = { x: 790, y: 640 };
+/** Ondas de radio que salen de un punto. */
+const Ondas: React.FC<{ x: number; y: number; fuerza: number; color?: string }> = ({ x, y, fuerza, color = MAGENTA }) => {
+  const f = useCurrentFrame();
+  if (fuerza <= 0) return null;
+  return (
+    <g>
+      {[0, 1, 2].map((k) => {
+        const q = ((f + k * 12) % 36) / 36;
+        return <path key={k} d={`M ${x + 30 + q * 160} ${y - 40 - q * 120} A ${40 + q * 200} ${40 + q * 200} 0 0 1 ${x + 30 + q * 160} ${y + 40 + q * 120}`} fill="none" stroke={color} strokeWidth={10 * (1 - q)} opacity={fuerza * (1 - q)} />;
+      })}
+    </g>
+  );
+};
+
+const useFase = (vel = 0.35) => useAbs() * vel;
 
 // ---------------------------------------------------------------- escenas
 const Gancho: React.FC = () => {
   const abs = useAbs();
+  const at = useAt();
+  const fase = useFase();
+  const t = abs / FPS;
+  const gx = interpolate(t, [0, M.micrófono], [300, 470], clamp);
+  const k = 1.25;
+  const ox = gx + OREJA_CAMINA[0] * k, oy = 1240 + OREJA_CAMINA[1] * k;
+  const quieto = t > M.micrófono - 0.2;
   return (
     <AbsoluteFill>
-      <Foto src="1-gato" escala={[1.02, 1.3]} origen="55% 45%" />
-      <Anillo en={M.micrófono - 0.05} x={OREJA_GANCHO.x} y={OREJA_GANCHO.y} />
-      <Texto en={M.cia3 - 0.05} top={420} tam={130}>
+      <Dibujo pasos={[[0, 1.0, 540, 900], [M.micrófono - 0.3, 1.0, 540, 900], [M.micrófono + 0.4, 1.9, ox, oy], [M.cia3 - 0.3, 1.9, ox, oy], [M.cia3 + 0.3, 1.05, 540, 950], [M.segundos, 1.05, 540, 950], [ESC.guerra.inicio, 1.25, 540, 1000]]}>
+        <CalleNoche />
+        <Gato x={gx} y={1240} k={k} fase={quieto ? 0 : fase} brillo={at(M.cia3, 0.4)} parpadeo={Math.abs(t - (M.común + 0.3)) < 0.12 ? 1 : 0} />
+        <Ondas x={ox} y={oy} fuerza={t > M.micrófono && t < M.cia3 + 1.5 ? 1 : 0} />
+      </Dibujo>
+      <Anillo en={M.micrófono - 0.05} hasta={M.cia3 + 0.2} x={540} y={900} r={90} />
+      <Texto en={M.cia3 - 0.05} hasta={M.segundos - 0.4} top={420} tam={130}>
         UN GATO
         <br />
         <Caja>ESPÍA</Caja>
       </Texto>
+      <Chip en={M.segundos - 0.6} x={540} y={420} fondo={ORO} color="#111" tam={56}>⏱ SU PRIMERA MISIÓN: SEGUNDOS</Chip>
+      <Sello en={M.dicen} texto="¿O NO?" x={540} y={620} rot={-8} tam={110} color={MAGENTA} />
       {abs < s(0.8) && <AbsoluteFill style={{ background: "#000", opacity: 1 - abs / s(0.8) }} />}
     </AbsoluteFill>
   );
 };
 
-const Guerra: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="2-guerra" escala={[1.15, 1.02]} />
-    <Chip en={M.sesenta - 0.1} hasta={M.armas - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={56}>📍 AÑOS 60 · HACE UNOS 60 AÑOS</Chip>
-    <Chip en={M.armas - 0.3} hasta={M.fría - 0.3} x={540} y={330} tam={56}>ESTADOS UNIDOS ⚔ UNIÓN SOVIÉTICA</Chip>
-    <Texto en={M.fría - 0.05} top={420} tam={130}>
-      GUERRA
-      <br />
-      <Caja>FRÍA</Caja>
-    </Texto>
-    <Fundido />
-  </AbsoluteFill>
-);
+const Guerra: React.FC = () => {
+  const at = useAt();
+  return (
+    <AbsoluteFill>
+      <Dibujo zoom={[1.0, 1.08]} oy={1000}>
+        <DosMundos grieta={at(M.espiaban, 1.2)} />
+        <Persona x={330} y={1560} k={1.1} espejo sombrero="fedora" brazo="oido" silueta="#05070c" />
+        <Persona x={750} y={1560} k={1.1} sombrero="fedora" brazo="oido" silueta="#05070c" />
+      </Dibujo>
+      <Chip en={M.sesenta - 0.1} hasta={M.armas - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={56}>📍 AÑOS 60</Chip>
+      <Chip en={M.armas - 0.3} hasta={M.fría - 0.3} x={270} y={450} fondo="#1b3354" tam={52}>ESTADOS UNIDOS</Chip>
+      <Chip en={M.armas - 0.1} hasta={M.fría - 0.3} x={810} y={450} fondo="#7a1a1f" tam={52}>UNIÓN SOVIÉTICA</Chip>
+      <Texto en={M.fría - 0.05} top={420} tam={130}>
+        GUERRA
+        <br />
+        <Caja>FRÍA</Caja>
+      </Texto>
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
-const Cia: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="3-espias" escala={[1.02, 1.18]} origen="50% 55%" />
-    <Chip en={M.grupo - 0.1} hasta={M.problema9 - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={56}>CIA = LOS ESPÍAS DE EE.UU.</Chip>
-    <Chip en={M.escuchar - 0.1} hasta={M.problema9 - 0.3} x={540} y={450} tam={52}>🎧 OBJETIVO: ESCUCHAR A LOS SOVIÉTICOS</Chip>
-    <Sello en={M.atención} texto="DEMASIADO VISIBLE" x={540} y={460} rot={-6} tam={84} color={NARANJA} />
-    <Fundido />
-  </AbsoluteFill>
-);
+const Cia: React.FC = () => {
+  const at = useAt();
+  const llama = at(M.atención - 0.3, 0.5);
+  return (
+    <AbsoluteFill>
+      <Dibujo zoom={[1.0, 1.1]} oy={1000}>
+        <Oficina />
+        <Persona x={250} y={1500} k={1.05} espejo sombrero="fedora" saco="#2f333a" />
+        <Persona x={830} y={1500} k={1.05} sombrero="nada" saco="#3a3d44" brazo="cabeza" />
+        {llama > 0 && (
+          <g opacity={llama}>
+            <Persona x={540} y={1560} k={1.1} sombrero="fedora" saco="#4a4d55" auriculares />
+            <rect x={500} y={1080} width={80} height={60} rx={10} fill="#888" />
+            <circle cx={540} cy={1020} r={160} fill="url(#brilloMagenta)" opacity={0.5} />
+          </g>
+        )}
+      </Dibujo>
+      <Chip en={M.grupo - 0.1} hasta={M.problema9 - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={56}>CIA = LOS ESPÍAS DE EE.UU.</Chip>
+      <Chip en={M.escuchar - 0.1} hasta={M.problema9 - 0.3} x={540} y={450} tam={52}>🎧 QUERÍAN ESCUCHAR A LOS SOVIÉTICOS</Chip>
+      <Sello en={M.atención} texto="¡SE NOTA DEMASIADO!" x={540} y={460} rot={-6} tam={80} color={NARANJA} />
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
-const Idea: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="4-idea" escala={[1.04, 1.2]} />
-    <Texto en={M.gato11 - 0.6} hasta={M.acoustic - 0.3} top={400} tam={112}>
-      ¿QUIÉN SE FIJA
-      <br />
-      EN UN <Caja>GATO</Caja>?
-    </Texto>
-    <Sello en={M.acoustic - 0.1} texto="PROYECTO SECRETO" x={540} y={380} rot={-5} tam={70} />
-    <Texto en={M.acoustic} top={470} tam={140}>
-      <span style={{ color: ORO }}>ACOUSTIC</span>
-      <br />
-      <span style={{ color: ORO }}>KITTY</span>
-    </Texto>
-    <Chip en={M.acoustic + 0.9} x={540} y={830} tam={50}>1964 → 1967</Chip>
-    <Chip en={M.escucha - 0.6} x={540} y={940} fondo={MAGENTA} tam={56}>= GATITO QUE ESCUCHA</Chip>
-    <Fundido />
-  </AbsoluteFill>
-);
+const Idea: React.FC = () => {
+  const at = useAt();
+  const fase = useFase(0.2);
+  const t = useAbs() / FPS;
+  const mira = at(M.gato11 - 0.3, 0.6);
+  return (
+    <AbsoluteFill>
+      <Dibujo zoom={[1.0, 1.1]} oy={1200}>
+        <rect x={0} y={0} width={1080} height={1920} fill="#2a3350" />
+        <Embajada y={1300} k={0.95} />
+        <rect x={0} y={1300} width={1080} height={620} fill="#3a3a3e" />
+        <Persona x={370} y={1520} k={1.0} espejo sombrero="fedora" saco="#4a3f3a" />
+        <Persona x={720} y={1520} k={1.0} sombrero="fedora" saco="#2f3640" />
+        <Gato x={interpolate(t, [ESC.idea.inicio, M.nadie + 1], [-150, 520], clamp)} y={1540} k={0.8} fase={t < M.nadie + 1 ? fase : 0} pose={t < M.nadie + 1 ? "camina" : "sentado"} />
+        {mira > 0 && <circle cx={540} cy={1370} r={200 * (2 - mira)} fill="none" stroke={MAGENTA} strokeWidth={10} opacity={mira * (t < M.acoustic - 0.4 ? 1 : 0)} />}
+      </Dibujo>
+      <Texto en={M.gato11 - 0.6} hasta={M.nadie - 0.3} top={400} tam={112}>
+        ¿QUIÉN SE FIJA
+        <br />
+        EN UN <Caja>GATO</Caja>?
+      </Texto>
+      <Chip en={M.nadie - 0.1} hasta={M.acoustic - 0.3} x={540} y={430} tam={54}>👀 NADIE SOSPECHA</Chip>
+      <Sello en={M.acoustic - 0.1} texto="PROYECTO SECRETO" x={540} y={380} rot={-5} tam={70} />
+      <Texto en={M.acoustic} top={470} tam={140}>
+        <span style={{ color: ORO }}>ACOUSTIC</span>
+        <br />
+        <span style={{ color: ORO }}>KITTY</span>
+      </Texto>
+      <Chip en={M.acoustic + 0.9} x={540} y={830} tam={50}>1964 → 1967</Chip>
+      <Chip en={M.escucha - 0.6} x={540} y={940} fondo={MAGENTA} tam={56}>= GATITO QUE ESCUCHA</Chip>
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
-const Paso1: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="5-operacion" escala={[1.02, 1.22]} origen={`${(OREJA_OPERACION.x / 1080) * 100}% ${(OREJA_OPERACION.y / 1920) * 100}%`} />
-    <BarraPasos n={1} />
-    <Texto en={ESC.paso1.inicio + 0.3} hasta={M.veterinario - 0.2} top={460} tam={120}>
-      LA <Caja>OPERACIÓN</Caja>
-    </Texto>
-    <Chip en={M.anestesia - 0.1} hasta={M.micrófono16 - 0.3} x={540} y={450} tam={50}>😴 ANESTESIA = DORMIR SIN DOLOR</Chip>
-    <Chip en={M.micrófono16 - 0.1} x={540} y={450} fondo={ORO} color="#111" tam={56}>🎤 MICRÓFONO EN LA OREJA</Chip>
-    <Anillo en={M.oreja16 - 0.05} x={OREJA_OPERACION.x} y={OREJA_OPERACION.y} r={60} />
-    <Fundido />
-  </AbsoluteFill>
-);
+const Paso1: React.FC = () => {
+  const at = useAt();
+  const t = useAbs() / FPS;
+  const pinza = at(M.micrófono16 - 0.2, 1.0);
+  return (
+    <AbsoluteFill>
+      <Dibujo pasos={[[ESC.paso1.inicio, 1.0, 540, 1000], [M.micrófono16, 1.0, 540, 1000], [M.oreja16 + 0.3, 1.6, 640, 1180]]}>
+        <rect x={0} y={0} width={1080} height={1920} fill="#1d2a2e" />
+        <rect x={0} y={0} width={1080} height={1920} fill="#e4f4f0" opacity={0.06} />
+        <ellipse cx={540} cy={560} rx={240} ry={60} fill="#cfd8dc" />
+        <polygon points="330,580 750,580 950,1400 130,1400" fill="url(#lampara)" opacity={0.9} />
+        <rect x={180} y={1330} width={720} height={40} rx={10} fill="#aab4bb" />
+        <rect x={520} y={1370} width={40} height={420} fill="#5b646b" />
+        <Gato x={560} y={1330} k={1.0} pose="dormido" />
+        <text x={760} y={1150} fontFamily="'Reel Anton'" fontSize={70} fill="white" opacity={t > M.anestesia ? 0.8 : 0}>z z z</text>
+        <Persona x={interpolate(pinza, [0, 1], [880, 840])} y={1560} k={1.05} sombrero="gorro" saco="#cfe3e8" corbata="#cfe3e8" barbijo brazo={t > M.micrófono16 - 0.2 ? "pinza" : "abajo"} />
+        {pinza > 0 && <circle cx={interpolate(pinza, [0, 1], [720, 680])} cy={interpolate(pinza, [0, 1], [1290, 1250])} r={9} fill="#c9ced6" stroke="#333" strokeWidth={3} />}
+      </Dibujo>
+      <BarraPasos n={1} />
+      <Texto en={ESC.paso1.inicio + 0.3} hasta={M.veterinario - 0.2} top={460} tam={120}>
+        LA <Caja>OPERACIÓN</Caja>
+      </Texto>
+      <Chip en={M.anestesia - 0.1} hasta={M.micrófono16 - 0.3} x={540} y={450} tam={50}>😴 ANESTESIA = DORMIR SIN DOLOR</Chip>
+      <Chip en={M.micrófono16 - 0.1} x={540} y={450} fondo={ORO} color="#111" tam={56}>🎤 MICRÓFONO EN LA OREJA</Chip>
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
-const Paso2: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="6-antena" escala={[1.04, 1.1]} />
-    <BarraPasos n={2} />
-    <Texto en={ESC.paso2.inicio + 0.3} hasta={M.cabeza - 0.2} top={460} tam={120}>
-      EL <Caja>TRANSMISOR</Caja>
-    </Texto>
-    <Chip en={M.cabeza - 0.1} hasta={M.cable - 0.3} x={540} y={450} fondo={ORO} color="#111" tam={54}>📻 RADIO CHIQUITA ≈ 2 CM</Chip>
-    <Chip en={M.cable - 0.1} hasta={M.antena - 0.3} x={540} y={450} tam={52}>〰 CABLE ESCONDIDO EN EL PELO</Chip>
-    <Cable en={M.cable} d={CABLE_ANTENA} dur={2.2} />
-    <Sello en={M.antena} texto="COLA = ANTENA" x={540} y={500} rot={-6} tam={96} color={ORO} />
-    <Fundido />
-  </AbsoluteFill>
-);
+const Paso2: React.FC = () => {
+  const at = useAt();
+  const f = useCurrentFrame();
+  const t = useAbs() / FPS;
+  return (
+    <AbsoluteFill>
+      <Dibujo zoom={[1.0, 1.06]} oy={1100}>
+        <rect x={0} y={0} width={1080} height={1920} fill="#0f1a1c" />
+        {[0, 1].map((i) => (
+          <g key={i} transform={`translate(${140 + i * 560}, 520)`}>
+            <rect x={0} y={0} width={240} height={170} rx={14} fill="#26302f" />
+            <rect x={20} y={20} width={200} height={120} fill="#0b2a1a" />
+            <path d={Array.from({ length: 41 }, (_, j) => `${j ? "L" : "M"} ${20 + j * 5} ${80 + Math.sin(j / 3 + f / 4 + i) * (t > M.cabeza ? 40 : 6)}`).join(" ")} stroke="#5dff9a" strokeWidth={3} fill="none" />
+          </g>
+        ))}
+        <rect x={0} y={1380} width={1080} height={40} fill="#3a4446" />
+        <rect x={0} y={1420} width={1080} height={500} fill="#0a1112" />
+        <Gato x={560} y={1380} k={1.45} pose="camina" congelado cable={at(M.cable, 2.2)} venda={t > M.cabeza - 0.2} cola={-0.1} />
+        <Ondas x={560 + 110 * 1.45} y={1380 - 250 * 1.45} fuerza={t > M.radio - 0.3 ? 1 : 0} />
+      </Dibujo>
+      <BarraPasos n={2} />
+      <Texto en={ESC.paso2.inicio + 0.3} hasta={M.cabeza - 0.2} top={460} tam={120}>
+        EL <Caja>TRANSMISOR</Caja>
+      </Texto>
+      <Chip en={M.cabeza - 0.1} hasta={M.cable - 0.3} x={540} y={450} fondo={ORO} color="#111" tam={54}>📻 RADIO CHIQUITA ≈ 2 CM</Chip>
+      <Chip en={M.cable - 0.1} hasta={M.antena - 0.3} x={540} y={450} tam={52}>〰 CABLE ESCONDIDO EN EL PELO</Chip>
+      <Sello en={M.antena} texto="COLA = ANTENA" x={540} y={500} rot={-6} tam={96} color={ORO} />
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
-const Paso3: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="7-entrenar" escala={[1.02, 1.15]} />
-    <BarraPasos n={3} />
-    <Texto en={ESC.paso3.inicio + 0.3} hasta={M.problema22 - 0.2} top={460} tam={120}>
-      <Caja>ENTRENARLO</Caja>
-    </Texto>
-    <Chip en={M.perro - 0.1} hasta={M.aburría - 0.3} x={540} y={450} fondo={VERDE} color="#06210f" tam={54}>🐕 PERRO: HACE CASO</Chip>
-    <Chip en={M.quiere - 0.4} hasta={M.aburría - 0.3} x={540} y={570} fondo={SANGRE} tam={54}>🐈 GATO: HACE LO QUE QUIERE</Chip>
-    <Chip en={M.aburría - 0.1} x={540} y={450} tam={52}>🥱 SE ABURRE → SE VA</Chip>
-    <Chip en={M.hambre24 - 0.1} x={540} y={570} tam={52}>🍗 TIENE HAMBRE → SE VA</Chip>
-    <Fundido />
-  </AbsoluteFill>
-);
+const Paso3: React.FC = () => {
+  const fase = useFase(0.4);
+  const t = useAbs() / FPS;
+  const vx = interpolate(t, [M.quiere - 0.6, ESC.plata.inicio], [560, 1000], clamp);
+  const sigue = t > M.quiere - 0.6;
+  return (
+    <AbsoluteFill>
+      <Dibujo zoom={[1.0, 1.05]} oy={1200}>
+        <rect x={0} y={0} width={1080} height={1920} fill="#8fc3e6" />
+        <Arbol x={160} y={1230} k={1.2} />
+        <Arbol x={920} y={1200} k={1.0} color="#2a4d2f" />
+        <rect x={0} y={1200} width={1080} height={720} fill="#4c8a3c" />
+        <Persona x={260} y={1560} k={1.05} espejo={false} sombrero="fedora" auriculares brazo="señala" />
+        <Persona x={120} y={1600} k={0.95} sombrero="nada" auriculares brazo="cabeza" />
+        <Gato x={vx} y={1620} k={0.85} fase={sigue ? fase : 0} pose={sigue ? "camina" : "sentado"} cola={sigue ? 0.3 : 0} />
+        <Mariposa x={vx + 260 + Math.sin(t * 3) * 40} y={1300 + Math.cos(t * 2.3) * 60} k={1.2} />
+        {t > M.hambre24 - 0.2 && <g transform="translate(900, 1700)"><ellipse cx={0} cy={0} rx={70} ry={20} fill="#c94b3b" /><ellipse cx={0} cy={-10} rx={50} ry={14} fill="#a36a3a" /></g>}
+      </Dibujo>
+      <BarraPasos n={3} />
+      <Texto en={ESC.paso3.inicio + 0.3} hasta={M.problema22 - 0.2} top={460} tam={120}>
+        <Caja>ENTRENARLO</Caja>
+      </Texto>
+      <Chip en={M.perro - 0.1} hasta={M.aburría - 0.3} x={540} y={450} fondo={VERDE} color="#06210f" tam={54}>🐕 PERRO: HACE CASO</Chip>
+      <Chip en={M.quiere - 0.4} hasta={M.aburría - 0.3} x={540} y={570} fondo={SANGRE} tam={54}>🐈 GATO: HACE LO QUE QUIERE</Chip>
+      <Chip en={M.aburría - 0.1} x={540} y={450} tam={52}>🥱 SE ABURRE → SE VA</Chip>
+      <Chip en={M.hambre24 - 0.1} x={540} y={570} tam={52}>🍗 TIENE HAMBRE → SE VA</Chip>
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
+
+/** Billetes que caen. */
+const Billetes: React.FC<{ desde: number }> = ({ desde }) => {
+  const abs = useAbs();
+  const t = abs / FPS - desde;
+  if (t < 0) return null;
+  return (
+    <g>
+      {Array.from({ length: 26 }, (_, i) => {
+        const x = random(`bx${i}`) * 1080;
+        const y = -200 + (t * (260 + random(`bv${i}`) * 200) + random(`by${i}`) * 400) % 2200;
+        const r = Math.sin(t * 2 + i) * 40;
+        return (
+          <g key={i} transform={`translate(${x}, ${y}) rotate(${r})`}>
+            <rect x={-70} y={-32} width={140} height={64} rx={6} fill="#7fb37a" stroke="#3f6b3c" strokeWidth={4} />
+            <circle cx={0} cy={0} r={20} fill="#3f6b3c" opacity={0.6} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
 
 const Plata: React.FC = () => (
   <AbsoluteFill>
-    <Foto src="8-laboratorio" escala={[1.02, 1.16]} />
-    <Chip en={M.operaron - 0.1} hasta={M.años - 0.3} x={540} y={330} tam={50}>✂ OTRA OPERACIÓN (SEGÚN UN EXAGENTE)</Chip>
+    <Dibujo zoom={[1.0, 1.08]} oy={1100}>
+      <Oficina cintas={false} />
+      <Persona x={250} y={1560} k={1.05} espejo sombrero="nada" saco="#3a3d44" brazo="cabeza" />
+      <g transform="translate(700, 1150)"><Gato x={0} y={0} k={0.6} pose="dormido" /></g>
+      <Billetes desde={M.plata - 0.3} />
+    </Dibujo>
+    <Chip en={M.operaron - 0.1} hasta={M.años - 0.3} x={540} y={330} tam={48}>✂ OTRA OPERACIÓN (SEGÚN UN EXAGENTE)</Chip>
     <Chip en={M.años - 0.1} x={540} y={330} fondo={ORO} color="#111" tam={60}>1964 → 1967</Chip>
     <Texto en={M.plata - 0.1} top={460} tam={120}>
       <span style={{ color: ORO }}>≈ 20 MILLONES</span>
@@ -257,32 +379,58 @@ const Plata: React.FC = () => (
   </AbsoluteFill>
 );
 
-const Mision: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="9-camioneta" escala={[1.18, 1.02]} />
-    <Texto en={ESC.mision.inicio + 0.2} hasta={M.parque - 0.3} top={420} tam={118}>
-      LA PRIMERA
-      <br />
-      <Caja>MISIÓN</Caja>
-    </Texto>
-    <Chip en={M.parque - 0.1} hasta={M.camioneta - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={54}>📍 WASHINGTON</Chip>
-    <Chip en={M.embajada - 0.1} hasta={M.camioneta - 0.3} x={540} y={450} tam={48}>CERCA DE LA EMBAJADA SOVIÉTICA</Chip>
-    <Chip en={M.banco - 0.1} hasta={M.camioneta - 0.3} x={540} y={560} fondo={MAGENTA} tam={48}>🎯 2 HOMBRES EN UN BANCO</Chip>
-    <Sello en={M.soltaron} texto="¡SUÉLTENLO!" x={540} y={460} rot={-6} tam={100} color={ORO} />
-    <Fundido />
-  </AbsoluteFill>
-);
+const Mision: React.FC = () => {
+  const at = useAt();
+  const fase = useFase(0.35);
+  const t = useAbs() / FPS;
+  const sale = t > M.soltaron;
+  return (
+    <AbsoluteFill>
+      <Dibujo pasos={[[ESC.mision.inicio, 1.0, 540, 1100], [M.camioneta - 0.2, 1.0, 540, 1100], [M.soltaron + 0.4, 1.35, 380, 1450]]}>
+        <rect x={0} y={0} width={1080} height={1920} fill="#3b3150" />
+        <rect x={0} y={700} width={1080} height={600} fill="#5a4060" opacity={0.6} />
+        <Embajada x={760} y={1180} k={0.55} tono="#8f8478" />
+        <Arbol x={120} y={1260} k={1.0} color="#1c2e22" />
+        <Arbol x={960} y={1280} k={0.9} color="#1c2e22" />
+        <rect x={0} y={1260} width={1080} height={300} fill="#2c4a2c" />
+        <Banco x={760} y={1400} k={0.8} />
+        <Persona x={700} y={1420} k={0.62} sentado espejo sombrero="fedora" saco="#4a4038" brazo="señala" />
+        <Persona x={840} y={1420} k={0.62} sentado sombrero="fedora" saco="#2c3a4a" />
+        <rect x={0} y={1560} width={1080} height={360} fill="#22252b" />
+        <Camioneta x={330} y={1760} k={1.0} puerta={at(M.camioneta, 0.8)} />
+        {sale && <Gato x={interpolate(t, [M.soltaron, ESC.taxi.inicio], [380, 700], clamp)} y={1790} k={0.55} fase={fase} />}
+      </Dibujo>
+      <Texto en={ESC.mision.inicio + 0.2} hasta={M.parque - 0.3} top={420} tam={118}>
+        LA PRIMERA
+        <br />
+        <Caja>MISIÓN</Caja>
+      </Texto>
+      <Chip en={M.parque - 0.1} hasta={M.camioneta - 0.3} x={540} y={330} fondo={ORO} color="#111" tam={54}>📍 WASHINGTON</Chip>
+      <Chip en={M.embajada - 0.1} hasta={M.camioneta - 0.3} x={540} y={450} tam={48}>CERCA DE LA EMBAJADA SOVIÉTICA</Chip>
+      <Chip en={M.banco - 0.1} hasta={M.camioneta - 0.3} x={540} y={560} fondo={MAGENTA} tam={48}>🎯 2 HOMBRES EN UN BANCO</Chip>
+      <Sello en={M.soltaron} texto="¡SUÉLTENLO!" x={540} y={460} rot={-6} tam={100} color={ORO} />
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
 const Taxi: React.FC = () => {
   const abs = useAbs();
   const at = useAt();
-  const faros = interpolate(abs, [s(M.taxi - 0.5), s(M.taxi), s(M.taxi + 0.25)], [0, 1, 0], clamp);
-  const negro = at(M.taxi + 0.2, 0.3);
+  const t = abs / FPS;
+  const fase = useFase(0.4);
+  const llega = interpolate(t, [ESC.taxi.inicio, M.taxi], [0.25, 1.25], { ...clamp, easing: Easing.in(Easing.cubic) });
+  const negro = at(M.taxi + 0.15, 0.25);
+  const congela = t > M.taxi - 0.9;
   return (
     <AbsoluteFill>
-      <Foto src="10-taxi" escala={[1.0, 1.35]} origen="50% 60%" />
-      <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 70%, #fff8d0, rgba(255,248,208,0) 70%)", opacity: faros }} />
-      <AbsoluteFill style={{ background: "#000", opacity: 0.88 * negro }} />
+      <Dibujo zoom={[1.0, 1.0]}>
+        <CalleNoche luces={0.6} />
+        <TaxiFrente x={540} y={1240 + llega * 360} k={llega} faros={1} />
+        <Gato x={congela ? 600 : interpolate(t, [ESC.taxi.inicio, M.taxi - 0.9], [260, 600], clamp)} y={1500} k={0.9} fase={congela ? 0 : fase} congelado={congela} brillo={congela ? 1 : 0} />
+      </Dibujo>
+      <AbsoluteFill style={{ background: "#fffbe6", opacity: interpolate(abs, [s(M.taxi - 0.3), s(M.taxi), s(M.taxi + 0.2)], [0, 0.9, 0], clamp) }} />
+      <AbsoluteFill style={{ background: "#000", opacity: 0.96 * negro }} />
       <Texto en={M.fin - 0.05} top={700} tam={120}>
         FIN DE
         <br />
@@ -295,7 +443,16 @@ const Taxi: React.FC = () => {
 
 const Dudas: React.FC = () => (
   <AbsoluteFill>
-    <Foto src="11-marchetti" escala={[1.02, 1.15]} />
+    <Dibujo zoom={[1.0, 1.1]} oy={1100}>
+      <Estudio />
+      <rect x={300} y={1000} width={480} height={420} rx={60} fill="#5a2a1a" />
+      <Persona x={560} y={1500} k={1.15} sentado sombrero="nada" pelo="#9a9a9a" lentes saco="#4a4a50" brazo="cabeza" />
+      <rect x={220} y={1440} width={600} height={80} rx={30} fill="#5a2a1a" />
+      <g transform="translate(250, 1300)">
+        <rect x={-6} y={0} width={12} height={240} fill="#222" />
+        <rect x={-30} y={-80} width={60} height={90} rx={30} fill="#888" stroke="#333" strokeWidth={6} />
+      </g>
+    </Dibujo>
     <Ficha en={M.marchetti - 0.1} lineas={["DECLARACIÓN", "VICTOR MARCHETTI", "EXAGENTE DE LA CIA:", "\"LO ATROPELLÓ", "UN TAXI\""]} x={170} y={340} ancho={740} rot={-2} tam={50} />
     <Sello en={M.no36} texto="DUDOSO" x={560} y={760} rot={-10} tam={110} color={NARANJA} />
     <Fundido entrada={14} />
@@ -305,9 +462,14 @@ const Dudas: React.FC = () => (
 const Otra: React.FC = () => {
   const at = useAt();
   const tacha = at(M.feliz, 0.5);
+  const t = useAbs() / FPS;
   return (
     <AbsoluteFill>
-      <Foto src="12-feliz" escala={[1.02, 1.14]} />
+      <Dibujo zoom={[1.0, 1.12]} ox={540} oy={1060}>
+        <VentanaSol />
+        <Gato x={480} y={1090} k={1.05} pose="dormido" />
+        {t > M.feliz && <text x={700} y={900} fontFamily="'Reel Anton'" fontSize={80} fill="#5a3a24" opacity={0.7}>z z</text>}
+      </Dibujo>
       <Chip en={M.exjefe - 0.1} x={540} y={330} tam={50} fondo="rgba(10,12,18,.85)">
         <span style={{ position: "relative" }}>
           VERSIÓN 1: EL TAXI ⚠
@@ -345,7 +507,9 @@ const Censura: React.FC<{ en: number }> = ({ en }) => {
 
 const Papel: React.FC = () => (
   <AbsoluteFill>
-    <Foto src="13-papel" escala={[1.04, 1.2]} />
+    <Dibujo zoom={[1.0, 1.08]}>
+      <Escritorio />
+    </Dibujo>
     <Sello en={M.papel - 0.1} hasta={M.entrenar - 0.3} texto="TOP SECRET · 1967" x={540} y={420} rot={-7} tam={86} color={SANGRE} />
     <Chip en={M.después - 0.2} hasta={M.entrenar - 0.3} x={540} y={560} tam={48}>SE CONOCIÓ EN 2001</Chip>
     <Censura en={M.papel} />
@@ -355,21 +519,45 @@ const Papel: React.FC = () => (
   </AbsoluteFill>
 );
 
-const Final: React.FC = () => (
-  <AbsoluteFill>
-    <Foto src="14-mirada" escala={[1.0, 1.45]} origen="50% 40%" />
-    <Texto en={M.tranquilo - 0.05} hasta={M.probablemente - 0.2} top={420} tam={118}>
-      NO TE ESTÁ
-      <br />
-      <Caja>ESPIANDO</Caja>
-    </Texto>
-    <Texto en={M.probablemente + 0.1} hasta={lt.finVoz + 0.3} top={420} tam={130}>
-      <Caja>¿O SÍ?</Caja>
-    </Texto>
-    <Anillo en={M.probablemente + 0.3} hasta={lt.finVoz + 0.4} x={OREJA_FINAL.x} y={OREJA_FINAL.y} r={60} />
-    <Fundido />
-  </AbsoluteFill>
-);
+const Final: React.FC = () => {
+  const at = useAt();
+  const t = useAbs() / FPS;
+  const fase = useFase(0.35);
+  const cara = t > M.próxima - 0.3;
+  const pupila = at(M.fijo - 0.2, 0.8);
+  const oreja = interpolate(t, [M.probablemente + 0.2, M.probablemente + 0.35, M.probablemente + 0.5, M.probablemente + 0.65], [0, 1, 0, 1], clamp);
+  return (
+    <AbsoluteFill>
+      {!cara && (
+        <Dibujo zoom={[1.0, 1.1]} oy={1200}>
+          <CalleNoche />
+          <Gato x={interpolate(t, [ESC.final.inicio, M.próxima], [300, 640], clamp)} y={1240} k={1.25} fase={fase} cola={0.2} />
+        </Dibujo>
+      )}
+      {cara && (
+        <Dibujo zoom={[1.0, 1.25]} oy={850}>
+          <rect x={0} y={0} width={1080} height={1920} fill="#0b111d" />
+          <CaraGato cx={540} cy={900} k={1.0} pupila={0.25 + 0.7 * pupila} parpadeo={Math.abs(t - (M.tranquilo + 0.8)) < 0.1 ? 1 : 0} oreja={oreja} brillo={at(M.probablemente, 0.4)} />
+        </Dibujo>
+      )}
+      <Texto en={M.ungato - 0.5} hasta={M.próxima - 0.3} top={420} tam={118}>
+        SOLO UN
+        <br />
+        <Caja>GATO</Caja>
+      </Texto>
+      <Texto en={M.tranquilo - 0.05} hasta={M.probablemente - 0.2} top={360} tam={110}>
+        NO TE ESTÁ
+        <br />
+        <Caja>ESPIANDO</Caja>
+      </Texto>
+      <Texto en={M.probablemente + 0.1} hasta={lt.finVoz + 0.3} top={360} tam={130}>
+        <Caja>¿O SÍ?</Caja>
+      </Texto>
+      <Anillo en={M.probablemente + 0.3} hasta={lt.finVoz + 0.4} x={850} y={575} r={80} />
+      <Fundido />
+    </AbsoluteFill>
+  );
+};
 
 // ---------------------------------------------------------------- subtítulos
 type Palabra = { texto: string; inicio: number; fin: number; finFrase?: boolean };
@@ -495,7 +683,7 @@ const Etiqueta: React.FC = () => {
       </div>
       {t < lt.finVoz + 0.3 && t > 1 && (
         <div style={{ position: "absolute", right: 30, top: 1220, fontFamily: TITULO, fontSize: 28, letterSpacing: 1.5, color: "white", background: "rgba(0,0,0,.6)", borderRadius: 999, padding: "4px 16px 2px", border: "2px solid rgba(255,255,255,.35)" }}>
-          🎨 IMAGEN RECREADA
+          ✏ DIBUJO RECREADO
         </div>
       )}
     </>
@@ -560,7 +748,13 @@ export const Portada: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <style>{fuentesCss}</style>
-      <Img src={staticFile("imagenes/portada.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 60%" }} />
+      <Lienzo>
+        <rect x={0} y={0} width={1080} height={1920} fill="#0b111d" />
+        <CaraGato cx={540} cy={1180} k={1.05} pupila={0.85} brillo={0.6} />
+        <g transform="translate(805, 880)">
+          <circle r={70} fill="none" stroke={MAGENTA} strokeWidth={12} />
+        </g>
+      </Lienzo>
       <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 900, background: "linear-gradient(180deg, rgba(0,0,0,.8), rgba(0,0,0,0))" }} />
       <div style={{ position: "absolute", left: 0, bottom: 0, width: 1080, height: 500, background: "linear-gradient(0deg, rgba(0,0,0,.75), rgba(0,0,0,0))" }} />
       <div style={{ position: "absolute", left: 0, top: 60, width: 1080, display: "flex", justifyContent: "center" }}>

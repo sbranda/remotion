@@ -34,12 +34,12 @@ LOCUCIONES = [(k, en_pantalla(v)) for k, v in _TTS.items()]
 L = lambda a, b: [f"l{i}" for i in range(a, b + 1)]
 # escena, locuciones, silencio antes de la primera voz
 ESCENAS = [
-    ("gancho", L(1, 3), 1.0), ("guerra", L(4, 6), 0.7), ("cia", L(7, 9), 0.7), ("idea", L(10, 13), 0.7), ("paso1", L(14, 16), 0.8),
-    ("paso2", L(17, 20), 0.8), ("paso3", L(21, 24), 0.8), ("plata", L(25, 27), 0.8), ("mision", L(28, 30), 0.8), ("taxi", L(31, 33), 0.6),
-    ("dudas", L(34, 36), 1.4), ("otra", L(37, 39), 0.8), ("papel", L(40, 43), 0.8), ("final", L(44, 46), 0.9),
+    ("gancho", L(1, 4), 1.0), ("guerra", L(5, 7), 0.7), ("cia", L(8, 10), 0.7), ("idea", L(11, 14), 0.7), ("paso1", L(15, 17), 0.8),
+    ("paso2", L(18, 21), 0.8), ("paso3", L(22, 25), 0.8), ("plata", L(26, 28), 0.8), ("mision", L(29, 31), 0.8), ("taxi", L(32, 34), 0.6),
+    ("dudas", L(35, 37), 1.4), ("otra", L(38, 40), 0.8), ("papel", L(41, 44), 0.8), ("final", L(45, 48), 0.9),
 ]
 PAUSA = 0.85
-PAUSAS_LARGAS = {"l3": 0.2, "l11": 0.3, "l20": 0.3, "l32": 0.5, "l33": 0.6, "l45": 0.4, "l46": 0.9}  # silencio extra antes de esta locución
+PAUSAS_LARGAS = {"l3": 0.2, "l4": 0.4, "l46": 0.5, "l12": 0.3, "l21": 0.3, "l33": 0.5, "l34": 0.6, "l47": 0.4, "l48": 0.9}  # silencio extra antes de esta locución
 EXTRA = {"gancho": 0.5, "idea": 1.0, "paso2": 0.6, "paso3": 0.5, "plata": 0.6, "taxi": 0.6, "dudas": 0.6, "otra": 0.8, "papel": 0.8}
 COLA_FINAL = 4.0
 SILABAS_ESPECIALES = {"cia": 3, "acoustic": 3, "kitty": 2, "marchetti": 3, "washington": 3}
@@ -127,24 +127,24 @@ def marca(texto, voz, n=1):
 
 # momentos clave (nombre -> (palabra, locución, n-ésima))
 CLAVES = {
-    "gato": ("gato", "l1"), "común": ("común", "l2"), "micrófono": ("micrófono", "l3"), "cia3": ("cia", "l3"),
-    "sesenta": ("sesenta", "l4"), "armas": ("armas", "l5"), "espiaban": ("espiaban", "l6"), "fría": ("fría", "l6"),
-    "grupo": ("grupo", "l7"), "escuchar": ("escuchar", "l8"), "problema9": ("problema", "l9"), "atención": ("atención", "l9"),
-    "rarísima": ("rarísima", "l10"), "gato11": ("gato", "l11"), "nadie": ("nadie", "l12"), "acoustic": ("acoustic", "l13"), "escucha": ("escucha", "l13"),
-    "paso1": ("paso", "l14"), "veterinario": ("veterinario", "l15"), "anestesia": ("anestesia", "l15"), "micrófono16": ("micrófono", "l16"), "oreja16": ("oreja", "l16"),
-    "paso2": ("paso", "l17"), "cabeza": ("cabeza", "l18"), "radio": ("radio", "l18"), "cable": ("cable", "l19"), "cola19": ("cola", "l19"), "antena": ("antena", "l20"),
-    "paso3": ("paso", "l21"), "problema22": ("problema", "l22"), "perro": ("perro", "l23"), "quiere": ("quiere", "l23"), "aburría": ("aburría", "l24"), "hambre24": ("hambre", "l24"),
-    "operaron": ("operaron", "l25"), "hambre25": ("hambre", "l25"), "años": ("años", "l26"), "plata": ("plata", "l27"),
-    "misión": ("misión", "l28"), "parque": ("parque", "l29"), "embajada": ("embajada", "l29"), "banco": ("banco", "l29"), "camioneta": ("camioneta", "l30"), "soltaron": ("soltaron", "l30"),
-    "cruzó": ("cruzó", "l31"), "taxi": ("taxi", "l32"), "fin": ("fin", "l33"), "espía33": ("espía", "l33"),
-    "menos": ("menos", "l34"), "marchetti": ("marchetti", "l35"), "otros": ("otros", "l36"), "no36": ("no", "l36"),
-    "exjefe": ("exjefe", "l37"), "sacaron": ("sacaron", "l38"), "cosieron": ("cosieron", "l38"), "feliz": ("feliz", "l38"), "lastimado": ("lastimado", "l39"), "broma": ("broma", "l39"),
-    "seguro": ("seguro", "l40"), "papel": ("papel", "l40"), "después": ("después", "l40"), "entrenar": ("entrenar", "l41"), "cortas": ("cortas", "l41"),
-    "espiar": ("espiar", "l42"), "servía": ("servía", "l42"), "cerró": ("cerró", "l43"),
-    "próxima": ("próxima", "l44"), "fijo": ("fijo", "l44"), "tranquilo": ("tranquilo", "l45"), "espiando": ("espiando", "l45"), "probablemente": ("probablemente", "l46"),
+    "gato": ("gato", "l1"), "común": ("común", "l2"), "micrófono": ("micrófono", "l3"), "cia3": ("cia", "l3"), "segundos": ("segundos", "l4"), "dicen": ("dicen", "l4"),
+    "sesenta": ("sesenta", "l5"), "armas": ("armas", "l6"), "espiaban": ("espiaban", "l7"), "fría": ("fría", "l7"),
+    "grupo": ("grupo", "l8"), "escuchar": ("escuchar", "l9"), "problema9": ("problema", "l10"), "atención": ("atención", "l10"),
+    "rarísima": ("rarísima", "l11"), "gato11": ("gato", "l12"), "nadie": ("nadie", "l13"), "acoustic": ("acoustic", "l14"), "escucha": ("escucha", "l14"),
+    "paso1": ("paso", "l15"), "veterinario": ("veterinario", "l16"), "anestesia": ("anestesia", "l16"), "micrófono16": ("micrófono", "l17"), "oreja16": ("oreja", "l17"),
+    "paso2": ("paso", "l18"), "cabeza": ("cabeza", "l19"), "radio": ("radio", "l19"), "cable": ("cable", "l20"), "cola19": ("cola", "l20"), "antena": ("antena", "l21"),
+    "paso3": ("paso", "l22"), "problema22": ("problema", "l23"), "perro": ("perro", "l24"), "quiere": ("quiere", "l24"), "aburría": ("aburría", "l25"), "hambre24": ("hambre", "l25"),
+    "operaron": ("operaron", "l26"), "hambre25": ("hambre", "l26"), "años": ("años", "l27"), "plata": ("plata", "l28"),
+    "misión": ("misión", "l29"), "parque": ("parque", "l30"), "embajada": ("embajada", "l30"), "banco": ("banco", "l30"), "camioneta": ("camioneta", "l31"), "soltaron": ("soltaron", "l31"),
+    "cruzó": ("cruzó", "l32"), "taxi": ("taxi", "l33"), "fin": ("fin", "l34"), "espía33": ("espía", "l34"),
+    "menos": ("menos", "l35"), "marchetti": ("marchetti", "l36"), "otros": ("otros", "l37"), "no36": ("no", "l37"),
+    "exjefe": ("exjefe", "l38"), "sacaron": ("sacaron", "l39"), "cosieron": ("cosieron", "l39"), "feliz": ("feliz", "l39"), "lastimado": ("lastimado", "l40"), "broma": ("broma", "l40"),
+    "seguro": ("seguro", "l41"), "papel": ("papel", "l41"), "después": ("después", "l41"), "entrenar": ("entrenar", "l42"), "cortas": ("cortas", "l42"),
+    "espiar": ("espiar", "l43"), "servía": ("servía", "l43"), "cerró": ("cerró", "l44"),
+    "siempre": ("siempre", "l45"), "ungato": ("gato", "l45", 2), "próxima": ("próxima", "l46"), "fijo": ("fijo", "l46"), "tranquilo": ("tranquilo", "l47"), "espiando": ("espiando", "l47"), "probablemente": ("probablemente", "l48"),
 }
 M = {k: marca(*v) for k, v in CLAVES.items()}
-golpes = [M[k] for k in ("micrófono", "cia3", "fría", "atención", "gato11", "acoustic", "paso1", "oreja16", "paso2", "antena", "paso3", "quiere",
+golpes = [M[k] for k in ("micrófono", "cia3", "segundos", "ungato", "fría", "atención", "gato11", "acoustic", "paso1", "oreja16", "paso2", "antena", "paso3", "quiere",
                          "plata", "misión", "soltaron", "fin", "marchetti", "no36", "feliz", "broma", "papel", "servía", "cerró", "espiando")]
 
 lt = {

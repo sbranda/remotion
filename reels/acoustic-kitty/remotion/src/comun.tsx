@@ -151,6 +151,11 @@ export const Defs: React.FC = () => (
     <filter id="blurHumo"><feGaussianBlur stdDeviation="30" /></filter>
     
     <radialGradient id="brilloRojo"><stop offset="0" stopColor="#ff3048" stopOpacity="0.9" /><stop offset="1" stopColor="#ff3048" stopOpacity="0" /></radialGradient>
+    <filter id="blurFuerte"><feGaussianBlur stdDeviation="22" /></filter>
+    <radialGradient id="brilloMagenta"><stop offset="0" stopColor={MAGENTA} stopOpacity="0.85" /><stop offset="1" stopColor={MAGENTA} stopOpacity="0" /></radialGradient>
+    <radialGradient id="lampara" cx="50%" cy="0%" r="90%"><stop offset="0" stopColor="#ffe7a8" stopOpacity="0.75" /><stop offset="1" stopColor="#ffe7a8" stopOpacity="0" /></radialGradient>
+    <radialGradient id="farol"><stop offset="0" stopColor="#ffd98a" stopOpacity="0.8" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0" /></radialGradient>
+    <radialGradient id="faro"><stop offset="0" stopColor="#fffbe6" stopOpacity="1" /><stop offset="0.3" stopColor="#fff3b8" stopOpacity="0.7" /><stop offset="1" stopColor="#fff3b8" stopOpacity="0" /></radialGradient>
     <radialGradient id="brilloOro"><stop offset="0" stopColor={ORO} stopOpacity="0.9" /><stop offset="1" stopColor={ORO} stopOpacity="0" /></radialGradient>
     
   </defs>
