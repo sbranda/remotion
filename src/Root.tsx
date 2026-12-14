@@ -1,5 +1,6 @@
 import React from "react";
 import { DURACION_SUENOS, OlvidarSuenos } from "./suenos/OlvidarSuenos";
+import { DURACION_HIPO_REFLEJO, Hipo } from "./hipo/Hipo";
 import { DURACION_PLACEBO, PlaceboNocebo } from "./placebo/PlaceboNocebo";
 import { DURACION_BOSTEZOS, Bostezos } from "./bostezos/Bostezos";
 import { DURACION_OJO_SECO, OjoSeco } from "./ojoseco/OjoSeco";
@@ -269,5 +270,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PlaceboNocebo" component={PlaceboNocebo} durationInFrames={DURACION_PLACEBO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: por qué olvidamos los sueños, estilo noche, bilingüe */}
     <Composition id="OlvidarSuenos" component={OlvidarSuenos} durationInFrames={DURACION_SUENOS} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: el hipo (para qué sirve un reflejo "inútil"), estilo pizarrón, bilingüe */}
+    <Composition id="Hipo" component={Hipo} durationInFrames={DURACION_HIPO_REFLEJO} fps={30} width={1080} height={1920} />
   </>
 );

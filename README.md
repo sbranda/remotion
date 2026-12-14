@@ -1187,3 +1187,11 @@ Reel `OlvidarSuenos` (`src/suenos/OlvidarSuenos.tsx`), con todo el texto en espa
 ```bash
 npm run suenos   # → out/olvidar-suenos.mp4
 ```
+
+## El hipo: ¿para qué sirve un reflejo "inútil"? (90 s, Remotion, estilo pizarrón, bilingüe)
+
+Reel `Hipo` (`src/hipo/Hipo.tsx`), con todo el texto en español y su traducción al inglés debajo (en celeste): gancho "HIC! Tu cuerpo hace esto desde antes de nacer… ¿Y para qué sirve?", el mecanismo animado (el diafragma baja de golpe y la glotis se cierra: "hic"), el circuito del reflejo (estómago → nervio vago → tronco cerebral → nervio frénico → diafragma) y sus disparadores, "¿inútil?" (hipo fetal desde la semana 9, prematuros unos 15 min por día), tres hipótesis con dibujo propio (eco de la respiración por branquias del renacuajo, sacar el aire de la panza al mamar, entrenar al cerebro: ondas cerebrales tras cada hipo en recién nacidos, UCL 2019), los trucos caseros (poca evidencia; más de 48 h → consultar) y cierre "Quizás el hipo es un recuerdo de cuando eras renacuajo… y bebé" con pregunta para comentarios. Música original suave.
+
+```bash
+npm run hipo   # → out/hipo.mp4
+```

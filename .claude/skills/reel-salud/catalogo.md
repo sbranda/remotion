@@ -69,6 +69,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Bostezos contagiosos | Bostezos | 90 s | minimalista | M | bostezos |
 | Efecto placebo y nocebo (el poder de lo que esperás) | PlaceboNocebo | 90 s | revista | M | placebo |
 | Por qué olvidamos los sueños al despertar (bilingüe ES + EN) | OlvidarSuenos | 90 s | noche | — | suenos |
+| El hipo: ¿para qué sirve un reflejo "inútil"? (bilingüe ES/EN) | Hipo | 90 s | pizarrón | — | hipo |
 
 ## Otros videos (no de salud)
 
@@ -84,4 +85,4 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 
 ## Ideas sugeridas y todavía no hechas
 
-Microbiota intestinal · El hipo · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
+Microbiota intestinal · ADN · Cómo actúa una vacuna · El cerebro y sus zonas.
