@@ -1,0 +1,48 @@
+l1|Imaginate que un señor muy elegante te ofrece comprar la Torre Éifel.
+l2|Para desarmarla… y venderla como chatarra.
+l3|Suena a chiste, ¿no?
+l4|Bueno: un hombre la vendió de verdad. Y lo hizo dos veces.
+l5|Se llamaba Víctor Lústig.
+l6|Hablaba varios idiomas, se vestía como un millonario, y se hacía llamar "el Conde".
+l7|Pero era uno de los mejores estafadores de la historia.
+l8|Un estafador es alguien que te engaña para quedarse con tu plata.
+l9|Esto pasó hace cien años, en París.
+l10|La Torre Éifel se había construido para una feria, y no tenía que durar para siempre.
+l11|Además, estaba oxidada, y arreglarla costaba muchísima plata.
+l12|Un día, Lústig leyó eso en el diario… y se le ocurrió una idea.
+l13|Paso uno: disfrazarse.
+l14|Se hizo pasar por un jefe importante del gobierno.
+l15|Mandó a hacer papeles falsos, con sellos y firmas que parecían de verdad.
+l16|Paso dos: la reunión secreta.
+l17|Invitó a los vendedores de chatarra más grandes de París a un hotel de lujo.
+l18|Y les dijo: "El gobierno va a desarmar la torre. Y uno de ustedes se va a quedar con todo el hierro."
+l19|"Pero es un secreto. Si la gente se entera, se va a enojar muchísimo."
+l20|Ese secreto era la trampa: así, nadie iba a preguntar en el gobierno si era cierto.
+l21|Paso tres: elegir a la víctima.
+l22|Los llevó a ver la torre de cerca, como si ya fuera de ellos.
+l23|Y los miró a todos con mucha atención.
+l24|Eligió a André Puasón: un vendedor nuevo en la ciudad, que soñaba con ser importante.
+l25|Paso cuatro: la coima.
+l26|Una coima es plata que le das a alguien, a escondidas, para que te haga un favor.
+l27|Puasón empezó a sospechar. Algo no le cerraba.
+l28|Entonces Lústig le dijo, en voz baja, que en el gobierno ganaba poco… y que una ayudita le vendría bien.
+l29|Y ahí, Puasón se quedó tranquilo.
+l30|Pensó: "Si me pide una coima, tiene que ser un jefe de verdad."
+l31|Paso cinco: escapar.
+l32|Puasón pagó la coima… y pagó la torre.
+l33|Lústig agarró la valija con la plata y se subió a un tren a Austria.
+l34|La torre, obviamente, nunca fue de nadie.
+l35|Y lo más loco viene ahora.
+l36|Puasón nunca hizo la denuncia. Le daba demasiada vergüenza.
+l37|Así que Lústig volvió a París… e intentó vender la torre otra vez.
+l38|Esta vez, un vendedor fue a la policía. Y Lústig se escapó a Estados Unidos.
+l39|Allá siguió estafando. Vendía una caja mágica que, según él, fabricaba billetes.
+l40|Hasta engañó al gánster Al Capóne: le pidió plata prestada, se la devolvió entera… y Capóne, impresionado por su honestidad, le regaló más.
+l41|Pero después empezó a hacer billetes falsos de verdad, y lo atraparon.
+l42|Se escapó de la cárcel bajando por una cuerda hecha con sábanas.
+l43|Lo volvieron a agarrar, y terminó preso en Alcatrás, la cárcel en una isla.
+l44|Y murió preso, unos años después.
+l45|¿Y la Torre Éifel?
+l46|Sigue ahí. Nadie la pudo vender… aunque un hombre la vendió dos veces.
+l47|Así que, si alguien te ofrece algo increíble, en secreto y con apuro…
+l48|acordate de la Torre Éifel.
