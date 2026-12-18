@@ -1195,3 +1195,11 @@ Reel `Hipo` (`src/hipo/Hipo.tsx`), con todo el texto en español y su traducció
 ```bash
 npm run hipo   # → out/hipo.mp4
 ```
+
+## Por qué se "duerme" la pierna (90 s, Remotion, estilo cómic, bilingüe ES/EN)
+
+Reel `PiernaDormida` (`src/pierna/PiernaDormida.tsx`): gancho "te parás… y tu pierna es de gelatina", el mito de que la pierna "duerme" (sello ¡NO DUERME!), la pierna con el nervio como cable de mensajes y un peso que lo aplasta, zoom al nervio con su vasito de sangre (pinza que lo cierra, glóbulos que se frenan, medidor de oxígeno que baja y el nervio que se apaga), qué sentís (adormecida, pesada, hormigueo: parestesia), por qué hormiguea al soltar (vuelve la sangre y el nervio dispara señales desordenadas: chispas), qué hacer, señales de alarma (107 / 911 si es de golpe en un lado del cuerpo) y cierre con pregunta. Texto en español con traducción al inglés. Música original enérgica.
+
+```bash
+npm run pierna   # → out/pierna-dormida.mp4
+```

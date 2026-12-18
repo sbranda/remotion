@@ -70,6 +70,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Efecto placebo y nocebo (el poder de lo que esperás) | PlaceboNocebo | 90 s | revista | M | placebo |
 | Por qué olvidamos los sueños al despertar (bilingüe ES + EN) | OlvidarSuenos | 90 s | noche | — | suenos |
 | El hipo: ¿para qué sirve un reflejo "inútil"? (bilingüe ES/EN) | Hipo | 90 s | pizarrón | — | hipo |
+| Por qué se "duerme" la pierna (parestesia, bilingüe ES/EN) | PiernaDormida | 90 s | cómic | — | pierna |
 
 ## Otros videos (no de salud)
 
