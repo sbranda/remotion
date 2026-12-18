@@ -91,7 +91,8 @@
     "placebo": "remotion render PlaceboNocebo out/placebo-nocebo.mp4 --crf=24",
     "suenos": "remotion render OlvidarSuenos out/olvidar-suenos.mp4 --crf=24",
     "hipo": "remotion render Hipo out/hipo.mp4 --crf=24",
-    "pierna": "remotion render PiernaDormida out/pierna-dormida.mp4 --crf=24"
+    "pierna": "remotion render PiernaDormida out/pierna-dormida.mp4 --crf=24",
+    "estornudo": "remotion render EstornudoFotico out/estornudo.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

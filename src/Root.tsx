@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_ESTORNUDO, EstornudoFotico } from "./estornudo/EstornudoFotico";
 import { DURACION_PIERNA, PiernaDormida } from "./pierna/PiernaDormida";
 import { DURACION_SUENOS, OlvidarSuenos } from "./suenos/OlvidarSuenos";
 import { DURACION_HIPO_REFLEJO, Hipo } from "./hipo/Hipo";
@@ -275,5 +276,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Hipo" component={Hipo} durationInFrames={DURACION_HIPO_REFLEJO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: por qué se duerme la pierna, estilo cómic bilingüe */}
     <Composition id="PiernaDormida" component={PiernaDormida} durationInFrames={DURACION_PIERNA} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: el estornudo fótico (síndrome ACHOO), estilo neón, bilingüe */}
+    <Composition id="EstornudoFotico" component={EstornudoFotico} durationInFrames={DURACION_ESTORNUDO} fps={30} width={1080} height={1920} />
   </>
 );

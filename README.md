@@ -1203,3 +1203,11 @@ Reel `PiernaDormida` (`src/pierna/PiernaDormida.tsx`): gancho "te parás… y tu
 ```bash
 npm run pierna   # → out/pierna-dormida.mp4
 ```
+
+## Reel: el estornudo fótico (90 s, neón, bilingüe)
+
+`src/estornudo/EstornudoFotico.tsx`. Por qué hay gente que estornuda al mirar el sol: gancho con cara que estornuda, 1 de cada 4 personas, el nombre ACHOO, herencia dominante (árbol familiar), nervio óptico y trigémino (animación), Aristóteles y Bacon, precauciones y cierre con pregunta. Texto en español con traducción al inglés. Música original en `public/audio/estornudo-musica.mp3`.
+
+```bash
+npm run estornudo
+```
