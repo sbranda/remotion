@@ -6,18 +6,22 @@ Voz: Kokoro (ef_dora) generada con
 números para la pantalla). Cada locución se parte donde la voz hace pausa (silencedetect de ffmpeg)
 y, dentro de cada parte, las palabras se reparten según sus sílabas.
 
-Uso: python3 scripts/construir.py   (escribe src/linea-de-tiempo.json y public/audio/ambiente.wav)
+Uso: python3 scripts/construir.py        (reel largo: src/linea-de-tiempo.json y public/audio/ambiente.wav)
+     python3 scripts/construir.py 90     (versión de ~90 s: voz90/, src/linea-de-tiempo-90.json, public/audio/ambiente-90.wav)
 """
 import json
 import re
 import subprocess
+import sys
 import wave
 from pathlib import Path
 
 import numpy as np
 
 RAIZ = Path(__file__).resolve().parent.parent
-VOZ = RAIZ / "public/voz"
+CORTO = len(sys.argv) > 1 and sys.argv[1] == "90"
+VOZ = RAIZ / ("public/voz90" if CORTO else "public/voz")
+SUF = "-90" if CORTO else ""
 FPS = 30
 
 _TTS = dict(l.split("|", 1) for l in (VOZ / "lineas.txt").read_text().strip().splitlines())
@@ -42,6 +46,14 @@ PAUSA = 0.7
 PAUSAS_LARGAS = {"l2": 0.1, "l3": 0.3, "l4": 0.4, "l9": 0.2, "l10": 0.3, "l12": 0.2, "l14": 0.2, "l19": 0.2, "l21": 0.2, "l26": 0.2, "l31": 0.2, "l32": 0.2, "l36": 0.2, "l39": 0.4, "l43": 0.2, "l44": 0.3, "l46": 0.2, "l48": 0.2, "l50": 0.3, "l51": 0.5}
 EXTRA = {"gancho": 0.6, "quien": 0.5, "idea": 0.4, "paso1": 0.5, "paso2": 0.4, "paso3": 0.5, "paso4": 0.5, "bici": 0.8, "rin": 0.7, "secreto": 0.6}
 COLA_FINAL = 4.0
+if CORTO:
+    ESCENAS = [
+        ("gancho", L(1, 4), 0.6), ("quien", L(5, 7), 0.25), ("idea", L(8, 10), 0.25), ("paso1", L(11, 12), 0.25), ("paso2", L(13, 14), 0.25),
+        ("paso3", L(15, 17), 0.25), ("paso4", L(18, 19), 0.25), ("rin", L(20, 23), 0.25), ("secreto", L(24, 25), 0.25), ("final", L(26, 27), 0.3),
+    ]
+    PAUSA = 0.3
+    PAUSAS_LARGAS = {"l3": 0.15, "l4": 0.2, "l23": 0.15, "l27": 0.25}
+    EXTRA = {"gancho": 0.1, "paso1": 0.1, "paso3": 0.1, "rin": 0.2, "secreto": 0.1}
 SILABAS_ESPECIALES = {"1944": 10, "1945": 10, "1100": 3}
 
 
@@ -106,7 +118,7 @@ for esc, ids, antes in ESCENAS:
                 if re.search(r"[.:;?!…]$", ps[k2]) or k2 == i1 - 1:
                     palabras[-1]["finFrase"] = True
                 acc += dd
-        voces.append({"id": vid, "src": f"voz/{vid}.wav", "inicio": round(t, 3), "duracion": round(d, 3)})
+        voces.append({"id": vid, "src": f"{VOZ.name}/{vid}.wav", "inicio": round(t, 3), "duracion": round(d, 3)})
         t += d
     t += 0.25 + EXTRA.get(esc, 0)
     escenas.append({"id": esc, "inicio": round(inicio, 3), "duracion": round(t - inicio, 3)})
@@ -144,15 +156,35 @@ CLAVES = {
     "nadie45": ("nadie", "l45"), "secreto46": ("secreto", "l46"), "cincuenta": ("cincuenta", "l46"), "medalla": ("medalla", "l47"), "congreso": ("congreso", "l47"), "poquitos": ("poquitos", "l48"),
     "artistas49": ("artistas", "l49"), "goma49": ("goma", "l49"), "pintura49": ("pintura", "l49"), "parlantes49": ("parlantes", "l49"), "fijate": ("fijate", "l50"), "goma51": ("goma", "l51"),
 }
+if CORTO:
+    # mismas claves que el reel largo, para reusar las escenas; lo que no se dice apunta a la palabra donde esa parte se oculta
+    CLAVES = {
+        "largavista": ("largavista", "l1"), "cientos": ("cientos", "l1"), "motores": ("motores", "l2"), "radio2": ("radio", "l2"), "nadie3": ("nadie", "l3"), "goma4": ("goma", "l4"), "artistas4": ("artistas", "l4"),
+        "pasó": ("en", "l5"), "aliados": ("contra", "l5"), "nazis6": ("nazis", "l5"), "rara": ("rara", "l5"), "mil": ("1.100", "l6"), "pintores": ("artistas", "l6"), "diseñadores": ("artistas", "l6"), "escenógrafos": ("pelear", "l7"),
+        "pelear": ("pelear", "l7"), "engañar": ("engañar", "l7"), "llamaron": ("llamaron", "l7"), "fantasma": ("fantasma", "l7"),
+        "simple": ("querían", "l8"), "enorme": ("enorme", "l8"), "nada": ("nada", "l8"), "equivocado": ("así", "l9"), "verdad14": ("verdad", "l9"), "otro14": ("otro", "l9"), "cuatro15": ("cuatro", "l10"),
+        "paso1": ("paso", "l11"), "ojos": ("paso", "l11"), "inflaban": ("inflaban", "l11"), "castillo": ("castillo", "l11"), "siete": ("avión", "l12"), "elefantes": ("avión", "l12"), "goma19": ("avión", "l12"), "persona": ("avión", "l12"),
+        "topadoras": ("avión", "l12"), "huellas": ("avión", "l12"), "avión": ("avión", "l12"), "real21": ("reales", "l12"),
+        "paso2": ("paso", "l13"), "oídos": ("paso", "l13"), "grabaron": ("noche", "l13"), "noche24": ("noche", "l13"), "parlantes24": ("parlantes", "l13"), "lejos": ("lejos", "l14"), "lado26": ("como", "l14"), "entero": ("entero", "l14"),
+        "paso3": ("paso", "l15"), "radio27": ("radio", "l15"), "escuchaban": ("mandaban", "l15"), "falsos29": ("falsos", "l15"), "operador": ("operador", "l16"), "telégrafo": ("telégrafo", "l16"), "firma": ("firma", "l16"),
+        "cuatro31": ("y", "l17"), "puntitos": ("y", "l17"), "copiaban": ("copiaban", "l17"), "sospechara": ("sospechara", "l17"),
+        "paso4": ("paso", "l18"), "actuar": ("actuar", "l18"), "pintaban": ("números", "l18"), "números": ("números", "l18"), "parches": ("parches", "l18"), "mangas": ("mangas", "l18"), "bares": ("bares", "l19"), "espías": ("espías", "l19"),
+        "bicicleta": ("engaño", "l20"), "campamento": ("engaño", "l20"), "increíble": ("engaño", "l20"), "levantando": ("engaño", "l20"), "dijo39": ("engaño", "l20"), "fuertes": ("engaño", "l20"),
+        "engaño40": ("engaño", "l20"), "rin": ("rin", "l20"), "divisiones": ("divisiones", "l21"), "miles": ("divisiones", "l21"), "cientos42": ("cientos", "l21"), "vigilaron": ("vigilaron", "l22"), "cruzó": ("cruzó", "l22"), "norte": ("norte", "l22"), "vidas": ("vidas", "l23"),
+        "nadie45": ("todo", "l24"), "secreto46": ("secreto", "l24"), "cincuenta": ("cincuenta", "l24"), "medalla": ("medalla", "l25"), "congreso": ("medalla", "l25"), "poquitos": ("oro", "l25"),
+        "artistas49": ("artistas", "l26"), "goma49": ("goma", "l26"), "pintura49": ("pintura", "l26"), "parlantes49": ("parlantes", "l26"), "fijate": ("fijate", "l27"), "goma51": ("goma", "l27"),
+    }
 M = {k: marca(*v) for k, v in CLAVES.items()}
-golpes = [M[k] for k in ("nadie3", "artistas4", "engañar", "fantasma", "equivocado", "paso1", "siete", "paso2", "entero", "paso3", "firma", "copiaban", "paso4", "espías",
-                         "levantando", "fuertes", "norte", "vidas", "secreto46", "medalla", "fijate")]
+golpes = sorted(set(M[k] for k in ("nadie3", "artistas4", "engañar", "fantasma", "equivocado", "paso1", "siete", "paso2", "entero", "paso3", "firma", "copiaban", "paso4", "espías",
+                         "levantando", "fuertes", "norte", "vidas", "secreto46", "medalla", "fijate")))
+if CORTO:
+    golpes = [g for g in golpes if g != M["levantando"]]
 
 lt = {
     "fps": FPS, "ancho": 1080, "alto": 1920, "duracion": duracion, "finVoz": round(fin_voz, 3),
     "escenas": escenas, "voces": voces, "palabras": palabras, "marcas": M, "golpes": golpes,
 }
-(RAIZ / "src/linea-de-tiempo.json").write_text(json.dumps(lt, ensure_ascii=False, indent=1))
+(RAIZ / f"src/linea-de-tiempo{SUF}.json").write_text(json.dumps(lt, ensure_ascii=False, indent=1))
 
 # ---------------------------------------------------------------- ambiente sonoro
 SR = 48000
@@ -249,6 +281,8 @@ def arcada(t0, vol=0.35):
 
 def motor(t0, t1, vol=0.12):
     i0, i1 = int(t0 * SR), min(n, int(t1 * SR))
+    if i1 - i0 < SR // 10:
+        return
     a = np.arange(i1 - i0) / SR
     s = np.sign(np.sin(2 * np.pi * 62 * a)) * 0.4 + np.sin(2 * np.pi * 124 * a) * 0.5
     s = pasabajos(s + rng.standard_normal(len(a)) * 0.3, 12) * np.clip(a / 1.5, 0, 1) * np.clip((t1 - t0 - a) / 1.5, 0, 1)
@@ -259,6 +293,8 @@ def motor(t0, t1, vol=0.12):
 def zumbido(t0, t1, f=55, vol=0.2):
     """Pulso grave de misterio."""
     i0, i1 = int(t0 * SR), min(n, int(t1 * SR))
+    if i1 - i0 < SR // 10:
+        return
     a = np.arange(i1 - i0) / SR
     s = (np.sin(2 * np.pi * f * a) + 0.5 * np.sin(2 * np.pi * f * 1.5 * a)) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.5 * a))
     s *= np.clip(a / 1.0, 0, 1) * np.clip((t1 - t0 - a) / 0.8, 0, 1)
@@ -408,6 +444,8 @@ def timbre(t0, vol=0.15):
 
 def murmullo(t0, t1, vol=0.08):
     i0, i1 = int(t0 * SR), min(n, int(t1 * SR))
+    if i1 - i0 < SR // 10:
+        return
     a = np.arange(i1 - i0) / SR
     s = pasabajos(rng.standard_normal(len(a)), 60) * 6 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * a) * np.sin(2 * np.pi * 1.9 * a))
     s *= np.clip(a / 0.8, 0, 1) * np.clip((t1 - t0 - a) / 0.8, 0, 1)
@@ -437,10 +475,12 @@ for j in range(4):
     bip(M["puntitos"] + j * 0.16, 0.07, 0.14)
     bip(M["copiaban"] + j * 0.16, 0.07, 0.12)
 redoble(E2["paso4"]["inicio"] + 0.2, M["bares"] - 0.3, 0.05)
-murmullo(M["bares"] - 0.4, E2["bici"]["inicio"], 0.08)
-vals(M["bares"] - 0.4, E2["bici"]["inicio"], 0.06)
-timbre(M["bicicleta"])
-vals(E2["bici"]["inicio"] + 0.4, E2["rin"]["inicio"], 0.08)
+FIN_BAR = E2.get("bici", E2["rin"])["inicio"]
+murmullo(M["bares"] - 0.4, FIN_BAR, 0.08)
+vals(M["bares"] - 0.4, FIN_BAR, 0.06)
+if "bici" in E2:
+    timbre(M["bicicleta"])
+    vals(E2["bici"]["inicio"] + 0.4, E2["rin"]["inicio"], 0.08)
 zumbido(E2["rin"]["inicio"], M["vidas"], 46, 0.14)
 redoble(M["vidas"] - 0.2, E2["secreto"]["inicio"], 0.07)
 zumbido(E2["secreto"]["inicio"], M["medalla"], 42, 0.14)
@@ -458,7 +498,7 @@ out *= np.clip((duracion - tt) / 1.2, 0, 1)[:, None]
 out = np.tanh(out * 1.1) * 0.85
 pcm = (out * 32767).astype(np.int16)
 (RAIZ / "public/audio").mkdir(parents=True, exist_ok=True)
-with wave.open(str(RAIZ / "public/audio/ambiente.wav"), "wb") as w:
+with wave.open(str(RAIZ / f"public/audio/ambiente{SUF}.wav"), "wb") as w:
     w.setnchannels(2)
     w.setsampwidth(2)
     w.setframerate(SR)
