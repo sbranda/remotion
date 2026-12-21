@@ -1221,3 +1221,13 @@ Fuentes: Kareklas 2013 (Biology Letters), Haseleu 2014 (PLOS ONE), Davis 2021 (P
 ```bash
 npm run dedos   # → out/dedos-arrugados.mp4
 ```
+
+## El crujido de los nudillos (90 s, Remotion, estilo pixel retro, bilingüe)
+
+Reel `CrujidoNudillos` (`src/nudillos/CrujidoNudillos.tsx`), en español con traducción al inglés: gancho "SUBÍ EL VOLUMEN… ¡CRAC! Eso no fue un hueso" (con el crac en el audio), la abuela y "te va a dar artritis", la articulación por dentro, la burbuja de gas animada (se separan los huesos, baja la presión, aparece la burbuja), el debate 2015/2018 sobre qué suena exactamente, la recarga de unos 20 minutos, el jefe final "El mito" con barra de vida (estudios de 1990 y 2011), el K.O. del Dr. Unger (50 años crujiéndose una sola mano), cuándo consultar y cierre "No se gastan tus huesos: son burbujas". Chiptune original más un efecto "crac" sintetizado con `scripts/crac.py`.
+
+Fuentes: Castellanos y Axelrod 1990, Unger 1998, deWeber 2011 (JABFM), Kawchuk 2015 (PLOS ONE), Chandran Suja y Barakat 2018 (Scientific Reports).
+
+```bash
+npm run nudillos   # → out/crujido-nudillos.mp4
+```

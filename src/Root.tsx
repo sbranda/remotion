@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_NUDILLOS, CrujidoNudillos } from "./nudillos/CrujidoNudillos";
 import { DURACION_DEDOS, DedosArrugados } from "./dedos/DedosArrugados";
 import { DURACION_ESTORNUDO, EstornudoFotico } from "./estornudo/EstornudoFotico";
 import { DURACION_PIERNA, PiernaDormida } from "./pierna/PiernaDormida";
@@ -281,5 +282,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EstornudoFotico" component={EstornudoFotico} durationInFrames={DURACION_ESTORNUDO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: por qué se arrugan los dedos en el agua, estilo acuarela, bilingüe */}
     <Composition id="DedosArrugados" component={DedosArrugados} durationInFrames={DURACION_DEDOS} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: por qué crujen los nudillos, estilo pixel retro, bilingüe */}
+    <Composition id="CrujidoNudillos" component={CrujidoNudillos} durationInFrames={DURACION_NUDILLOS} fps={30} width={1080} height={1920} />
   </>
 );

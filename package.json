@@ -93,7 +93,8 @@
     "hipo": "remotion render Hipo out/hipo.mp4 --crf=24",
     "pierna": "remotion render PiernaDormida out/pierna-dormida.mp4 --crf=24",
     "estornudo": "remotion render EstornudoFotico out/estornudo.mp4 --crf=24",
-    "dedos": "remotion render DedosArrugados out/dedos-arrugados.mp4 --crf=24"
+    "dedos": "remotion render DedosArrugados out/dedos-arrugados.mp4 --crf=24",
+    "nudillos": "remotion render CrujidoNudillos out/crujido-nudillos.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",

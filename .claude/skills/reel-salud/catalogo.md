@@ -73,6 +73,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Por qué se "duerme" la pierna (parestesia, bilingüe ES/EN) | PiernaDormida | 90 s | cómic | — | pierna |
 | Estornudo fótico (síndrome ACHOO, hereditario, bilingüe ES/EN) | EstornudoFotico | 90 s | neón | S | estornudo |
 | Por qué se arrugan los dedos en el agua (sistema nervioso y agarre, bilingüe ES/EN) | DedosArrugados | 90 s | acuarela | S | dedos |
+| Crujido de nudillos (burbuja de gas, mito de la artritis, bilingüe ES/EN) | CrujidoNudillos | 90 s | pixel | — | nudillos |
 
 ## Otros videos (no de salud)
 
