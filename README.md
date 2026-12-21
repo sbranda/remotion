@@ -1211,3 +1211,13 @@ npm run pierna   # → out/pierna-dormida.mp4
 ```bash
 npm run estornudo
 ```
+
+## Por qué se arrugan los dedos en el agua (90 s, Remotion, estilo acuarela, bilingüe)
+
+Reel `DedosArrugados` (`src/dedos/DedosArrugados.tsx`), con la sección "SALUD" arriba y el texto en español con su traducción al inglés: gancho "Tus dedos no se arrugan por absorber agua: los arruga tu sistema nervioso" (yema que se arruga en el agua), el mito de la esponja, la pista de los años 30 (si el nervio mediano está dañado, esos dedos quedan lisos), el mecanismo animado en 4 pasos (poros, nervios, vasos que se achican, piel que se hunde), el mismo patrón cada vez (2025), los surcos como cubierta de lluvia, los estudios de agarre de 2013 y 2021, el de 2014 que no encontró ventaja, cuándo consultar y cierre "tu cuerpo te puso cubiertas de lluvia" con pregunta. Música original suave.
+
+Fuentes: Kareklas 2013 (Biology Letters), Haseleu 2014 (PLOS ONE), Davis 2021 (PLOS ONE), German y Laytin 2025 (Binghamton).
+
+```bash
+npm run dedos   # → out/dedos-arrugados.mp4
+```

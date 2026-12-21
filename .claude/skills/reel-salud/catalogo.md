@@ -72,6 +72,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | El hipo: ¿para qué sirve un reflejo "inútil"? (bilingüe ES/EN) | Hipo | 90 s | pizarrón | — | hipo |
 | Por qué se "duerme" la pierna (parestesia, bilingüe ES/EN) | PiernaDormida | 90 s | cómic | — | pierna |
 | Estornudo fótico (síndrome ACHOO, hereditario, bilingüe ES/EN) | EstornudoFotico | 90 s | neón | S | estornudo |
+| Por qué se arrugan los dedos en el agua (sistema nervioso y agarre, bilingüe ES/EN) | DedosArrugados | 90 s | acuarela | S | dedos |
 
 ## Otros videos (no de salud)
 
