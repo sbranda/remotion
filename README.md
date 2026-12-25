@@ -1231,3 +1231,13 @@ Fuentes: Castellanos y Axelrod 1990, Unger 1998, deWeber 2011 (JABFM), Kawchuk 2
 ```bash
 npm run nudillos   # → out/crujido-nudillos.mp4
 ```
+
+## La piel de gallina (90 s, Remotion, estilo cuaderno, bilingüe)
+
+Reel `PielDeGallina` (`src/gallina/PielDeGallina.tsx`), en español con traducción al inglés: gancho "Tu cuerpo todavía intenta inflar un pelaje… que ya no tenés" (antebrazo que se eriza y pelaje fantasma), los disparadores (frío, susto, una canción), el mecanismo animado en 3 pasos (nervio, músculo erector, granito), para qué servía (aire atrapado como campera y gato que se infla), la línea de tiempo del pelaje, por qué pasa con la música, el hallazgo de 2020 en ratones (nervio y músculo ayudan a que crezca pelo), cuándo consultar y cierre "es tu pelaje fantasma" con pregunta. Música original suave.
+
+Fuentes: Shwartz 2020 (Cell; resumen de NIH y Harvard), McPhetres 2024 (PLOS ONE), Rogers 2004 (Current Anthropology), Harvard Health 2020.
+
+```bash
+npm run gallina   # → out/piel-de-gallina.mp4
+```
