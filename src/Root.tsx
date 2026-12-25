@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_HELADO, BrainFreeze } from "./helado/BrainFreeze";
 import { DURACION_GALLINA, PielDeGallina } from "./gallina/PielDeGallina";
 import { DURACION_NUDILLOS, CrujidoNudillos } from "./nudillos/CrujidoNudillos";
 import { DURACION_DEDOS, DedosArrugados } from "./dedos/DedosArrugados";
@@ -287,5 +288,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CrujidoNudillos" component={CrujidoNudillos} durationInFrames={DURACION_NUDILLOS} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: la piel de gallina (reflejo heredado del pelaje), estilo cuaderno, bilingüe */}
     <Composition id="PielDeGallina" component={PielDeGallina} durationInFrames={DURACION_GALLINA} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: el "brain freeze" del helado (dolor referido), estilo minimalista, bilingüe */}
+    <Composition id="BrainFreeze" component={BrainFreeze} durationInFrames={DURACION_HELADO} fps={30} width={1080} height={1920} />
   </>
 );

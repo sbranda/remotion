@@ -75,6 +75,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Por qué se arrugan los dedos en el agua (sistema nervioso y agarre, bilingüe ES/EN) | DedosArrugados | 90 s | acuarela | S | dedos |
 | Crujido de nudillos (burbuja de gas, mito de la artritis, bilingüe ES/EN) | CrujidoNudillos | 90 s | pixel | — | nudillos |
 | Piel de gallina (reflejo heredado del pelaje, bilingüe ES/EN) | PielDeGallina | 90 s | cuaderno | — | gallina |
+| "Brain freeze" del helado (cefalea por estímulo frío, dolor referido, bilingüe ES/EN) | BrainFreeze | 90 s | minimalista | S | helado |
 
 ## Otros videos (no de salud)
 

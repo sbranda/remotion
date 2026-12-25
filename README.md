@@ -1241,3 +1241,13 @@ Fuentes: Shwartz 2020 (Cell; resumen de NIH y Harvard), McPhetres 2024 (PLOS ONE
 ```bash
 npm run gallina   # → out/piel-de-gallina.mp4
 ```
+
+## El "brain freeze" del helado (90 s, Remotion, estilo minimalista, bilingüe)
+
+Reel `BrainFreeze` (`src/helado/BrainFreeze.tsx`), en español con traducción al inglés: gancho "El helado te toca el paladar… ¿y te duele la frente?" (cara que muerde un cucurucho y se le congela la frente), el nombre médico (cefalea por estímulo frío) y qué tan común es, "tu cerebro no se congela", el mecanismo animado en 4 pasos (paladar, vasos, nervio trigémino, frente), el dolor referido como dos cables que comparten línea, el experimento de 2012 con agua helada, rápido vs. despacio (27 % y 13 %), cómo cortarlo, cuándo consultar y cierre con pregunta. Música original suave.
+
+Fuentes: Kaczorowski 2002 (BMJ, 145 estudiantes), Serrador 2012 (resumen de congreso, Experimental Biology, 13 voluntarios), "Cold-stimulus headache" (Wikipedia). El mecanismo se presenta como hipótesis.
+
+```bash
+npm run helado   # → out/brain-freeze.mp4
+```

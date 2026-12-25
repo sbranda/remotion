@@ -95,7 +95,8 @@
     "estornudo": "remotion render EstornudoFotico out/estornudo.mp4 --crf=24",
     "dedos": "remotion render DedosArrugados out/dedos-arrugados.mp4 --crf=24",
     "nudillos": "remotion render CrujidoNudillos out/crujido-nudillos.mp4 --crf=24",
-    "gallina": "remotion render PielDeGallina out/piel-de-gallina.mp4 --crf=24"
+    "gallina": "remotion render PielDeGallina out/piel-de-gallina.mp4 --crf=24",
+    "helado": "remotion render BrainFreeze out/brain-freeze.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",
