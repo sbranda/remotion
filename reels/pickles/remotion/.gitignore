@@ -1,0 +1,4 @@
+node_modules/
+out/
+# se generan con: npm run construir
+public/audio/*.wav
