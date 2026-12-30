@@ -1,4 +1,5 @@
 import React from "react";
+import { Cosquillas, DURACION_COSQUILLAS } from "./cosquillas/Cosquillas";
 import { DURACION_HELADO, BrainFreeze } from "./helado/BrainFreeze";
 import { DURACION_GALLINA, PielDeGallina } from "./gallina/PielDeGallina";
 import { DURACION_NUDILLOS, CrujidoNudillos } from "./nudillos/CrujidoNudillos";
@@ -290,5 +291,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PielDeGallina" component={PielDeGallina} durationInFrames={DURACION_GALLINA} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: el "brain freeze" del helado (dolor referido), estilo minimalista, bilingüe */}
     <Composition id="BrainFreeze" component={BrainFreeze} durationInFrames={DURACION_HELADO} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: por qué no podemos hacernos cosquillas (el cerebro predice), estilo pizarrón, bilingüe */}
+    <Composition id="Cosquillas" component={Cosquillas} durationInFrames={DURACION_COSQUILLAS} fps={30} width={1080} height={1920} />
   </>
 );

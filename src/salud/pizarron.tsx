@@ -58,7 +58,7 @@ export const Escribe: React.FC<{ desde: number; children: React.ReactNode; size?
   const frame = useCurrentFrame();
   const p = interpolate(frame, [desde, desde + dur], [0, 100], clamp);
   return (
-    <div style={{ fontFamily: MANUSCRITA, fontWeight: 700, fontSize: size, lineHeight: 1.05, color, textAlign: "center", clipPath: `inset(-10% ${100 - p}% -10% 0)`, textWrap: "balance", textShadow: sombraTiza(color) }}>
+    <div style={{ fontFamily: MANUSCRITA, fontWeight: 700, fontSize: size, lineHeight: 1.05, color, textAlign: "center", clipPath: `inset(-10% ${100 - p * 1.05}% -10% -5%)`, textWrap: "balance", textShadow: sombraTiza(color) }}>
       {children}
     </div>
   );
@@ -75,8 +75,8 @@ export const Subraya: React.FC<{ children: React.ReactNode; desde: number; color
   return (
     <span style={{ position: "relative", color, display: "inline-block" }}>
       {children}
-      <svg viewBox="0 0 100 10" preserveAspectRatio="none" style={{ position: "absolute", left: 0, right: 0, bottom: -6, width: "100%", height: 14, overflow: "visible" }}>
-        <path d="M2 6 Q30 2 55 6 T98 5" stroke={color} strokeWidth={3} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} vectorEffect="non-scaling-stroke" style={{ strokeWidth: 5 }} />
+      <svg viewBox="0 0 100 10" preserveAspectRatio="none" style={{ position: "absolute", left: 0, right: 0, bottom: -6, width: "100%", height: 14, overflow: "visible", clipPath: `inset(-100% ${(1 - p) * 105 - 5}% -100% -5%)` }}>
+        <path d="M2 6 Q30 2 55 6 T98 5" stroke={color} strokeWidth={3} fill="none" strokeLinecap="round" vectorEffect="non-scaling-stroke" style={{ strokeWidth: 5 }} />
       </svg>
     </span>
   );

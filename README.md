@@ -1251,3 +1251,13 @@ Fuentes: Kaczorowski 2002 (BMJ, 145 estudiantes), Serrador 2012 (resumen de cong
 ```bash
 npm run helado   # → out/brain-freeze.mp4
 ```
+
+## Por qué no podemos hacernos cosquillas (90 s, Remotion, estilo pizarrón, bilingüe)
+
+Reel `Cosquillas` (`src/cosquillas/Cosquillas.tsx`), en español con traducción al inglés: gancho "Hacete cosquillas. Ahora… ¿Nada? Tu cerebro te arruinó la sorpresa", la misma cosquilla hecha por otro o por vos, el mecanismo animado en 4 pasos (orden, copia al cerebelo, predicción, volumen bajo), la resta entre lo que toca y lo que se predijo, el experimento del robot con retraso, para qué sirve, los dos tipos de cosquillas, el truco para defenderte (con el debate actual sobre el mecanismo) y cierre "Para reírte así, hace falta alguien más". Música original suave a unos -17 LUFS.
+
+Fuentes: Blakemore, Wolpert y Frith 1998 (Nature Neuroscience) y 1999 (NeuroImage), Blakemore en Scientific American, Proelss 2022 (Phil. Trans. R. Soc. B, 11 personas), "Knismesis and gargalesis" (Wikipedia). Las barras del robot son ilustrativas.
+
+```bash
+npm run cosquillas   # → out/cosquillas-propias.mp4
+```

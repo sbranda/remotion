@@ -76,6 +76,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Crujido de nudillos (burbuja de gas, mito de la artritis, bilingüe ES/EN) | CrujidoNudillos | 90 s | pixel | — | nudillos |
 | Piel de gallina (reflejo heredado del pelaje, bilingüe ES/EN) | PielDeGallina | 90 s | cuaderno | — | gallina |
 | "Brain freeze" del helado (cefalea por estímulo frío, dolor referido, bilingüe ES/EN) | BrainFreeze | 90 s | minimalista | S | helado |
+| Por qué no podemos hacernos cosquillas (el cerebro predice el movimiento, bilingüe ES/EN) | Cosquillas | 90 s | pizarrón | — | cosquillas |
 
 ## Otros videos (no de salud)
 
