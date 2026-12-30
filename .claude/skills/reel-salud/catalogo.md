@@ -77,6 +77,7 @@ Categoría: S = SALUD, SM = SALUD MENTAL, M = MENTE, — = sin etiqueta.
 | Piel de gallina (reflejo heredado del pelaje, bilingüe ES/EN) | PielDeGallina | 90 s | cuaderno | — | gallina |
 | "Brain freeze" del helado (cefalea por estímulo frío, dolor referido, bilingüe ES/EN) | BrainFreeze | 90 s | minimalista | S | helado |
 | Por qué no podemos hacernos cosquillas (el cerebro predice el movimiento, bilingüe ES/EN) | Cosquillas | 90 s | pizarrón | — | cosquillas |
+| Los ruidos de la panza (borborigmos: suenan aunque no tengas hambre, bilingüe ES/EN) | RuidosPanza | 90 s | cómic | — | panza |
 
 ## Otros videos (no de salud)
 

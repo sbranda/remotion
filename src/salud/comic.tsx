@@ -322,7 +322,12 @@ const Firma: React.FC = () => (
 
 export type PaginaComic = { id: string; seg: number; color: string; Escena: React.FC };
 
-export const ReelComic: React.FC<{ paginas: PaginaComic[]; fps: number; musica?: string }> = ({ paginas, fps, musica }) => {
+export const ReelComic: React.FC<{ paginas: PaginaComic[]; fps: number; musica?: string; onomatopeyas?: string[] }> = ({
+  paginas,
+  fps,
+  musica,
+  onomatopeyas = ONOMATOPEYAS,
+}) => {
   let desde = 0;
   const secuencias = paginas.map((p, i) => {
     const dur = p.seg * fps;
@@ -331,7 +336,7 @@ export const ReelComic: React.FC<{ paginas: PaginaComic[]; fps: number; musica?:
         <Barrido primera={i === 0} color={p.color}>
           <p.Escena />
         </Barrido>
-        {i > 0 && <Explosion texto={ONOMATOPEYAS[(i - 1) % ONOMATOPEYAS.length]} />}
+        {i > 0 && <Explosion texto={onomatopeyas[(i - 1) % onomatopeyas.length]} />}
       </Sequence>
     );
     desde += dur;

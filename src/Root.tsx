@@ -1,4 +1,5 @@
 import React from "react";
+import { DURACION_PANZA, RuidosPanza } from "./panza/RuidosPanza";
 import { Cosquillas, DURACION_COSQUILLAS } from "./cosquillas/Cosquillas";
 import { DURACION_HELADO, BrainFreeze } from "./helado/BrainFreeze";
 import { DURACION_GALLINA, PielDeGallina } from "./gallina/PielDeGallina";
@@ -293,5 +294,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BrainFreeze" component={BrainFreeze} durationInFrames={DURACION_HELADO} fps={30} width={1080} height={1920} />
     {/* Reel de 90 segundos: por qué no podemos hacernos cosquillas (el cerebro predice), estilo pizarrón, bilingüe */}
     <Composition id="Cosquillas" component={Cosquillas} durationInFrames={DURACION_COSQUILLAS} fps={30} width={1080} height={1920} />
+    {/* Reel de 90 segundos: los ruidos de la panza (borborigmos), estilo cómic, bilingüe */}
+    <Composition id="RuidosPanza" component={RuidosPanza} durationInFrames={DURACION_PANZA} fps={30} width={1080} height={1920} />
   </>
 );

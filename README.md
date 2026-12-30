@@ -1261,3 +1261,13 @@ Fuentes: Blakemore, Wolpert y Frith 1998 (Nature Neuroscience) y 1999 (NeuroImag
 ```bash
 npm run cosquillas   # → out/cosquillas-propias.mp4
 ```
+
+## Los ruidos de la panza (90 s, Remotion, estilo cómic, bilingüe)
+
+Reel `RuidosPanza` (`src/panza/RuidosPanza.tsx`), en español con traducción al inglés: gancho "Silencio total… y tu panza: ¡GRRRUUU! Y ni siquiera tenés hambre" (con el gruñido en el audio), el nombre "borborigmo", el intestino delgado como origen frecuente, el mecanismo animado (una contracción empuja líquido y gas), por qué vacía suena más fuerte, el "turno de limpieza" (complejo motor migratorio) animado, qué pasa si recién comiste, cómo bajarle el volumen, cuándo consultar y cierre "Tu panza no se queja: está trabajando" con pregunta. Música original más un gruñido sintetizado con `scripts/grunido.py`.
+
+Fuentes: Scientific American ("Why does your stomach growl when you are hungry?"), Harvard Health ("Stomach growling and other digestive noise"), MedlinePlus ("Abdominal sounds"), Henry Ford Health, "Migrating motor complex" (Wikipedia). Las barras de volumen son ilustrativas.
+
+```bash
+npm run panza   # → out/ruidos-panza.mp4
+```

@@ -97,7 +97,8 @@
     "nudillos": "remotion render CrujidoNudillos out/crujido-nudillos.mp4 --crf=24",
     "gallina": "remotion render PielDeGallina out/piel-de-gallina.mp4 --crf=24",
     "helado": "remotion render BrainFreeze out/brain-freeze.mp4 --crf=24",
-    "cosquillas": "remotion render Cosquillas out/cosquillas-propias.mp4 --crf=24"
+    "cosquillas": "remotion render Cosquillas out/cosquillas-propias.mp4 --crf=24",
+    "panza": "remotion render RuidosPanza out/ruidos-panza.mp4 --crf=24"
   },
   "dependencies": {
     "@react-three/fiber": "8.18.0",
